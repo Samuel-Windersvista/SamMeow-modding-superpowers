@@ -71,3 +71,18 @@ ModOrganizer-*.dmp
 
 # tarkov-runtime-mcp ���� fixture ��־����⣨ticket 04��
 !tools/tarkov-runtime-mcp/tests/fixtures/**/*.log
+
+# Local DSH project-skill wiring: junction to ../skills (DSH scans .agents/skills, not skills/).
+/.agents/skills/
+
+# --- home-repo cleanup 2026-11 ---
+node_modules/
+build/
+bin/
+obj/
+dist/
+*.zip
+*.7z
+*.msp
+.env*副本2026*
+
