@@ -355,6 +355,15 @@ summary: "以《生活在诺文斯克》v0.3.2（3.11.4，197 条目）为蓝本
 8. **未就绪面仍大**：pending 72 项（10-14 口径），已被自建/替代覆盖 6 项（Softcore416 连带 5 项 + DadGamerMode）；评估分档 14 项可移植 / 4 项重写 / 15 项不建议，建议顺序与目标线（4.1.6 vs 5.0）决策见 [porting-candidate-assessment](../migration/porting-candidate-assessment.md)。
 9. **待确认清单（文档 7 项 + 本次新增）**：brightlasers 移除因由；Vagabond 与五个 Six 禁用因由；WeaponCustomizer / KnightMaskFix 是否更新；WTT 更名前的 overlay 名与首装；修改本体层为何禁用；downloads 清空策略；DebugToolkit 部署确证日期；**新增**：LLM Trader Chat 与 Softcore416 v0.2.0 的安装记录缺失、BetterFlashlights / DoorOverhaul / TushonkaTerritories / Vagabond 预设禁用因由、`SPTarkov.Server.Core.Patched.dll` 的写入方。
 
+### 六.1 上游增量（2026-11-08 检查）
+
+窗口 2026-11-01 → 11-08 内，本包 93 个 Forge 编号里有 **13 条**上游被动过：5 条有实质新版本、7 条只是元数据、1 条是大版本但本窗仅元数据。完整清单与判断见 [Forge 更新日志](../operations/forge-update-log.md)。
+
+- **必须同批升级**：Fontaine's FOV Fix 4.1.0 → 5.0.0、SPT Realism Common Lib 0.0.2 → 0.0.3、SPT Stance Overhaul 0.0.2 → 0.1.0。FOV Fix 5.0.0 已把 Common Lib ≥0.0.3 设为硬依赖；Stance 0.1.0 要求先删旧配置（`BepInEx/config/com.fontaine.spt-stance-overhaul`），否则姿态动画会错乱。
+- **独立低风险**：MoreBotsAPI 2.1.1 → 2.1.2（去掉强制 SAIN 依赖、修 NRE 与 spawn 注册顺序）。
+- **大版本、单独一批并留回滚点**：PIT Fireteam 0.10.3 → 1.1.1（跨 1.0 正式版）、ORBIT 3.0 2.1.1 → 3.1.0（3.x 自 10-26 起，本窗只是元数据）。
+- **只需记一笔、不必动**：MergeConsumables、Eco's Attachment Emporium、Russian Special Forces Pack、RCTA Metal Gear / Synaptic Rig、Tushonka Territories、Hj's Improved Customization UI——都是描述编辑，文件未换。注意 Russian SF Pack 的「最新」指针在 1.0.1（4.0.13）回填包上，4.1 线仍应以 2.0.1 为准。
+
 ## 七、证据与复现
 
 ```powershell

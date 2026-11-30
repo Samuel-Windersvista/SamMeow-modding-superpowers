@@ -2990,9 +2990,12 @@
         "回填",
         "fika",
         "hot-index",
-        "版本回退"
+        "版本回退",
+        "回填指针",
+        "realism",
+        "2026-11-08"
       ],
-      "summary": "用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。窗口 2026-10-18→11-01 共 187 条（71 个新 mod / 116 条已有 mod 变动，其中 60 条真版本变化、45 条只是描述被编辑的「假更新」）；4.1.6 约束 80/187、Fika 兼容 107/187；「回填」与 Fika 是主线，版本号与 updated_at 都不等于新鲜度。"
+      "summary": "用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。11-01→11-08：166 条（69 新 / 97 更新、200 个版本、48 条仅元数据）；全站 2044→2117、4.1 兼容集 702→786；3 条回填指针落在 4.0 包上，最新≠4.1 最新。"
     },
     {
       "path": "curated/packs/exclusive-tarkov.md",
@@ -3126,7 +3129,7 @@
   },
   "forge_catalog": {
     "path": "archive/forge/api/mods-catalog.json",
-    "description": "1822 mod metadata from Forge archive",
+    "description": "2117 mod metadata from Forge archive (2026-11-08 刷新)",
     "hot_index": "archive/forge/hot-index.json"
   },
   "external_repos": {
