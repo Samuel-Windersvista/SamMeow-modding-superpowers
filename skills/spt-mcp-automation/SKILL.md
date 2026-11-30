@@ -7,7 +7,9 @@ description: "Use when performing any SPT mod analysis via the spt MCP server --
 
 Hub skill for all `spt` MCP server operations. The spt MCP provides file-based SPT mod analysis -- no daemon, no lifecycle management, all tools return synchronously.
 
-## Available MCP tools (8)
+> **DSH host adaptation (this machine):** tool names carry the `mcp__spt__` prefix (e.g. `mcp__spt__spt_kb_query`). The running server exposes **9** tools, including `spt_kb_list`; `spt_kb_query` is the multi-library version (omit `kb` to search all registered libraries). Where this page says 8 or describes a single-library query, this note wins.
+
+## Available MCP tools (9)
 
 ### Mod inventory (3)
 
@@ -30,11 +32,12 @@ Hub skill for all `spt` MCP server operations. The spt MCP provides file-based S
 |---|---|
 | `spt_forge_search` | Search archived Forge mods. `{ query?, category?, sptVersion?, modType? }` -> matching mod list (downloads desc). Returns `kb_unavailable` when the local archive lacks its API snapshot (the portable build never ships `archive/`). |
 
-### Knowledge base (1)
+### Knowledge base (2)
 
 | Tool | Use |
 |---|---|
-| `spt_kb_query` | Query the spt-kb. `{ topic?, domain?, version?, keyword? }` -> matching KB entries (title match). Returns `kb_unavailable` when `index.json` cannot be resolved. |
+| `spt_kb_list` | List the registered knowledge libraries with purpose, entry count, and stale flag. Call it first when you do not know which library or filter to use. |
+| `spt_kb_query` | Query the knowledge bases. `{ kb?, topic?, domain?, version?, keyword? }` -> matching entries across all registered libraries by default (omit `kb`); keyword hits fall back to full-content search with `matchedBy` / `snippet`. Returns `kb_unavailable` when an index cannot be resolved. |
 
 ### Runtime health (1)
 
@@ -55,7 +58,7 @@ SPT 4.1 server mods are DLLs in `user/mods/<mod>/`; metadata (ModGuid/Name/Autho
 - **"What mods are installed?"** -> `spt_list_mods`
 - **"Tell me about this mod"** -> `spt_read_mod_metadata` or `spt_forge_search`
 - **"Find a mod that does X"** -> `spt_forge_search`
-- **"How do I do X in SPT modding?"** -> `spt_kb_query`
+- **"How do I do X in SPT modding?"** -> `spt_kb_query` (omit `kb` to search all registered libraries; `spt_kb_list` first if unsure)
 - **"0 matches" / helper missing / which paths is the MCP using?** -> `spt_health`
 
 ## Anti-patterns

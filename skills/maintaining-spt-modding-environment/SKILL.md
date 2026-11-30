@@ -1,6 +1,6 @@
 ---
 name: maintaining-spt-modding-environment
-description: "Use after first-run for ongoing SPT modpack maintenance: update the spt-kb knowledge base (index.json, curated docs, version tags), prune spt-kb cache / stale Forge archive entries, health-check the environment (SPT + MO2 + templates), restore missing templates, or handle recurring SPT modding environment care. NOT for first-run setup (use setting-up-spt-modding-environment)."
+description: "Use after first-run for ongoing SPT modpack maintenance: update the knowledge base across the 8 registered libraries (kb-registry, index.json, curated docs, version tags), refresh Forge metadata / incremental windows (forge-delta), rebuild pack archives, re-distill or re-index books-kb, prune stale Forge archive entries, health-check the environment (SPT + MO2 + templates), restore missing templates, or handle recurring SPT modding environment care. NOT for first-run setup (use setting-up-spt-modding-environment)."
 ---
 
 # Maintaining the SPT Modding Environment
@@ -14,6 +14,8 @@ description: "Use after first-run for ongoing SPT modpack maintenance: update th
 - The user asks to prune or clean the offline Forge archive (stale zips, superseded versions).
 - The user asks to restore missing mod templates (`templates/server-mod/`, `templates/client-mod/`).
 - The user asks whether to pin an SPT version or KB doc version.
+- The user asks what changed on Forge since the last check, or to refresh catalog / compat / hot-index.
+- The user adds a new knowledge library, or asks why one library is missing from the MCP listing.
 
 ## What this skill replaces
 
@@ -39,9 +41,23 @@ checks, and version-pinning advice.
   plugins pinned to the SPT runtime version, not to a game executable
   FileVersion. Version compatibility is governed by the SPT version (4.1
   locked), not a script-extender runtime tag.
-- **No standalone translator CLI maintenance.** SPT translation routes through
-  `using-spt-translator`, which reads mod text from the local archive; there is
-  no PyPI CLI to install or upgrade.
+- **No standalone translator CLI maintenance.** SPT 汉化主要走整合包内的
+  Simple TranslatorCS / ConfigurationManager 汉化附属；没有需要单独安装或升级的 PyPI CLI。
+
+## 0. 先从注册表定位（8 个库）
+
+维护前先读 `knowledge/kb-registry.json`——它是唯一事实源，不要凭记忆写路径。
+
+| id | 覆盖 | 索引 |
+|---|---|---|
+| `spt-kb` | SPT API / 版本 / mod 加载 / 冲突 / 整合包档案 | `knowledge/spt-kb/index.json`（2026-11-08 校验 242 条） |
+| `norvinsk-notes` | 整合包作者一手笔记（六目录白名单） | `knowledge/indexes/norvinsk-notes.json` |
+| `norvinsk-forever` / `life-in-norvinsk` / `exclusive-tarkov` / `inescapable-tarkov` / `norvinsk-stalker` | 各整合包包内构建档案 | `knowledge/indexes/<id>.json` |
+| `books-kb` | 书库：逐章摘要 + 体系页 | `knowledge/indexes/books-kb.json` |
+
+- 索引条数会变，别把 242 写死进判断；以 `validate-index.mjs` / `build-index.mjs` 的输出为准。
+- 新增库：注册表加一条 → `node scripts/kb/build-index.mjs --kb <id>`（先 dry-run，再 `--write`）。
+- **注册表是模块级缓存**：spt MCP 的 `cachedStatus` 不随 mtime 失效；改完要重启 MCP / 开新会话，索引文件可以先跑好。
 
 ## spt-kb structure and rules
 
@@ -55,6 +71,9 @@ there is no remote pack distribution and no versioned cache root. Its layout:
 | `curated/` | Refined layer: modding guide, API notes, recipes | Every doc carries version tags |
 | `sources/` | Source registry (`repositories.md`, `third-party.md`) | Record provenance for every external asset |
 | `archive/forge/` | Offline Forge snapshot (catalog, hot-index, mod zips, source clones) | Read-only snapshot; prune only with consent |
+| `archive/forge/api/` | 元数据快照：catalog / compat / categories / updates | 只由 `scripts/spt-kb/` 脚本刷新，不手改 |
+| `curated/packs/` | 四个整合包档案 | 由 `scripts/packs/` 渲染，不手改表格 |
+| `curated/operations/forge-update-log.md` | Forge 增量窗口日志（最新在上） | 每轮检查追加一节，并同步 index summary |
 
 Version tags follow `VERSIONS.md`: `[3.11]` reference-only, `[4.0]`, `[4.1]`
 (the stable development baseline), `[5.0]` (released forward line), `[通用]` cross-version. New curated content must be tagged;
@@ -104,6 +123,15 @@ node scripts/spt-kb/validate-index.mjs
 broke the `version` filter at query time with `entry.version.map is not a
 function`).
 
+其它库的索引在 `knowledge/indexes/<id>.json`，用注册表驱动脚本重建（默认 dry-run）：
+
+```powershell
+node scripts/kb/build-index.mjs --kb books-kb        # 先看 diff
+node scripts/kb/build-index.mjs --kb books-kb --write
+```
+
+`spt-kb` 例外，仍走上面的 `sync-index.mjs`（它保留手写 title/keywords/summary 的历史条目）。
+
 Both scripts import the contract from the **built spt-mcp dist**, so build first
 when `tools/spt-mcp/dist/kb/` is missing:
 
@@ -134,12 +162,20 @@ Derived Forge indexes:
 - `node scripts/spt-kb/build-mods-index.mjs` — rebuild `MODS-INDEX.md` from
   `mods/*_source/`.
 
-Daily update checker: `archive/forge/tools/check-forge-updates.ps1` targets
-`sp-mod.com/api/v0`, uses `SP_MOD_PROXY` (default `http://127.0.0.1:7890`),
-reads IDs from `hot-index.json`, and exits non-zero when the preflight fails.
-The old BGS-era scripts (`snapshot.ps1`, `fetch-versions.ps1`,
-`fetch-releases.ps1`, `build-index.ps1`) targeted the former host and remain
-obsolete — do not re-run them.
+增量窗口（2026-11-08 起的主路径）：
+
+```powershell
+node scripts/spt-kb/forge-delta.mjs --since 2026-11-01 --until 2026-11-09
+```
+
+- `--until` 是**开区间**：要含当天就写次日。
+- 输出 `archive/forge/api/updates/<日期>/{mods-p*.json, rows.json, window-meta.json}`，并打印分类摘要。
+- 判读口径：**真版本变化** = `versions[].published_at` 落在窗口内；**仅元数据** = `updated_at` 在窗口但所有版本更早；**best41** = 按 4.1 约束过滤后的最新版（按发布时间取 latest 会落到 4.0 回填包）。
+- 配套刷新：`node scripts/spt-kb/fetch-metadata.mjs`（catalog + 4.1 compat）→ `node scripts/spt-kb/build-hot-index.mjs`。
+- 分类快照单独刷：`GET /api/v0/mod-categories`（2026-11-01 那轮漏了 UI 分类，直到 11-08 才补）。
+- 窗口结论写进 `curated/operations/forge-update-log.md`，同步 `index.json` 该条目的 summary；涉及 NF 包时补 `curated/packs/norvinsk-forever.md` 的上游增量小节。
+
+`archive/forge/tools/check-forge-updates.ps1` 是旧的每日检查器（只读 hot-index），保留但不再是主路径。BGS 时代的 `snapshot.ps1` / `fetch-versions.ps1` / `fetch-releases.ps1` / `build-index.ps1` 针对旧主机，已废弃，不要重跑。
 
 Hygiene policy:
 
@@ -159,6 +195,12 @@ If the archive is missing entirely (fresh clone), restore it from the plugin
 distribution or a backup; the live API (`sp-mod.com/api/v0`) can rebuild
 metadata, but source clones only come from the repo URLs recorded in a
 MANIFEST.
+
+## 其它库的更新线（packs / books / notes）
+
+- **整合包档案**：`scripts/packs/scan-pack.mjs`（只读扫描，产物 `.artifacts/packs/<slug>/scan.json`）→ `render-pack-tables.mjs --mode summary|detail` → `verify-pack-doc.mjs`。落点是 `knowledge/spt-kb/curated/packs/<slug>.md`。两条硬规则：分隔符是**区块页脚**；Forge / Hub / Nexus 三套 id 不可混。
+- **书库**：根路径以 `knowledge/kb-registry.json` 的 `books-kb` 条目为准（本机在 `E:\云文件\GitHub\Some_books_knowledgeBase`，其它机器可能不同）；正文是 `中文精读摘要/` + `体系/`，改完用 `build-index.mjs --kb books-kb` 重建索引。`已归档书籍/` 是原文证据，gitignored，不进索引。
+- **作者笔记**：`norvinsk-notes` 只扫白名单六目录，排除 `⑥我与AI`、`⑦摘抄和杂谈`、`⑧骑行、运动` 与图片 / PDF。
 
 ## Template restoration
 
@@ -183,7 +225,8 @@ SPT:   <SPT_Root>\SPT_Runtime\SPT.Server.exe and SPT.Launcher.exe exist
 MO2:   <MO2_Root>\ModOrganizer.exe exists
        <MO2_Root>\plugins\mo2_agent_control.py exists
 Templates: templates/server-mod/ and templates/client-mod/ exist
-KB:    knowledge/spt-kb/index.json parses and lists 4.1 curated docs
+KB:    kb-registry.json lists 8 enabled libs; spt-kb/index.json parses (validate-index.mjs exit 0);
+       knowledge/indexes/*.json exist for the other libs
 Config: SPT_MO2_ROOT / SPT_ROOT env config matches the recorded paths
 ```
 
@@ -265,4 +308,6 @@ raw writers like `mo2_edit_meta` keep only the first line on MO2 read-back.
 - `using-spt-modding-superpowers` — session bootstrap, available tools, and hard SPT modding rules.
 - `knowledge/spt-kb/README.md`, `knowledge/spt-kb/VERSIONS.md`,
   `knowledge/spt-kb/archive/forge/README.md` — KB structure, version policy, archive layout.
+- `scripts/spt-kb/forge-delta.mjs` + `scripts/spt-kb/README.md` — 增量窗口与口径。
+- 本仓库的 `skills/` 通过 `.agents/skills` junction 暴露给 DSH；若本技能未被发现，重建：`cmd /c mklink /J .agents\skills skills`。
 - `docs/internal/superpowers/specs/2026-06-25-spt-modding-superpowers-design.md` — design reference.
