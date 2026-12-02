@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "schema_version": 2,
   "entries": [
     {
@@ -3120,6 +3120,16 @@
         "包档案"
       ],
       "summary": "四个整合包的索引与关系页：Inescapable（SPT 5.0 自建线）、Norvinsk_Forever（4.1.6 主线，以 Life 3.11.4 为蓝本重建）、Life_in_Norvinsk（3.11.4 主力）、Exclusive_Tarkov（3.11.4 入门，Life 的子集版）；三包共有 41 组组件，Life 与 Exclusive 名称交集 95 组，NF 与 Life 交集 59 组。"
+    },
+    {
+      "path": "curated/api-notes-5.0/unity6-migration.md",
+      "title": "Unity 6 迁移状态：工具链底座先行，客户端仍在 2022.3 [5.0]",
+      "version": [
+        "5.0"
+      ],
+      "domain": "client",
+      "topic": "engine",
+      "source": "curated"
     }
   ],
   "tarkov_dev": {
