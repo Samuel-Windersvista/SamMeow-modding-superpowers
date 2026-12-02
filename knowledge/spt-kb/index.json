@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-31",
+  "generated": "2026-11-30",
   "schema_version": 2,
   "entries": [
     {
@@ -3139,7 +3139,7 @@
   "kb": {
     "id": "spt-kb",
     "title": "SPT mod 开发 / API / 版本 / 冲突（modder 向）",
-    "root": "E:\\云文件\\GitHub\\SamMeow-modding-superpowers\\knowledge\\spt-kb"
+    "root": "D:\\GitHub\\SamMeow-modding-superpowers\\knowledge\\spt-kb"
   },
   "versionNote": "version 标签来自 versionDefaults + versionPatterns 对文件名/标题的词法匹配（如 'v4.2.0' 指该文档叙述的对象版本），是检索线索而非权威版本声明；要改标签请改注册表规则后重跑，或直接手改本条目（条目一经写入不再被 builder 改写）。"
 }

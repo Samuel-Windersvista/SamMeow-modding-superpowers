@@ -1,0 +1,4934 @@
+{
+ "generated": "2026-12-01",
+ "packs": [
+  {
+   "id": "norvinsk-forever",
+   "root": "D:/EFT_Offline/Norvinsk_Forever",
+   "mods": [
+    {
+     "dir": "[10]UI大修-UIFixes",
+     "server": [],
+     "client": [
+      "mods/[10]UI大修-UIFixes/BepInEx/plugins/Tyfon.UIFixes.dll",
+      "mods/[10]UI大修-UIFixes/BepInEx/plugins/Tyfon.UIFixes.Net.dll",
+      "mods/[10]UI大修-UIFixes/SPT_Runtime/user/mods/Tyfon.UIFixes.Server/Tyfon.UIFixes.Server.dll"
+     ]
+    },
+    {
+     "dir": "[10]从武器架装备武器-EquipFromWeaponRack",
+     "server": [],
+     "client": [
+      "mods/[10]从武器架装备武器-EquipFromWeaponRack/BepInEx/plugins/DrakiaXYZ-EquipFromWeaponRack.dll"
+     ]
+    },
+    {
+     "dir": "[10]拾取时快速放入容器-ContainerQuickLoot",
+     "server": [],
+     "client": [
+      "mods/[10]拾取时快速放入容器-ContainerQuickLoot/BepInEx/plugins/CactusPie.ContainerQuickLoot.dll"
+     ]
+    },
+    {
+     "dir": "[10]显示价格-showmethemoney",
+     "server": [],
+     "client": [
+      "mods/[10]显示价格-showmethemoney/BepInEx/plugins/SwiftXP.ShowMeTheMoney.dll",
+      "mods/[10]显示价格-showmethemoney/SPT_Runtime/user/mods/swiftxp-showmethemoney/SwiftXP.SPT.ShowMeTheMoney.Server.dll"
+     ]
+    },
+    {
+     "dir": "[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）",
+     "server": [],
+     "client": [
+      "mods/[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）/BepInEx/plugins/QuickSell/QuickSell.dll",
+      "mods/[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）/SPT_Runtime/user/mods/QuickSell/BlackHawk.QuickSell.Server.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品容器间快速移动-QuickMoveToContainer",
+     "server": [],
+     "client": [
+      "mods/[10]物品容器间快速移动-QuickMoveToContainer/BepInEx/plugins/DrakiaXYZ-QuickMoveToContainer.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品自动分类功能-IOF",
+     "server": [],
+     "client": [
+      "mods/[10]物品自动分类功能-IOF/BepInEx/plugins/flir.iof/flir.iof.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品高效整理（告别华容道）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[10]自动存放-AutoDeposit",
+     "server": [],
+     "client": [
+      "mods/[10]自动存放-AutoDeposit/BepInEx/plugins/Tyfon.AutoDeposit.dll"
+     ]
+    },
+    {
+     "dir": "[11]任务跳过功能-Skipper",
+     "server": [],
+     "client": [
+      "mods/[11]任务跳过功能-Skipper/BepInEx/plugins/Terkoiz.Skipper/terkoiz-skipper.dll"
+     ]
+    },
+    {
+     "dir": "[11]内置动态地图-DynamicMaps",
+     "server": [],
+     "client": [
+      "mods/[11]内置动态地图-DynamicMaps/BepInEx/plugins/mpstark-dynamicmaps/DynamicMaps.dll",
+      "mods/[11]内置动态地图-DynamicMaps/EscapeFromTarkov_Data/Managed/Unity.InternalAPIEngineBridge.003.dll",
+      "mods/[11]内置动态地图-DynamicMaps/EscapeFromTarkov_Data/Managed/Unity.VectorGraphics.dll",
+      "mods/[11]内置动态地图-DynamicMaps/SPT_Runtime/user/mods/mpstark-dynamicmaps/mpstark-dynamicmaps.dll"
+     ]
+    },
+    {
+     "dir": "[11]声音可视化-accessibilityindicators",
+     "server": [],
+     "client": [
+      "mods/[11]声音可视化-accessibilityindicators/BepInEx/plugins/acidphantasm-accessibilityindicators/acidphantasm-accessibilityindicators.dll"
+     ]
+    },
+    {
+     "dir": "[11]扫敌雷达-RadarStandalone",
+     "server": [],
+     "client": [
+      "mods/[11]扫敌雷达-RadarStandalone/BepInEx/plugins/Tyrian-Radar.dll"
+     ]
+    },
+    {
+     "dir": "[11]物品感应-AmandsSense",
+     "server": [],
+     "client": [
+      "mods/[11]物品感应-AmandsSense/BepInEx/plugins/AmandsSense/AmandsSense.dll"
+     ]
+    },
+    {
+     "dir": "[11]破坏沉浸感MOD_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[12]任务列表修复-TaskListFixes",
+     "server": [],
+     "client": [
+      "mods/[12]任务列表修复-TaskListFixes/BepInEx/plugins/DrakiaXYZ-TaskListFixes.dll"
+     ]
+    },
+    {
+     "dir": "[12]修复、优化_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[12]商人列表滚动-TraderScrolling",
+     "server": [],
+     "client": [
+      "mods/[12]商人列表滚动-TraderScrolling/BepInEx/plugins/Kaeno-TraderScrolling.dll"
+     ]
+    },
+    {
+     "dir": "[12]防卡手-HandsAreNotBusy",
+     "server": [],
+     "client": [
+      "mods/[12]防卡手-HandsAreNotBusy/BepInEx/plugins/HandsAreNotBusy.dll"
+     ]
+    },
+    {
+     "dir": "[12]面具修复-KnightMaskFix(4.1.3+)",
+     "server": [],
+     "client": [
+      "mods/[12]面具修复-KnightMaskFix(4.1.3+)/SPT_Runtime/user/mods/KnightMaskFix/KnightMaskFix.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具-AI刷新和行为检修-BotDebug",
+     "server": [],
+     "client": [
+      "mods/[13]MOD工具-AI刷新和行为检修-BotDebug/BepInEx/plugins/DrakiaXYZ-BotDebug.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具-mod性能监视器-ModProfiler",
+     "server": [],
+     "client": [
+      "mods/[13]MOD工具-mod性能监视器-ModProfiler/BepInEx/plugins/maschine-ModProfiler/maschine-ModProfiler.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具-快捷撤离-DebugExtractSurvived",
+     "server": [],
+     "client": [
+      "mods/[13]MOD工具-快捷撤离-DebugExtractSurvived/BepInEx/plugins/debug_extract_Survived.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具-综合调试工具包-SamMeow.DebugToolkit",
+     "server": [],
+     "client": [
+      "mods/[13]MOD工具-综合调试工具包-SamMeow.DebugToolkit/BepInEx/plugins/SamMeow.DebugToolkit.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[13]战局外检修标签-DebugTooltip",
+     "server": [],
+     "client": [
+      "mods/[13]战局外检修标签-DebugTooltip/BepInEx/plugins/Tyfon.DebugTooltip.dll"
+     ]
+    },
+    {
+     "dir": "[13]更好的F12菜单-BetterBepInEx",
+     "server": [],
+     "client": [
+      "mods/[13]更好的F12菜单-BetterBepInEx/BepInEx/plugins/BetterBepInEx.dll"
+     ]
+    },
+    {
+     "dir": "[14]ConfigurationManager.zh-cn 汉化附属v2.13 Mono版本",
+     "server": [],
+     "client": [
+      "mods/[14]ConfigurationManager.zh-cn 汉化附属v2.13 Mono版本/BepInEx/plugins/ConfigurationManager.zh-cn.dll"
+     ]
+    },
+    {
+     "dir": "[14]Simple TranslatorCS 文本汉化v1.4.1",
+     "server": [],
+     "client": [
+      "mods/[14]Simple TranslatorCS 文本汉化v1.4.1/SPT_Runtime/user/mods/Volcano-SimpleTranslator/SimpleTranslatorCS.dll"
+     ]
+    },
+    {
+     "dir": "[14]汉化模组_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》-客户端MOD-F12设置cfg所在",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》ABPS预设",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》APBS预设",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》ORBIT预设",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》SAIN预设-Norvinsk Forever's Preset",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》Vagabond预设",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》数值、沉浸感再平衡_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《永远的诺文斯克》腰包小容器-PackNStrap预设",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-《永远的诺文斯克》修改本体及MOD排序文件和整合包说明文档",
+     "server": [],
+     "client": [
+      "mods/[1]前置-《永远的诺文斯克》修改本体及MOD排序文件和整合包说明文档/EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-《永远的诺文斯克》好奇猫自用游戏设置及按键",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置MOD（不要关）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置框架-UnityToolkit",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-UnityToolkit/BepInEx/patchers/UnityToolkit/System.Runtime.CompilerServices.Unsafe.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/patchers/UnityToolkit/UnityToolkit-Prepatcher.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UniTask.Addressables.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UniTask.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UniTask.DOTween.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UniTask.Linq.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UniTask.TextMeshPro.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/Unity.Collections.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/UnityToolkit.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/VContainer.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/ZLinq.dll",
+      "mods/[1]前置框架-UnityToolkit/BepInEx/plugins/UnityToolkit/ZLinq.Unity.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-WTT公共库-WTT-ClientCommonLib",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-WTT公共库-WTT-ClientCommonLib/BepInEx/patchers/FixPluginTypesSerialization.dll",
+      "mods/[1]前置框架-WTT公共库-WTT-ClientCommonLib/BepInEx/plugins/WTT-ClientCommonLib/WTT-ClientCommonLib.dll",
+      "mods/[1]前置框架-WTT公共库-WTT-ClientCommonLib/BepInEx/plugins/WTT-ClientCommonLib/WTT-ClientCommonLibFika.dll",
+      "mods/[1]前置框架-WTT公共库-WTT-ClientCommonLib/SPT_Runtime/user/mods/WTT-ServerCommonLib/WTT-ServerCommonLib.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-更多机器人API-MoreBotsAPI",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-更多机器人API-MoreBotsAPI/BepInEx/patchers/MoreBotsPrepatch/MoreBotsPrepatch.dll",
+      "mods/[1]前置框架-更多机器人API-MoreBotsAPI/BepInEx/plugins/MoreBotsPlugin/MoreBotsPlugin.dll",
+      "mods/[1]前置框架-更多机器人API-MoreBotsAPI/SPT_Runtime/user/mods/MoreBotsServer/MoreBotsServer.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-游戏内交互界面公共库-WebOverlay",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-游戏内交互界面公共库-WebOverlay/BepInEx/plugins/Anvil-WebOverlay/Anvil-WebOverlay.dll",
+      "mods/[1]前置框架-游戏内交互界面公共库-WebOverlay/BepInEx/plugins/Anvil-WebOverlay/WebView2Loader.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-现实主义公共库-realism-common-lib",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-现实主义公共库-realism-common-lib/BepInEx/plugins/Realism/spt-realism-common-lib.dll"
+     ]
+    },
+    {
+     "dir": "[2]WTT正式版内容",
+     "server": [],
+     "client": [
+      "mods/[2]WTT正式版内容/BepInEx/patchers/WTT-ContentBackportPatcher/WTT-ContentBackportPatcher.dll",
+      "mods/[2]WTT正式版内容/BepInEx/plugins/WTT-ContentBackportClient/WTT-ContentBackport-MainMenu.dll",
+      "mods/[2]WTT正式版内容/BepInEx/plugins/WTT-ContentBackportClient/WTT-ContentBackportClient.dll",
+      "mods/[2]WTT正式版内容/SPT_Runtime/user/mods/WTT-ContentBackport/WTT-ContentBackport.dll"
+     ]
+    },
+    {
+     "dir": "[2]新内容_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-藏身处猫咪-Tarkin'sHideoutCat",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-藏身处猫咪-Tarkin'sHideoutCat/BepInEx/plugins/tarkin-HideoutCat/AssetBundleLoader.dll",
+      "mods/[2]新物品-藏身处猫咪-Tarkin'sHideoutCat/BepInEx/plugins/tarkin-HideoutCat/HideoutCat.dll"
+     ]
+    },
+    {
+     "dir": "[2]新物品-镀金钥匙容器-GildedKeyStorage",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage/BepInEx/plugins/DrakiaXYZ-GildedKeyStorage-Client.dll",
+      "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage/SPT_Runtime/user/mods/DrakiaXYZ-GildedKeyStorage/DrakiaXYZ-GildedKeyStorage-Server.dll"
+     ]
+    },
+    {
+     "dir": "[2]新衣服-MGS服装-RCTA - Metal Gear [FORTNITE]",
+     "server": [],
+     "client": [
+      "mods/[2]新衣服-MGS服装-RCTA - Metal Gear [FORTNITE]/SPT_Runtime/user/mods/RCTA - Metal Gear [FORTNITE]/RCTA.MetalGear.dll"
+     ]
+    },
+    {
+     "dir": "[2]新衣服-RCTA - Synaptic Rig T1 (CODIW)",
+     "server": [],
+     "client": [
+      "mods/[2]新衣服-RCTA - Synaptic Rig T1 (CODIW)/SPT_Runtime/user/mods/RCTA - Synaptic Rig T1 [CODIW]/RCTA.SynapticRig.dll"
+     ]
+    },
+    {
+     "dir": "[2]新装备、衣服-TacticalGearComponent",
+     "server": [],
+     "client": [
+      "mods/[2]新装备、衣服-TacticalGearComponent/SPT_Runtime/user/mods/TGC-NG/TGC-NG.dll"
+     ]
+    },
+    {
+     "dir": "[2]新酒水-MoreEnergyDrinks(近似替代)",
+     "server": [],
+     "client": [
+      "mods/[2]新酒水-MoreEnergyDrinks(近似替代)/SPT_Runtime/user/mods/HoodsMoreEnergyDrinks/HoodsEnergyDrinks-CSharp.dll"
+     ]
+    },
+    {
+     "dir": "[2]腰包-WTT-PackNStrap",
+     "server": [],
+     "client": [
+      "mods/[2]腰包-WTT-PackNStrap/BepInEx/plugins/WTT-PackNStrapClient/Trenchfoot-BeltSlot.dll",
+      "mods/[2]腰包-WTT-PackNStrap/BepInEx/plugins/WTT-PackNStrapClient/WTT-PackNStrapClient.dll",
+      "mods/[2]腰包-WTT-PackNStrap/SPT_Runtime/user/mods/WTT-PackNStrapServer/WTT-PackNStrapServer.dll"
+     ]
+    },
+    {
+     "dir": "[3.1]新配件_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-AKResonant",
+     "server": [],
+     "client": [
+      "mods/[3]新武器-AKResonant/SPT_Runtime/user/mods/AKResonant/AKResonant.dll"
+     ]
+    },
+    {
+     "dir": "[3]新武器-WTT武器库-WTT - Armory客户端",
+     "server": [],
+     "client": [
+      "mods/[3]新武器-WTT武器库-WTT - Armory客户端/BepInEx/plugins/WTT-ArmoryClient/WTT-ArmoryClient.dll",
+      "mods/[3]新武器-WTT武器库-WTT - Armory客户端/SPT_Runtime/user/mods/WTT-Armory/WTT-Armory.dll"
+     ]
+    },
+    {
+     "dir": "[3]新武器-俄罗斯特种部队武器包-Russian-SF-Pack",
+     "server": [],
+     "client": [
+      "mods/[3]新武器-俄罗斯特种部队武器包-Russian-SF-Pack/SPT_Runtime/user/mods/Russian-SF-Pack/Russian-SF-Pack.dll"
+     ]
+    },
+    {
+     "dir": "[3]新配件-ConsortiumOfThings",
+     "server": [],
+     "client": [
+      "mods/[3]新配件-ConsortiumOfThings/SPT_Runtime/user/mods/EukyreECOT/EukyreECOT.dll"
+     ]
+    },
+    {
+     "dir": "[3]新配件-Eco-Attachment Emporium",
+     "server": [],
+     "client": [
+      "mods/[3]新配件-Eco-Attachment Emporium/SPT_Runtime/user/mods/Eco-Attachment-Emporium/Eco-Attachment-Emporium.dll"
+     ]
+    },
+    {
+     "dir": "[3]武器整合-Epic's All in One",
+     "server": [],
+     "client": [
+      "mods/[3]武器整合-Epic's All in One/SPT_Runtime/user/mods/EpicRangeTime-Epic's All In One/EpicsAIO.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-Artem",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-Artem/SPT_Runtime/user/mods/WTT-Artem/WTT-Artem.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-毒蝎-acidphantasm-scorpion",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-毒蝎-acidphantasm-scorpion/SPT_Runtime/user/mods/acidphantasm-scorpion/acidphantasm-scorpion.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-油漆匠-Painter",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-油漆匠-Painter/SPT_Runtime/user/mods/Painter-4.0/Painter-4.0.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-竞技场商人-ref-sptfriendly-quests",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-竞技场商人-ref-sptfriendly-quests/SPT_Runtime/user/mods/acidphantasm-reffriendlyquests/acidphantasm-reffriendlyquests.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-荷官-Croupier (random loadouts + flea quicksell)",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-荷官-Croupier (random loadouts + flea quicksell)/SPT_Runtime/user/mods/Croupier/Croupier.dll"
+     ]
+    },
+    {
+     "dir": "[4]新商人-藏身处物资商人-acidphantasm-harryhideout",
+     "server": [],
+     "client": [
+      "mods/[4]新商人-藏身处物资商人-acidphantasm-harryhideout/SPT_Runtime/user/mods/acidphantasm-harryhideout/acidphantasm-harryhideout.dll"
+     ]
+    },
+    {
+     "dir": "[4]新敌人-WTT-黑色军团-BlackDiv",
+     "server": [],
+     "client": [
+      "mods/[4]新敌人-WTT-黑色军团-BlackDiv/BepInEx/patchers/BlackDiv/BlackDiv.dll",
+      "mods/[4]新敌人-WTT-黑色军团-BlackDiv/BepInEx/plugins/BlackDiv/BlackDiv.dll",
+      "mods/[4]新敌人-WTT-黑色军团-BlackDiv/SPT_Runtime/user/mods/BlackDivServer/BlackDivServer.dll"
+     ]
+    },
+    {
+     "dir": "[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)",
+     "server": [],
+     "client": [
+      "mods/[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)/SPT_Runtime/user/mods/BoxesAtRef/BoxesAtRef.dll"
+     ]
+    },
+    {
+     "dir": "[4]自定义商人、任务_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]开放世界大修-Vagabond",
+     "server": [],
+     "client": [
+      "mods/[5]开放世界大修-Vagabond/BepInEx/plugins/Vagabond/Vagabond.Client.dll",
+      "mods/[5]开放世界大修-Vagabond/BepInEx/plugins/Vagabond/Vagabond.Common.dll",
+      "mods/[5]开放世界大修-Vagabond/SPT_Runtime/user/mods/Vagabond/Vagabond.Common.dll",
+      "mods/[5]开放世界大修-Vagabond/SPT_Runtime/user/mods/Vagabond/Vagabond.Server.dll"
+     ]
+    },
+    {
+     "dir": "[5]整合包核心MOD-基于原玩法的大修（开关此类需重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]派系领土战争-TushonkaTerritories",
+     "server": [],
+     "client": [
+      "mods/[5]派系领土战争-TushonkaTerritories/BepInEx/plugins/TushonkaTerritories/TushonkaTerritoriesClient.dll",
+      "mods/[5]派系领土战争-TushonkaTerritories/SPT_Runtime/user/mods/TushonkaTerritories/TushonkaTerritoriesServer.dll"
+     ]
+    },
+    {
+     "dir": "[5]现实主义系列-姿势大修-stance-overhaul",
+     "server": [],
+     "client": [
+      "mods/[5]现实主义系列-姿势大修-stance-overhaul/BepInEx/plugins/Realism/spt-stance-overhaul.dll"
+     ]
+    },
+    {
+     "dir": "[5]软核大修-InescapableTarkovsSoftcore",
+     "server": [],
+     "client": [
+      "mods/[5]软核大修-InescapableTarkovsSoftcore/SPT_Runtime/user/mods/com.sammeow.inescapable-softcore/InescapableTarkovsSoftcore.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI增强-SAIN",
+     "server": [],
+     "client": [
+      "mods/[6]AI增强-SAIN/BepInEx/plugins/SAIN/SAIN.dll",
+      "mods/[6]AI增强-SAIN/BepInEx/plugins/SAIN/SAIN.Preset.Shared.dll",
+      "mods/[6]AI增强-SAIN/SPT_Runtime/user/mods/Solarint-SAIN-ServerMod/SAIN.Preset.Shared.dll",
+      "mods/[6]AI增强-SAIN/SPT_Runtime/user/mods/Solarint-SAIN-ServerMod/SAIN.ServerInterop.dll",
+      "mods/[6]AI增强-SAIN/SPT_Runtime/user/mods/Solarint-SAIN-ServerMod/SAINServerMod.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI拟人MOD的前置框架-BigBrain",
+     "server": [],
+     "client": [
+      "mods/[6]AI拟人MOD的前置框架-BigBrain/BepInEx/plugins/DrakiaXYZ-BigBrain.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI目标驱动行为-ORBIT2.0",
+     "server": [],
+     "client": [
+      "mods/[6]AI目标驱动行为-ORBIT2.0/BepInEx/plugins/ORBIT/ORBIT.dll",
+      "mods/[6]AI目标驱动行为-ORBIT2.0/SPT_Runtime/user/mods/ORBIT/Orbit.Server.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI自动搜索物品-LootingBots",
+     "server": [],
+     "client": [
+      "mods/[6]AI自动搜索物品-LootingBots/BepInEx/plugins/Skwizzy.LootingBots/Skwizzy.LootingBots.dll",
+      "mods/[6]AI自动搜索物品-LootingBots/SPT_Runtime/user/mods/Skwizzy.LootingBots/Skwizzy.LootingBots.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI行为（吃帧数，帧数低可选择关这类，开丧尸模式请关闭整个大类）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[6]AI路径扩展-Waypoints",
+     "server": [],
+     "client": [
+      "mods/[6]AI路径扩展-Waypoints/BepInEx/plugins/DrakiaXYZ-Waypoints/DrakiaXYZ-Waypoints.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI锁头重定向-HeadshotDamageRedirection",
+     "server": [],
+     "client": [
+      "mods/[6]AI锁头重定向-HeadshotDamageRedirection/BepInEx/plugins/AntiGravPilot.HeadShotRedirect.dll"
+     ]
+    },
+    {
+     "dir": "[6]Acid的AI生成系统-botplacementsystem",
+     "server": [],
+     "client": [
+      "mods/[6]Acid的AI生成系统-botplacementsystem/BepInEx/plugins/acidphantasm-botplacementsystem/acidphantasm-botplacementsystem.dll",
+      "mods/[6]Acid的AI生成系统-botplacementsystem/SPT_Runtime/user/mods/acidphantasm-botplacementsystem/acidphantasm-botplacementsystem.dll"
+     ]
+    },
+    {
+     "dir": "[6]Acid的AI装备管理系统-progressivebotsystem",
+     "server": [],
+     "client": [
+      "mods/[6]Acid的AI装备管理系统-progressivebotsystem/SPT_Runtime/user/mods/acidphantasm-progressivebotsystem/acidphantasm-progressivebotsystem.dll"
+     ]
+    },
+    {
+     "dir": "[6]友方AI系统-PITFireteam",
+     "server": [],
+     "client": [
+      "mods/[6]友方AI系统-PITFireteam/BepInEx/plugins/pitFireTeam/pitFireTeam.dll",
+      "mods/[6]友方AI系统-PITFireteam/SPT_Runtime/user/mods/pitFireTeam-ServerMod/pitFireTeam.Server.dll"
+     ]
+    },
+    {
+     "dir": "[7]光学镜前可叠加夜视热成像-MagicOpticMount",
+     "server": [],
+     "client": [
+      "mods/[7]光学镜前可叠加夜视热成像-MagicOpticMount/BepInEx/plugins/7Bpencil.MagicOpticMount/7Bpencil.MagicOpticMount.dll",
+      "mods/[7]光学镜前可叠加夜视热成像-MagicOpticMount/SPT_Runtime/user/mods/7Bpencil.MagicOpticMount/7Bpencil.MagicOpticMount.dll"
+     ]
+    },
+    {
+     "dir": "[7]可以合并消耗品-MergeConsumables",
+     "server": [],
+     "client": [
+      "mods/[7]可以合并消耗品-MergeConsumables/BepInEx/plugins/MergeConsumables/MergeConsumables.dll",
+      "mods/[7]可以合并消耗品-MergeConsumables/SPT_Runtime/user/mods/MergeConsumablesServer/MergeConsumablesServer.dll"
+     ]
+    },
+    {
+     "dir": "[7]平衡的夜视装备视效-BRNVG",
+     "server": [],
+     "client": [
+      "mods/[7]平衡的夜视装备视效-BRNVG/BepInEx/plugins/BorkelRNVG/BorkelRNVG.dll",
+      "mods/[7]平衡的夜视装备视效-BRNVG/SPT_Runtime/user/mods/BorkelRNVGServer/BorkelRNVGServer.dll"
+     ]
+    },
+    {
+     "dir": "[7]更好的手电筒光-BetterFlashlights",
+     "server": [],
+     "client": [
+      "mods/[7]更好的手电筒光-BetterFlashlights/BepInEx/plugins/BetterFlashlights/BetterFlashlights.dll"
+     ]
+    },
+    {
+     "dir": "[7]更好的机瞄-BetterRearSights",
+     "server": [],
+     "client": [
+      "mods/[7]更好的机瞄-BetterRearSights/SPT_Runtime/user/mods/SPTBetterRearSights/SPTBetterRearSights.dll"
+     ]
+    },
+    {
+     "dir": "[7]更好的枪匠界面-Tradermodding",
+     "server": [],
+     "client": [
+      "mods/[7]更好的枪匠界面-Tradermodding/BepInEx/plugins/ChooChoo-TraderModding.dll",
+      "mods/[7]更好的枪匠界面-Tradermodding/SPT_Runtime/user/mods/ChooChoo-TraderModding/ChooChoo-TraderModding.dll"
+     ]
+    },
+    {
+     "dir": "[7]武器配件位置自定义-WeaponCustomizer",
+     "server": [],
+     "client": [
+      "mods/[7]武器配件位置自定义-WeaponCustomizer/BepInEx/plugins/Tyfon.WeaponCustomizer.dll",
+      "mods/[7]武器配件位置自定义-WeaponCustomizer/SPT_Runtime/user/mods/Tyfon.WeaponCustomizer.Server/Tyfon.WeaponCustomizer.Server.dll"
+     ]
+    },
+    {
+     "dir": "[7]瞄准视野大修-FOV-Fix",
+     "server": [],
+     "client": [
+      "mods/[7]瞄准视野大修-FOV-Fix/BepInEx/plugins/FOVFix.dll"
+     ]
+    },
+    {
+     "dir": "[7]装备、物品功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[8]Boss身上有lega徽章-bosseshavelegamedals",
+     "server": [],
+     "client": [
+      "mods/[8]Boss身上有lega徽章-bosseshavelegamedals/SPT_Runtime/user/mods/acidphantasm-bosseshavelegamedals/acidphantasm-bosseshavelegamedals.dll"
+     ]
+    },
+    {
+     "dir": "[8]boss刷新通知-BossNotifier",
+     "server": [],
+     "client": [
+      "mods/[8]boss刷新通知-BossNotifier/BepInEx/plugins/BossNotifier/BossNotifier.dll"
+     ]
+    },
+    {
+     "dir": "[8]人物技能扩展和撬锁-SkillsExtended",
+     "server": [],
+     "client": [
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/BepInEx/patchers/SkillsExtended.Client.Prepatch.dll",
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/BepInEx/plugins/SkillsExtended/SkillsExtended.Client.API.dll",
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/BepInEx/plugins/SkillsExtended/SkillsExtended.Client.Skills.dll",
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/BepInEx/plugins/SkillsExtended/SkillsExtended.Common.dll",
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/SPT_Runtime/user/mods/SkillsExtended/SkillsExtended.Common.dll",
+      "mods/[8]人物技能扩展和撬锁-SkillsExtended/SPT_Runtime/user/mods/SkillsExtended/SkillsExtended.Server.dll"
+     ]
+    },
+    {
+     "dir": "[8]任务跟踪显示-QuestTracker",
+     "server": [],
+     "client": [
+      "mods/[8]任务跟踪显示-QuestTracker/BepInEx/Plugins/DrakiaXYZ-QuestTracker/DrakiaXYZ-QuestTracker.dll"
+     ]
+    },
+    {
+     "dir": "[8]可以攀爬更高的地方-Increase Climb Height",
+     "server": [],
+     "client": [
+      "mods/[8]可以攀爬更高的地方-Increase Climb Height/SPT_Runtime/user/mods/Increase Climb Height/IncreaseClimbHeight.dll"
+     ]
+    },
+    {
+     "dir": "[8]填装子弹动作-LoadAmmoAnim",
+     "server": [],
+     "client": [
+      "mods/[8]填装子弹动作-LoadAmmoAnim/BepInEx/plugins/LoadAmmoAnim/LoadAmmoAnimClient.dll",
+      "mods/[8]填装子弹动作-LoadAmmoAnim/BepInEx/plugins/LoadAmmoAnim/LoadAmmoAnimClientFika.dll",
+      "mods/[8]填装子弹动作-LoadAmmoAnim/SPT_Runtime/user/mods/LoadAmmoAnimServer/LoadAmmoAnimServer.dll"
+     ]
+    },
+    {
+     "dir": "[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics",
+     "server": [],
+     "client": [
+      "mods/[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics/BepInEx/plugins/HollywoodFX/HollywoodFX.dll",
+      "mods/[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics/BepInEx/plugins/HollywoodGraphics/HollywoodGraphics.dll"
+     ]
+    },
+    {
+     "dir": "[8]战场环境临场感增强-SPTBattleAmbience",
+     "server": [],
+     "client": [
+      "mods/[8]战场环境临场感增强-SPTBattleAmbience/BepInEx/plugins/SPTBattleAmbience/SPTBattleAmbience.dll"
+     ]
+    },
+    {
+     "dir": "[8]战局内功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[8]技能速度调节器-SkillMultiplier",
+     "server": [],
+     "client": [
+      "mods/[8]技能速度调节器-SkillMultiplier/BepInEx/plugins/dazzuh.skillmultiplier.dll",
+      "mods/[8]技能速度调节器-SkillMultiplier/SPT_Runtime/user/mods/dazzuh-skillmultiplier/SkillMultiplier-server.dll"
+     ]
+    },
+    {
+     "dir": "[8]无限战局时间-RaidsAreInfinite",
+     "server": [],
+     "client": [
+      "mods/[8]无限战局时间-RaidsAreInfinite/BepInEx/plugins/RaidsAreInfinite.Client.dll",
+      "mods/[8]无限战局时间-RaidsAreInfinite/SPT_Runtime/user/mods/RaidsAreInfinite/RaidsAreInfinite.dll"
+     ]
+    },
+    {
+     "dir": "[8]无须检视排障-InspectionlessMalfs",
+     "server": [],
+     "client": [
+      "mods/[8]无须检视排障-InspectionlessMalfs/BepInEx/plugins/InspectionlessMalfsReborn.dll"
+     ]
+    },
+    {
+     "dir": "[8]武器死区-Deadzone",
+     "server": [],
+     "client": [
+      "mods/[8]武器死区-Deadzone/BepInEx/plugins/Manimal-Deadzone/ManimalDeadzone.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接使用未捡物品-UseLooseLoot",
+     "server": [],
+     "client": [
+      "mods/[8]直接使用未捡物品-UseLooseLoot/BepInEx/plugins/Gaylatea-UseLooseLoot.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接搜索已打开容器-SearchOpenContainers",
+     "server": [],
+     "client": [
+      "mods/[8]直接搜索已打开容器-SearchOpenContainers/BepInEx/plugins/DrakiaXYZ-SearchOpenContainers.dll"
+     ]
+    },
+    {
+     "dir": "[8]看表动作-WatchAnims",
+     "server": [],
+     "client": [
+      "mods/[8]看表动作-WatchAnims/BepInEx/plugins/Manimal.WatchAnims/Manimal.WatchAnims.dll"
+     ]
+    },
+    {
+     "dir": "[8]背包枪槽-BackpackGunSlot",
+     "server": [],
+     "client": [
+      "mods/[8]背包枪槽-BackpackGunSlot/BepInEx/plugins/BackpackGunSlot/BackpackGunSlot.dll",
+      "mods/[8]背包枪槽-BackpackGunSlot/SPT_Runtime/user/mods/BackpackGunSlot/BackpackGunSlot.dll"
+     ]
+    },
+    {
+     "dir": "[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere",
+     "server": [],
+     "client": [
+      "mods/[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere/BepInEx/plugins/UseItemsAnywhere/UseItemsAnywhere.dll"
+     ]
+    },
+    {
+     "dir": "[8]边走边装子弹-ContinuousLoadAmmo",
+     "server": [],
+     "client": [
+      "mods/[8]边走边装子弹-ContinuousLoadAmmo/BepInEx/plugins/ozen.ContinuousLoadAmmo/ozen.ContinuousLoadAmmo.dll"
+     ]
+    },
+    {
+     "dir": "[8]门的大修-DoorOverhaul",
+     "server": [],
+     "client": [
+      "mods/[8]门的大修-DoorOverhaul/BepInEx/plugins/DoorOverhaul/DoorOverhaul.dll"
+     ]
+    },
+    {
+     "dir": "[8]门的大修-破门大修-DoorBreachOverhaul",
+     "server": [],
+     "client": [
+      "mods/[8]门的大修-破门大修-DoorBreachOverhaul/BepInEx/plugins/DoorBreachOverhaul/DoorBreachOverhaul.dll",
+      "mods/[8]门的大修-破门大修-DoorBreachOverhaul/SPT_Runtime/user/mods/DoorBreachOverhaulServer/SamMeow.DoorBreachOverhaulServer.dll"
+     ]
+    },
+    {
+     "dir": "[8]门的状态随机化-DoorRandomizer",
+     "server": [],
+     "client": [
+      "mods/[8]门的状态随机化-DoorRandomizer/BepInEx/plugins/DrakiaXYZ-DoorRandomizer.dll"
+     ]
+    },
+    {
+     "dir": "[9]主菜单大修-MenuOverhaul",
+     "server": [],
+     "client": [
+      "mods/[9]主菜单大修-MenuOverhaul/BepInEx/plugins/MoxoPixel.MenuOverhaul/MoxoPixel.MenuOverhaul.dll"
+     ]
+    },
+    {
+     "dir": "[9]体积云替换-CloudSix",
+     "server": [],
+     "client": [
+      "mods/[9]体积云替换-CloudSix/BepInEx/plugins/CloudSix/CloudSix.dll"
+     ]
+    },
+    {
+     "dir": "[9]体积雾效替换-FogSix",
+     "server": [],
+     "client": [
+      "mods/[9]体积雾效替换-FogSix/BepInEx/plugins/FogSix/FogSix.dll",
+      "mods/[9]体积雾效替换-FogSix/SPT_Runtime/user/mods/DynamicFog/DynamicFog.dll"
+     ]
+    },
+    {
+     "dir": "[9]全局功能大修-商人LLM对话-llm-trader-chat-test-build",
+     "server": [],
+     "client": [
+      "mods/[9]全局功能大修-商人LLM对话-llm-trader-chat-test-build/BepInEx/plugins/SamMeow.LLMTraderChat/SamMeow.LLMTraderChat.Client.dll",
+      "mods/[9]全局功能大修-商人LLM对话-llm-trader-chat-test-build/BepInEx/plugins/SamMeow.LLMTraderChat/SamMeow.LLMTraderChat.Shared.dll",
+      "mods/[9]全局功能大修-商人LLM对话-llm-trader-chat-test-build/SPT_Runtime/user/mods/SamMeow.LLMTraderChat/SamMeow.LLMTraderChat.Server.dll",
+      "mods/[9]全局功能大修-商人LLM对话-llm-trader-chat-test-build/SPT_Runtime/user/mods/SamMeow.LLMTraderChat/SamMeow.LLMTraderChat.Shared.dll"
+     ]
+    },
+    {
+     "dir": "[9]全局功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[9]地面道路着色器替换-POMSix",
+     "server": [],
+     "client": [
+      "mods/[9]地面道路着色器替换-POMSix/BepInEx/plugins/POMSix/POMSix.dll"
+     ]
+    },
+    {
+     "dir": "[9]子弹专家-MunitionsExpert",
+     "server": [],
+     "client": [
+      "mods/[9]子弹专家-MunitionsExpert/BepInEx/plugins/IcyClawz.MunitionsExpert.dll"
+     ]
+    },
+    {
+     "dir": "[9]屏幕空间反射替换-SSRSix",
+     "server": [],
+     "client": [
+      "mods/[9]屏幕空间反射替换-SSRSix/BepInEx/plugins/SSRSix/SSRSix.dll"
+     ]
+    },
+    {
+     "dir": "[9]改进的自定义用户界面-ImprovedCustomizationUI",
+     "server": [],
+     "client": [
+      "mods/[9]改进的自定义用户界面-ImprovedCustomizationUI/BepInEx/plugins/ImprovedCustomizationUI/ImprovedCustomizationUI.dll",
+      "mods/[9]改进的自定义用户界面-ImprovedCustomizationUI/SPT_Runtime/user/mods/ImprovedCustomizationUI/ImprovedCustomizationUI.Server.dll"
+     ]
+    },
+    {
+     "dir": "[9]环境光遮蔽替换-AOSix",
+     "server": [],
+     "client": [
+      "mods/[9]环境光遮蔽替换-AOSix/BepInEx/plugins/AOSix/AOSix.dll"
+     ]
+    },
+    {
+     "dir": "[9]简单的锻炼QTE-simpleworkoutqte",
+     "server": [],
+     "client": [
+      "mods/[9]简单的锻炼QTE-simpleworkoutqte/BepInEx/plugins/acidphantasm-simpleworkoutqte/acidphantasm-simpleworkoutqte.dll",
+      "mods/[9]简单的锻炼QTE-simpleworkoutqte/SPT_Runtime/user/mods/acidphantasm-simpleworkoutqte/acidphantasm-simpleworkoutqte.dll"
+     ]
+    },
+    {
+     "dir": "[9]预览窗口尺寸调整-previewsizer",
+     "server": [],
+     "client": [
+      "mods/[9]预览窗口尺寸调整-previewsizer/BepInEx/plugins/acidphantasm-previewsizer/acidphantasm-previewsizer.dll"
+     ]
+    }
+   ],
+   "modlist_lines": 130
+  },
+  {
+   "id": "life-in-norvinsk",
+   "root": "D:/EFT_Offline/Life_in_Norvinsk_v0.3.2",
+   "mods": [
+    {
+     "dir": "[10]UI大修-UIFixes",
+     "server": [
+      {
+       "name": "uifixes",
+       "version": "4.2.3",
+       "path": "mods/[10]UI大修-UIFixes/user/mods/tyfon-uifixes"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[10]从武器架装备武器-EquipFromWeaponRack",
+     "server": [],
+     "client": [
+      "mods/[10]从武器架装备武器-EquipFromWeaponRack/BepInEx/plugins/DrakiaXYZ-EquipFromWeaponRack.dll"
+     ]
+    },
+    {
+     "dir": "[10]仓库搜索框-StashSearch",
+     "server": [],
+     "client": [
+      "mods/[10]仓库搜索框-StashSearch/BepInEx/plugins/StashSearch/StashSearch.dll"
+     ]
+    },
+    {
+     "dir": "[10]小火山的仓库搜索框修复-SearchBarFix",
+     "server": [],
+     "client": [
+      "mods/[10]小火山的仓库搜索框修复-SearchBarFix/BepInEx/plugins/SearchBarFix/hyjiacan.py4n.dll",
+      "mods/[10]小火山的仓库搜索框修复-SearchBarFix/BepInEx/plugins/SearchBarFix/SearchBarFix.dll"
+     ]
+    },
+    {
+     "dir": "[10]小火山的仓库搜索框修复和扩展-SearchBarExtended",
+     "server": [],
+     "client": [
+      "mods/[10]小火山的仓库搜索框修复和扩展-SearchBarExtended/BepInEx/plugins/SearchBarExtended.dll"
+     ]
+    },
+    {
+     "dir": "[10]拾取时快速放入容器-ContainerQuickLoot - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[10]拾取时快速放入容器-ContainerQuickLoot - 已AI优化/BepInEx/plugins/CactusPie.ContainerQuickLoot.dll"
+     ]
+    },
+    {
+     "dir": "[10]显示价格-showmethemoney",
+     "server": [
+      {
+       "name": "ShowMeTheMoney",
+       "version": "1.7.0",
+       "path": "mods/[10]显示价格-showmethemoney/user/mods/swiftxp-showmethemoney"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）",
+     "server": [],
+     "client": [
+      "mods/[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）/BepInEx/plugins/SwiftXP.SPT.ShowMeTheMoney.QuickSell.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品容器间快速移动-QuickMoveToContainer",
+     "server": [],
+     "client": [
+      "mods/[10]物品容器间快速移动-QuickMoveToContainer/BepInEx/plugins/DrakiaXYZ-QuickMoveToContainer.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品真实堆叠-True Items Redux",
+     "server": [
+      {
+       "name": "True Items Redone",
+       "version": "1.3.1",
+       "path": "mods/[10]物品真实堆叠-True Items Redux/User/Mods/True-Items-Redux-1.2.1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[10]物品自动分类功能-INVENTORY ORGANIZING FEATURES",
+     "server": [],
+     "client": [
+      "mods/[10]物品自动分类功能-INVENTORY ORGANIZING FEATURES/BepInEx/plugins/Seion.Iof.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品高效整理（告别华容道）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[10]自动存放-AutoDeposit - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[10]自动存放-AutoDeposit - 已AI优化/BepInEx/plugins/Tyfon.AutoDeposit.dll"
+     ]
+    },
+    {
+     "dir": "[11]任务跳过功能-Skipper",
+     "server": [],
+     "client": [
+      "mods/[11]任务跳过功能-Skipper/BepInEx/plugins/Terkoiz.Skipper.dll"
+     ]
+    },
+    {
+     "dir": "[11]内置动态地图-DynamicMaps",
+     "server": [
+      {
+       "name": "SPT-DynamicMaps",
+       "version": "0.5.7",
+       "path": "mods/[11]内置动态地图-DynamicMaps/user/mods/SPTDynamicMaps"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[11]声音可视化-accessibilityindicators",
+     "server": [],
+     "client": [
+      "mods/[11]声音可视化-accessibilityindicators/BepInEx/plugins/acidphantasm-accessibilityindicators/acidphantasm-accessibilityindicators.dll"
+     ]
+    },
+    {
+     "dir": "[11]多种可选准心-SimpleCrosshair",
+     "server": [],
+     "client": [
+      "mods/[11]多种可选准心-SimpleCrosshair/BepInEx/plugins/SimpleCrosshair/SimpleCrosshair.dll"
+     ]
+    },
+    {
+     "dir": "[11]好莱坞投掷武器视觉辅助-VisualAssist",
+     "server": [],
+     "client": [
+      "mods/[11]好莱坞投掷武器视觉辅助-VisualAssist/BepInEx/plugins/VisualAssist/VisualAssist.dll"
+     ]
+    },
+    {
+     "dir": "[11]我就是爹作弊工具-DadGamerMode",
+     "server": [],
+     "client": [
+      "mods/[11]我就是爹作弊工具-DadGamerMode/Bepinex/plugins/dvize.DadGamerMode.dll"
+     ]
+    },
+    {
+     "dir": "[11]扫敌雷达-RadarStandalone",
+     "server": [],
+     "client": [
+      "mods/[11]扫敌雷达-RadarStandalone/BepInEx/plugins/Tyrian-Radar.dll"
+     ]
+    },
+    {
+     "dir": "[11]新任务线-迎新礼物任务-EFCL-WelcomeGifts",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[11]新商人-可购买自己创建的预设枪械-Hephaestus",
+     "server": [
+      {
+       "name": "Hephaestus",
+       "version": "1.1.14",
+       "path": "mods/[11]新商人-可购买自己创建的预设枪械-Hephaestus/user/mods/Hephaestus"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[11]更多界面信息-GamePanelHUD",
+     "server": [],
+     "client": [
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDCompass.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDGrenade.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDHealth.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDHit.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDKill.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDWeapon.dll",
+      "mods/[11]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/core/GamePanelHUDCore.dll"
+     ]
+    },
+    {
+     "dir": "[11]物品感应-AmandsSense",
+     "server": [],
+     "client": [
+      "mods/[11]物品感应-AmandsSense/BepInEx/plugins/AmandsSense.dll"
+     ]
+    },
+    {
+     "dir": "[11]破坏沉浸感MOD_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[12]任务列表修复-TaskListFixes",
+     "server": [],
+     "client": [
+      "mods/[12]任务列表修复-TaskListFixes/BepInEx/plugins/DrakiaXYZ-TaskListFixes.dll"
+     ]
+    },
+    {
+     "dir": "[12]修复、优化_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[12]商人列表滚动-TraderScrolling",
+     "server": [],
+     "client": [
+      "mods/[12]商人列表滚动-TraderScrolling/BepInEx/plugins/Kaeno-TraderScrolling.dll"
+     ]
+    },
+    {
+     "dir": "[12]尸体可删除-SPTCorpseCleaner",
+     "server": [],
+     "client": [
+      "mods/[12]尸体可删除-SPTCorpseCleaner/BepInEx/plugins/SPTCorpseCleaner/SPTCorpseCleaner.dll"
+     ]
+    },
+    {
+     "dir": "[12]白色方块bug修复-WhiteBoxFix",
+     "server": [],
+     "client": [
+      "mods/[12]白色方块bug修复-WhiteBoxFix/BepInEx/plugins/MarsyApp-WhiteBoxFix.dll"
+     ]
+    },
+    {
+     "dir": "[12]防卡手-HandsAreNotBusy",
+     "server": [],
+     "client": [
+      "mods/[12]防卡手-HandsAreNotBusy/BepInEx/plugins/HandsAreNotBusy.dll"
+     ]
+    },
+    {
+     "dir": "[12]骑士面具修复-FacetheKnight-MaskFix",
+     "server": [
+      {
+       "name": "Face the Knight - Mask Fix",
+       "version": "1.0.0",
+       "path": "mods/[12]骑士面具修复-FacetheKnight-MaskFix/user/mods/UmbigoPreto-Face the Knight - Mask Fix"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[13]MOD工具-AI刷新和行为检修-BotDebug",
+     "server": [],
+     "client": [
+      "mods/[13]MOD工具-AI刷新和行为检修-BotDebug/BepInEx/plugins/DrakiaXYZ-BotDebug.dll"
+     ]
+    },
+    {
+     "dir": "[13]MOD工具_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[13]好莱坞第三人称镜头-HollywoodCam",
+     "server": [],
+     "client": [
+      "mods/[13]好莱坞第三人称镜头-HollywoodCam/BepInEx/plugins/HollywoodCam/HollywoodCam.dll"
+     ]
+    },
+    {
+     "dir": "[13]存档编辑器-SPT-AKI Profile Editor",
+     "server": [
+      {
+       "name": "ProfileEditorHelper",
+       "version": "0.0.6",
+       "path": "mods/[13]存档编辑器-SPT-AKI Profile Editor/SPT-AKI Profile Editor/ModHelper"
+      },
+      {
+       "name": "ProfileEditorHelper",
+       "version": "0.0.6",
+       "path": "mods/[13]存档编辑器-SPT-AKI Profile Editor/user/mods/ProfileEditorHelper"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[13]战局外检修标签-DebugTooltip",
+     "server": [],
+     "client": [
+      "mods/[13]战局外检修标签-DebugTooltip/BepInEx/plugins/Tyfon.DebugTooltip.dll"
+     ]
+    },
+    {
+     "dir": "[13]瞄准点坐标-AimPointCoordinates",
+     "server": [],
+     "client": [
+      "mods/[13]瞄准点坐标-AimPointCoordinates/BepInEx/plugins/AimPointCoordinates.dll"
+     ]
+    },
+    {
+     "dir": "[14]客户端ModF12通用翻译器及菜单汉化文本",
+     "server": [],
+     "client": [
+      "mods/[14]客户端ModF12通用翻译器及菜单汉化文本/BepInEx/plugins/spt/ConfigurationManager.dll"
+     ]
+    },
+    {
+     "dir": "[14]本体缺失翻译",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[14]汉化模组_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《现实化诺文斯克》数值、沉浸感再平衡_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-《生活在诺文斯克》修改本体及MOD排序文件和整合包说明文档",
+     "server": [],
+     "client": [
+      "mods/[1]前置-《生活在诺文斯克》修改本体及MOD排序文件和整合包说明文档/EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-《生活在诺文斯克》好奇猫自用游戏设置及按键",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置MOD（不要关）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置框架-KmyTarkovApi",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/Crc32.NET.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/HtmlAgilityPack.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovApi.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovConfiguration.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovReflection.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovUtils.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-WTT公共库-WTT-ClientCommonLib",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-WTT公共库-WTT-ClientCommonLib/BepInEx/plugins/WTT-ClientCommonLib/WTT-ClientCommonLib.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义交互-CustomInteractions",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-自定义交互-CustomInteractions/BepInEx/patchers/IcyClawz.CustomInteractions.Prepatch.dll",
+      "mods/[1]前置框架-自定义交互-CustomInteractions/BepInEx/plugins/IcyClawz.CustomInteractions.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader客户端文件",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader客户端文件/BepInEx/plugins/VCQLQuestZones.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader服务器文件",
+     "server": [
+      {
+       "name": "Virtuals Custom Quest Loader",
+       "version": "2.0.4",
+       "path": "mods/[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader服务器文件/user/mods/Virtual's Custom Quest Loader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新内容_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-地图容器-SecureMapbookMod",
+     "server": [
+      {
+       "name": "MrVibesRSA-SecureMapbookMod",
+       "version": "1.0.0",
+       "path": "mods/[2]新物品-地图容器-SecureMapbookMod/user/mods/MrVibesRSA-SecureMapbookMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-竞技场赛季奖励-SPT Battlepass",
+     "server": [
+      {
+       "name": "Pluto! - SPT Battlepass",
+       "version": "1.0.1",
+       "path": "mods/[2]新物品-竞技场赛季奖励-SPT Battlepass/user/mods/Pluto! - SPT Battlepass"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-藏身处猫咪-hideoutcat",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-藏身处猫咪-hideoutcat/BepInEx/plugins/tarkin/AssetBundleLoader.dll",
+      "mods/[2]新物品-藏身处猫咪-hideoutcat/BepInEx/plugins/tarkin/hideoutcat.dll"
+     ]
+    },
+    {
+     "dir": "[2]新物品-镀金钥匙容器-GildedKeyStorage客户端文件",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage客户端文件/BepInEx/plugins/DrakiaXYZ-GildedKeyStorage.dll"
+     ]
+    },
+    {
+     "dir": "[2]新物品-镀金钥匙容器-GildedKeyStorage服务器文件",
+     "server": [
+      {
+       "name": "Gilded Key Storage",
+       "version": "1.6.2",
+       "path": "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage服务器文件/user/mods/Jehree-GildedKeyStorage"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新衣服-MGS服装-RCTA - Metal Gear [FORTNITE]",
+     "server": [
+      {
+       "name": "RCTA - Metal Gear [FORTNITE]",
+       "version": "1.0.2",
+       "path": "mods/[2]新衣服-MGS服装-RCTA - Metal Gear [FORTNITE]/user/mods/RCTA - Metal Gear [FORTNITE]"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新衣服-RCTA - Synaptic Rig T1 (CODIW)",
+     "server": [
+      {
+       "name": "RCTA - Synaptic Rig T1 (CODIW)",
+       "version": "1.0.6",
+       "path": "mods/[2]新衣服-RCTA - Synaptic Rig T1 (CODIW)/user/mods/RCTA - Synaptic Rig T1 [CODIW]"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新装备、衣服-TacticalGearComponent",
+     "server": [
+      {
+       "name": "Tactical Gear Component (TGC)",
+       "version": "1.2.5",
+       "path": "mods/[2]新装备、衣服-TacticalGearComponent/user/mods/MoxoPixel-TacticalGearComponent"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新酒水-HoodsEnergyDrinks",
+     "server": [
+      {
+       "name": "Hoods Energy Drinks",
+       "version": "1.0.4",
+       "path": "mods/[2]新酒水-HoodsEnergyDrinks/user/mods/HoodsEnergyDrinks"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新酒水-WTT - CornerStore",
+     "server": [
+      {
+       "name": "WTT-Corner Store",
+       "version": "0.1.0-beta.3",
+       "path": "mods/[2]新酒水-WTT - CornerStore/User/Mods/WTT-CornerStore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]腰包-WTT-PackNStrap客户端文件",
+     "server": [],
+     "client": [
+      "mods/[2]腰包-WTT-PackNStrap客户端文件/BepInEx/plugins/WTT-PackNStrap/WTT-PackNStrap.dll"
+     ]
+    },
+    {
+     "dir": "[2]腰包-WTT-PackNStrap服务器端文件",
+     "server": [
+      {
+       "name": "WTT-PackNStrap",
+       "version": "1.1.13",
+       "path": "mods/[2]腰包-WTT-PackNStrap服务器端文件/user/mods/WTT-PackNStrap"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]自定义配方-tarkovcraft",
+     "server": [
+      {
+       "name": "TarkovCraft",
+       "version": "1.1.0",
+       "path": "mods/[2]自定义配方-tarkovcraft/user/mods/vinihns-tarkovcraft"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]高清材质-TarkovHDRework",
+     "server": [
+      {
+       "name": "TarkovHDRework",
+       "version": "0.1.0",
+       "path": "mods/[2]高清材质-TarkovHDRework/user/mods/TarkovHDRework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3.1]新配件_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[3].50BMG重制-Epics 50 BMG Remaster-Expansion",
+     "server": [
+      {
+       "name": "50 BMG Remaster/Expansion",
+       "version": "1.0.0",
+       "path": "mods/[3].50BMG重制-Epics 50 BMG Remaster-Expansion/user/mods/fEpic-50 BMG Remaster-Expansion"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-AK50",
+     "server": [
+      {
+       "name": "AK50",
+       "version": "1.0.5",
+       "path": "mods/[3]新武器-AK50/user/mods/Eukyre-AK50"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-AKResonant",
+     "server": [
+      {
+       "name": "AKResonant",
+       "version": "1.1.2",
+       "path": "mods/[3]新武器-AKResonant/user/mods/MDZZWOC-AKResonant"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-SIG_MCX_VIRTUS",
+     "server": [
+      {
+       "name": "sig_mcx_virtus",
+       "version": "1.5.0",
+       "path": "mods/[3]新武器-SIG_MCX_VIRTUS/User/Mods/SIG_MCX_VIRTUS"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-WTT武器库-WTT - Armory客户端",
+     "server": [],
+     "client": [
+      "mods/[3]新武器-WTT武器库-WTT - Armory客户端/BepInEx/plugins/WTT-Armory.dll"
+     ]
+    },
+    {
+     "dir": "[3]新武器-WTT武器库-WTT - Armory服务端",
+     "server": [
+      {
+       "name": "WTT-Armory",
+       "version": "1.2.1",
+       "path": "mods/[3]新武器-WTT武器库-WTT - Armory服务端/user/mods/WTT-Armory"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-国产武器-1SD-QBZ191",
+     "server": [
+      {
+       "name": "1SD-QBZ191",
+       "version": "1.0.0",
+       "path": "mods/[3]新武器-国产武器-1SD-QBZ191/User/Mods/1SD-QBZ191"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst",
+     "server": [
+      {
+       "name": "Ak-105-Hyperburst",
+       "version": "1.0.0",
+       "path": "mods/[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst/user/mods/babayaga-ak105"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-BlackCore",
+     "server": [
+      {
+       "name": "Black Core",
+       "version": "1.1.8",
+       "path": "mods/[3]新配件-BlackCore/user/mods/MoxoPixel-BlackCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-ConsortiumOfThings",
+     "server": [
+      {
+       "name": "ConsortiumOfThings",
+       "version": "1.1.0",
+       "path": "mods/[3]新配件-ConsortiumOfThings/user/mods/Eukyre-Consortium"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-Echoes.of.Tarkov.-.Requisitions",
+     "server": [
+      {
+       "name": "Echoes of Tarkov - Requisitions",
+       "version": "1.0.4",
+       "path": "mods/[3]新配件-Echoes.of.Tarkov.-.Requisitions/user/mods/Echoes-of-Tarkov---Requisitions"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-Eco-Attachment Emporium",
+     "server": [
+      {
+       "name": "Eco-Attachment-Emporium",
+       "version": "3.1.1",
+       "path": "mods/[3]新配件-Eco-Attachment Emporium/User/Mods/Eco-Attachment Emporium"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-EpicRangeTime-Weapons",
+     "server": [
+      {
+       "name": "Weapons",
+       "version": "3.1.4",
+       "path": "mods/[3]新配件-EpicRangeTime-Weapons/user/mods/EpicRangeTime-Weapons"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-MagTape",
+     "server": [
+      {
+       "name": "Mag Tape",
+       "version": "1.0.8",
+       "path": "mods/[3]新配件-MagTape/user/mods/MoxoPixel-MagTape"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-AES",
+     "server": [
+      {
+       "name": "AES",
+       "version": "0.6.0",
+       "path": "mods/[4]新商人-AES/user/mods/AES"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-Artem",
+     "server": [
+      {
+       "name": "Artem",
+       "version": "2.1.1",
+       "path": "mods/[4]新商人-Artem/user/mods/AAAArtem-WTT"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-Epakim1-1",
+     "server": [
+      {
+       "name": "EpaKim1",
+       "version": "1.0.2",
+       "path": "mods/[4]新商人-Epakim1-1/user/mods/EpaKim1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-VolkovTrader",
+     "server": [
+      {
+       "name": "VolkovTrader",
+       "version": "1.0.1",
+       "path": "mods/[4]新商人-VolkovTrader/User/Mods/VolkovTrader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-不明生还者-UnknownSurvivor",
+     "server": [
+      {
+       "name": "UnknownSurvivor",
+       "version": "1.1.0",
+       "path": "mods/[4]新商人-不明生还者-UnknownSurvivor/user/mods/UnknownSurvivor"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-毒蝎-acidphantasm-scorpion",
+     "server": [
+      {
+       "name": "Scorpion",
+       "version": "0.13.1",
+       "path": "mods/[4]新商人-毒蝎-acidphantasm-scorpion/user/mods/acidphantasm-scorpion"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-油漆匠-Painter",
+     "server": [
+      {
+       "name": "Painter",
+       "version": "1.1.7",
+       "path": "mods/[4]新商人-油漆匠-Painter/user/mods/aMoxoPixel-Painter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-竞技场商人-ref-sptfriendly-quests",
+     "server": [
+      {
+       "name": "RefSPTFriendlyQuests",
+       "version": "1.3.0",
+       "path": "mods/[4]新商人-竞技场商人-ref-sptfriendly-quests/user/mods/acidphantasm-refsptfriendlyquests"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-荷官-Croupier (random loadouts + flea quicksell)",
+     "server": [
+      {
+       "name": "croupier",
+       "version": "1.2.7",
+       "path": "mods/[4]新商人-荷官-Croupier (random loadouts + flea quicksell)/user/mods/croupier"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-藏身处物资商人-acidphantasm-harryhideout",
+     "server": [
+      {
+       "name": "HarryHideout",
+       "version": "2.2.1",
+       "path": "mods/[4]新商人-藏身处物资商人-acidphantasm-harryhideout/user/mods/acidphantasm-harryhideout"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)",
+     "server": [
+      {
+       "name": "Adam's Boxes at Ref (BARF)",
+       "version": "0.3.2",
+       "path": "mods/[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)/user/mods/BARF"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]自定义商人、任务_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5.5]整合包核心MOD-改变游戏玩法的大修（开关此类需重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]丧尸模式开关",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]以物易物经济系统-barter_economy-已AI优化",
+     "server": [
+      {
+       "name": "barter_economy",
+       "version": "1.1.8",
+       "path": "mods/[5]以物易物经济系统-barter_economy-已AI优化/user/mods/leaves-barter_economy"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]全地图间移动套装-IEAPI+PTT - AI优化版",
+     "server": [
+      {
+       "name": "path-to-tarkov",
+       "version": "6.2.0",
+       "path": "mods/[5]全地图间移动套装-IEAPI+PTT - AI优化版/user/mods/Trap-PathToTarkov"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]战局内存储-LeaveItThere - 已AI优化",
+     "server": [
+      {
+       "name": "LeaveItThere-Server",
+       "version": "1.3.1",
+       "path": "mods/[5]战局内存储-LeaveItThere - 已AI优化/user/mods/LeaveItThere-Server"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]战局大修-RaidOverhaul - 已AI增强版本",
+     "server": [
+      {
+       "name": "Raid Overhaul",
+       "version": "2.7.1",
+       "path": "mods/[5]战局大修-RaidOverhaul - 已AI增强版本/user/mods/RaidOverhaul"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]整合包核心MOD-基于原玩法的大修（开关此类需重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]新增5个开局角色-CustomProfiles",
+     "server": [
+      {
+       "name": "EFCL-CustomProfiles",
+       "version": "4.2.0",
+       "path": "mods/[5]新增5个开局角色-CustomProfiles/user/mods/EFCL-CustomProfiles"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]武器操控大修-TarkovIRL_W.H.M(关现实主义这个也一起关） - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[5]武器操控大修-TarkovIRL_W.H.M(关现实主义这个也一起关） - 已AI优化/BepInEx/plugins/TarkovIRL-WHM.dll",
+      "mods/[5]武器操控大修-TarkovIRL_W.H.M(关现实主义这个也一起关） - 已AI优化/BepInEx/plugins/TarkovIRL.dll"
+     ]
+    },
+    {
+     "dir": "[5]现实主义大修-Realism - 已AI优化",
+     "server": [
+      {
+       "name": "SPT Realism Mod",
+       "version": "1.6.3",
+       "path": "mods/[5]现实主义大修-Realism - 已AI优化/user/mods/SPT-Realism"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]经济与制造系统大修-Softcore - 已AI优化",
+     "server": [
+      {
+       "name": "softcore",
+       "version": "3.3.0",
+       "path": "mods/[5]经济与制造系统大修-Softcore - 已AI优化/user/mods/odt-softcore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]舒适家园系统-HomeComforts - 已AI优化",
+     "server": [
+      {
+       "name": "HomeComforts-Server",
+       "version": "1.0.1",
+       "path": "mods/[5]舒适家园系统-HomeComforts - 已AI优化/user/mods/HomeComforts-Server"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]AI修复-friendlyPMC护栏-FriendlyPmcGuard",
+     "server": [],
+     "client": [
+      "mods/[6]AI修复-friendlyPMC护栏-FriendlyPmcGuard/BepInEx/plugins/SamMeow.FriendlyPmcGuard.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI修复-护卫NRE护栏-FollowerGuard",
+     "server": [],
+     "client": [
+      "mods/[6]AI修复-护卫NRE护栏-FollowerGuard/BepInEx/plugins/SamMeow.FollowerGuard.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI增强-SAIN-Moew-v4.4.0增强版",
+     "server": [
+      {
+       "name": "SAIN",
+       "version": "4.4.0",
+       "path": "mods/[6]AI增强-SAIN-Moew-v4.4.0增强版/user/mods/zSolarint-SAIN-ServerMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]AI拟人MOD的前置框架-BigBrain - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI拟人MOD的前置框架-BigBrain - 已AI优化/BepInEx/plugins/DrakiaXYZ-BigBrain.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI自动搜索物品-LootingBots - 已AI优化",
+     "server": [
+      {
+       "name": "LootingBots-ServerMod",
+       "version": "1.6.2",
+       "path": "mods/[6]AI自动搜索物品-LootingBots - 已AI优化/user/mods/Skwizzy-LootingBots-ServerMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]AI行为（吃帧数，帧数低可选择关这类，开丧尸模式请关闭整个大类）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[6]AI视线优化-thuynguyentrungdang版That.s.Lit - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI视线优化-thuynguyentrungdang版That.s.Lit - 已AI优化/BepInEx/plugins/ThatsLit/ThatsLit.Core.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI路径扩展-Waypoints - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI路径扩展-Waypoints - 已AI优化/BepInEx/plugins/DrakiaXYZ-Waypoints/DrakiaXYZ-Waypoints.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI锁头重定向-Headshot Damage Redirection",
+     "server": [],
+     "client": [
+      "mods/[6]AI锁头重定向-Headshot Damage Redirection/BepInEx/plugins/somtam.HeadShotRedirect.dll"
+     ]
+    },
+    {
+     "dir": "[6]Acid的AI生成系统-botplacementsystem - 已AI优化",
+     "server": [
+      {
+       "name": "Acids Bot Placement System",
+       "version": "1.1.1",
+       "path": "mods/[6]Acid的AI生成系统-botplacementsystem - 已AI优化/user/mods/acidphantasm-botplacementsystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]Acid的AI装备管理系统-progressivebotsystem - 已AI优化",
+     "server": [
+      {
+       "name": "Acids Progressive Bot System",
+       "version": "1.9.4",
+       "path": "mods/[6]Acid的AI装备管理系统-progressivebotsystem - 已AI优化/user/mods/acidphantasm-progressivebotsystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]分离敌意-SeparateHostility",
+     "server": [],
+     "client": [
+      "mods/[6]分离敌意-SeparateHostility/BepInEx/plugins/dk.SeparateHostility.dll"
+     ]
+    },
+    {
+     "dir": "[6]友方AI系统-friendlypmc与PITFireTeam合并版本",
+     "server": [
+      {
+       "name": "friendlyPMC",
+       "version": "4.4.12",
+       "path": "mods/[6]友方AI系统-friendlypmc与PITFireTeam合并版本/user/mods/friendlyPMC"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]MOD武器配件自动兼容框架-autocompatframework-已AI优化",
+     "server": [
+      {
+       "name": "AutoCompat Framework",
+       "version": "1.3.2",
+       "path": "mods/[7]MOD武器配件自动兼容框架-autocompatframework-已AI优化/user/mods/Ωutocompatframework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]反射镜视野重做-ReflexSightsRework客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]反射镜视野重做-ReflexSightsRework客户端文件/BepInEx/plugins/SamSWAT.ReflexSightsRework.dll"
+     ]
+    },
+    {
+     "dir": "[7]反射镜视野重做-ReflexSightsRework服务器文件",
+     "server": [
+      {
+       "name": "ReflexSightsRework",
+       "version": "1.0.0",
+       "path": "mods/[7]反射镜视野重做-ReflexSightsRework服务器文件/user/mods/samswat-reflexsightsrework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]反重力臂章-AntigravArmbands",
+     "server": [
+      {
+       "name": "antigravarmbands",
+       "version": "2.2.6",
+       "path": "mods/[7]反重力臂章-AntigravArmbands/User/Mods/Kiki-AntigravArmbands"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]可以合并消耗品-MergeConsumables",
+     "server": [
+      {
+       "name": "MergeConsumables",
+       "version": "1.3.0",
+       "path": "mods/[7]可以合并消耗品-MergeConsumables/user/mods/lacyway-mergeconsumables"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]平衡的夜视装备视效-BRNVG客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]平衡的夜视装备视效-BRNVG客户端文件/BepInEx/plugins/BorkelRNVG/BorkelRNVG.dll",
+      "mods/[7]平衡的夜视装备视效-BRNVG客户端文件/BepInEx/plugins/BorkelRNVG/WindowsInput.dll"
+     ]
+    },
+    {
+     "dir": "[7]平衡的夜视装备视效-BRNVG服务器文件",
+     "server": [
+      {
+       "name": "BRNVG - N-15 Adapter",
+       "version": "1.0.1",
+       "path": "mods/[7]平衡的夜视装备视效-BRNVG服务器文件/user/mods/BRNVG_N-15Adapter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]弹匣优化管理系统-MagazineManagementSystem",
+     "server": [
+      {
+       "name": "[MMS] Magazine Management System",
+       "version": "1.0.2",
+       "path": "mods/[7]弹匣优化管理系统-MagazineManagementSystem/user/mods/MagazineManagementSystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更亮的镭射线-brightlasers",
+     "server": [
+      {
+       "name": "BrightLasers",
+       "version": "1.3.0",
+       "path": "mods/[7]更亮的镭射线-brightlasers/user/mods/acidphantasm-brightlasers"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更大的背包-BetterBackpacks",
+     "server": [
+      {
+       "name": "JoshMateBetterBackPacks",
+       "version": "1.5.3",
+       "path": "mods/[7]更大的背包-BetterBackpacks/user/mods/JoshMate-BetterBackpacks"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更好的机瞄-BetterRearSights",
+     "server": [
+      {
+       "name": "better-rear-sights",
+       "version": "1.6.2",
+       "path": "mods/[7]更好的机瞄-BetterRearSights/user/mods/BetterRearSights"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更好的枪匠界面-Tradermodding客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]更好的枪匠界面-Tradermodding客户端文件/BepInEx/plugins/ChooChoo-TraderModding.dll"
+     ]
+    },
+    {
+     "dir": "[7]更好的枪匠界面-Tradermodding服务器文件",
+     "server": [
+      {
+       "name": "TraderModding",
+       "version": "1.10.0",
+       "path": "mods/[7]更好的枪匠界面-Tradermodding服务器文件/user/mods/ChooChoo-TraderModding"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]武器动画更新-P90弹匣动画-transparentp90mag",
+     "server": [
+      {
+       "name": "Transparent P90 Mag",
+       "version": "1.0.2",
+       "path": "mods/[7]武器动画更新-P90弹匣动画-transparentp90mag/user/mods/choccy-transparentp90mag"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]武器动画更新器-AnimatorUpdater",
+     "server": [],
+     "client": [
+      "mods/[7]武器动画更新器-AnimatorUpdater/BepInEx/plugins/UpdateHierarchy/UpdateHierarchy.dll"
+     ]
+    },
+    {
+     "dir": "[7]武器配件位置自定义-WeaponCustomizer",
+     "server": [
+      {
+       "name": "weapon-customizer",
+       "version": "2.0.1",
+       "path": "mods/[7]武器配件位置自定义-WeaponCustomizer/user/mods/tyfon-weaponcustomizer"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]真实的热成像-realisticThermalScopes",
+     "server": [
+      {
+       "name": "realisticThermalScopes",
+       "version": "1.4.0",
+       "path": "mods/[7]真实的热成像-realisticThermalScopes/user/mods/FiveF-realisticThermalScopes"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]瞄准视野大修-FOV-Fix",
+     "server": [],
+     "client": [
+      "mods/[7]瞄准视野大修-FOV-Fix/BepInEx/plugins/FOVFix.dll"
+     ]
+    },
+    {
+     "dir": "[7]装备、物品功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[7]面具修复-mask-fix",
+     "server": [
+      {
+       "name": "mask-fix",
+       "version": "1.0.1",
+       "path": "mods/[7]面具修复-mask-fix/User/Mods/mask-fix"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]Boss身上有lega徽章-bosseshavelegamedals",
+     "server": [
+      {
+       "name": "Bosses Have Lega Medals",
+       "version": "1.3.0",
+       "path": "mods/[8]Boss身上有lega徽章-bosseshavelegamedals/user/mods/acidphantasm-bosseshavelegamedals"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]boss刷新通知-BossNotifier",
+     "server": [],
+     "client": [
+      "mods/[8]boss刷新通知-BossNotifier/BepInEx/plugins/BossNotifier.dll"
+     ]
+    },
+    {
+     "dir": "[8]人物技能扩展和撬锁-SkillsExtended-已AI优化",
+     "server": [
+      {
+       "name": "Skills Extended",
+       "version": "1.6.0",
+       "path": "mods/[8]人物技能扩展和撬锁-SkillsExtended-已AI优化/user/mods/SkillsExtended"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]任务跟踪显示-QuestTracker",
+     "server": [],
+     "client": [
+      "mods/[8]任务跟踪显示-QuestTracker/BepInEx/Plugins/DrakiaXYZ-QuestTracker/DrakiaXYZ-QuestTracker.dll"
+     ]
+    },
+    {
+     "dir": "[8]可以攀爬更高的地方-Increase Climb Height",
+     "server": [
+      {
+       "name": "Increase Climb Height",
+       "version": "1.2.0",
+       "path": "mods/[8]可以攀爬更高的地方-Increase Climb Height/user/mods/redlaser42-Increase Climb Height"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]可拾取穿墙物品-ReachExtender",
+     "server": [],
+     "client": [
+      "mods/[8]可拾取穿墙物品-ReachExtender/BepInEx/plugins/ReachExtender.dll"
+     ]
+    },
+    {
+     "dir": "[8]坠落的补给直升机-HeliCrash.ArysReloaded",
+     "server": [],
+     "client": [
+      "mods/[8]坠落的补给直升机-HeliCrash.ArysReloaded/BepInEx/plugins/SamSWAT.HeliCrash.ArysReloaded/SamSWAT.HeliCrash.ArysReloaded.dll"
+     ]
+    },
+    {
+     "dir": "[8]塔科夫天气系统-Tarkov-Weather-System",
+     "server": [
+      {
+       "name": "Tarkov Weather System",
+       "version": "1.0.1",
+       "path": "mods/[8]塔科夫天气系统-Tarkov-Weather-System/user/mods/Tarkov Weather System"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]增加拾取距离-LootRadius",
+     "server": [],
+     "client": [
+      "mods/[8]增加拾取距离-LootRadius/BepInEx/plugins/DrakiaXYZ-LootRadius.dll"
+     ]
+    },
+    {
+     "dir": "[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics-已AI优化",
+     "server": [],
+     "client": [
+      "mods/[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics-已AI优化/BepInEx/plugins/HollywoodFX/HollywoodFX.dll",
+      "mods/[8]好莱坞级视觉系统合集-HollywoodFX+HollywoodGraphics-已AI优化/BepInEx/plugins/HollywoodGraphics/HollywoodGraphics.dll"
+     ]
+    },
+    {
+     "dir": "[8]战场环境临场感增强-SPTBattleAmbience",
+     "server": [],
+     "client": [
+      "mods/[8]战场环境临场感增强-SPTBattleAmbience/BepInEx/plugins/SPTBattleAmbience/SPTBattleAmbience.dll"
+     ]
+    },
+    {
+     "dir": "[8]战局内功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[8]技能速度调节器-SkillMultiplier",
+     "server": [
+      {
+       "name": "skillmultiplier",
+       "version": "1.1.1",
+       "path": "mods/[8]技能速度调节器-SkillMultiplier/user/mods/dazzuh-skillmultiplier"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]更有意义的武器精通-MeaningfulWeaponMasteries",
+     "server": [],
+     "client": [
+      "mods/[8]更有意义的武器精通-MeaningfulWeaponMasteries/BepInEx/plugins/MeaningfulWeaponMasteries/MeaningfulWeaponMasteries.dll"
+     ]
+    },
+    {
+     "dir": "[8]武器破门-BackdoorBandit客户端文件",
+     "server": [],
+     "client": [
+      "mods/[8]武器破门-BackdoorBandit客户端文件/BepInEx/plugins/dvize.BackdoorBandit/dvize.BackdoorBandit.dll"
+     ]
+    },
+    {
+     "dir": "[8]武器破门-BackdoorBandit服务器文件",
+     "server": [
+      {
+       "name": "props-doorbreacher",
+       "version": "1.11.0",
+       "path": "mods/[8]武器破门-BackdoorBandit服务器文件/user/mods/DoorBreacher"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]沉浸感时间循环-ImmersiveDaylightCycle",
+     "server": [
+      {
+       "name": "ImmersiveDaylightCycle-Server",
+       "version": "1.0.2",
+       "path": "mods/[8]沉浸感时间循环-ImmersiveDaylightCycle/user/mods/ImmersiveDaylightCycle-Server"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]火山家的实时字幕-Volcano-subtitle",
+     "server": [],
+     "client": [
+      "mods/[8]火山家的实时字幕-Volcano-subtitle/BepInEx/plugins/subtitle/Subtitle.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接使用未捡物品-UseLooseLoot",
+     "server": [],
+     "client": [
+      "mods/[8]直接使用未捡物品-UseLooseLoot/BepInEx/plugins/Gaylatea-UseLooseLoot.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接搜索已打开容器-SearchOpenContainers",
+     "server": [],
+     "client": [
+      "mods/[8]直接搜索已打开容器-SearchOpenContainers/BepInEx/plugins/DrakiaXYZ-SearchOpenContainers.dll"
+     ]
+    },
+    {
+     "dir": "[8]禁用Scav模式-DisableScavMode",
+     "server": [],
+     "client": [
+      "mods/[8]禁用Scav模式-DisableScavMode/BepInEx/Plugins/DisableScavMode.dll"
+     ]
+    },
+    {
+     "dir": "[8]自动奔跑-AutoRun-alt+W自动向前",
+     "server": [],
+     "client": [
+      "mods/[8]自动奔跑-AutoRun-alt+W自动向前/BepInEx/plugins/Tyfon.AutoRun.dll"
+     ]
+    },
+    {
+     "dir": "[8]超重也能练耐力-Always-Level-Endurance",
+     "server": [],
+     "client": [
+      "mods/[8]超重也能练耐力-Always-Level-Endurance/BepInEx/plugins/Endurance.dll"
+     ]
+    },
+    {
+     "dir": "[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere",
+     "server": [],
+     "client": [
+      "mods/[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere/BepInEx/plugins/UseItemsFromAnywhere.dll"
+     ]
+    },
+    {
+     "dir": "[8]边走边装子弹-ContinuousLoadAmmo - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[8]边走边装子弹-ContinuousLoadAmmo - 已AI优化/BepInEx/plugins/ContinuousLoadAmmo.dll"
+     ]
+    },
+    {
+     "dir": "[8]门可以锁-LockableDoors",
+     "server": [
+      {
+       "name": "LockableDoors-Server",
+       "version": "1.1.1",
+       "path": "mods/[8]门可以锁-LockableDoors/user/mods/LockableDoors-Server"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]门的状态随机化-DoorRandomizer",
+     "server": [],
+     "client": [
+      "mods/[8]门的状态随机化-DoorRandomizer/BepInEx/plugins/DrakiaXYZ-DoorRandomizer.dll"
+     ]
+    },
+    {
+     "dir": "[9]主菜单大修-MenuOverhaul",
+     "server": [],
+     "client": [
+      "mods/[9]主菜单大修-MenuOverhaul/BepInEx/plugins/MenuOverhaul/MoxoPixel-MenuOverhaul.dll"
+     ]
+    },
+    {
+     "dir": "[9]任务交接自动化-TaskAutomation",
+     "server": [],
+     "client": [
+      "mods/[9]任务交接自动化-TaskAutomation/BepInEx/plugins/TaskAutomation.dll"
+     ]
+    },
+    {
+     "dir": "[9]全局功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[9]动态物品重量-DynamicItemWeights",
+     "server": [],
+     "client": [
+      "mods/[9]动态物品重量-DynamicItemWeights/BepInEx/plugins/Tosox.DynamicItemWeights.dll"
+     ]
+    },
+    {
+     "dir": "[9]子弹专家-MunitionsExpert",
+     "server": [],
+     "client": [
+      "mods/[9]子弹专家-MunitionsExpert/BepInEx/plugins/IcyClawz.MunitionsExpert.dll"
+     ]
+    },
+    {
+     "dir": "[9]小火山的全界面中文字体切换",
+     "server": [],
+     "client": [
+      "mods/[9]小火山的全界面中文字体切换/BepInEx/plugins/FontReplace/FontReplace.dll"
+     ]
+    },
+    {
+     "dir": "[9]物品打勾标记提供更多信息-MoreCheckmarks",
+     "server": [
+      {
+       "name": "MoreCheckmarksBackend",
+       "version": "1.5.16",
+       "path": "mods/[9]物品打勾标记提供更多信息-MoreCheckmarks/user/mods/MoreCheckmarksBackend"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]简单的锻炼QTE-simpleworkoutqte",
+     "server": [
+      {
+       "name": "SimpleWorkoutQTE",
+       "version": "1.3.0",
+       "path": "mods/[9]简单的锻炼QTE-simpleworkoutqte/user/mods/acidphantasm-simpleworkoutqte"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]腰带槽-BeltSlot",
+     "server": [],
+     "client": [
+      "mods/[9]腰带槽-BeltSlot/BepInEx/plugins/BeltSlot/BeltSlot.dll"
+     ]
+    },
+    {
+     "dir": "[9]藏身处不用打勾-nofirhideout",
+     "server": [
+      {
+       "name": "no-fir-hideout",
+       "version": "1.0.0",
+       "path": "mods/[9]藏身处不用打勾-nofirhideout/user/mods/schkuromi-nofirhideout"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]解锁所有藏身处装饰-UnlockHideoutCustomization",
+     "server": [
+      {
+       "name": "Hideout Customization Unlocker",
+       "version": "1.1.0",
+       "path": "mods/[9]解锁所有藏身处装饰-UnlockHideoutCustomization/user/mods/desze-UnlockHideoutCustomization"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]项目上下文菜单扩展-ItemContextMenuExt",
+     "server": [],
+     "client": [
+      "mods/[9]项目上下文菜单扩展-ItemContextMenuExt/BepInEx/plugins/IcyClawz.ItemContextMenuExt.dll"
+     ]
+    },
+    {
+     "dir": "[9]预览窗口尺寸调整-previewsizer",
+     "server": [],
+     "client": [
+      "mods/[9]预览窗口尺寸调整-previewsizer/BepInEx/plugins/acidphantasm-previewsizer/acidphantasm-previewsizer.dll"
+     ]
+    },
+    {
+     "dir": "《生活在诺文斯克》-单独-商人以物易物-barter_economy-经济系统设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》-单独-客户端MOD-F12设置cfg所在",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》-单独-现实主义-Realism数值重制+小火山汉化+兼容补丁",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》-单独-软核-Softcore沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》AI生成-botplacementsystem沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》SAIN增强版预设-Live in Norvinsk AI preset",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》Samuel's Tweaks",
+     "server": [
+      {
+       "name": "Samuel's Tweaks",
+       "version": "1.0.0",
+       "path": "mods/《生活在诺文斯克》Samuel's Tweaks/user/mods/Samuel'sAIO"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》反重力袖章-AntigravArmbands沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》战局大修-RaidOverhaul沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》技能扩展-SkillsExtended沉浸感增强设置-已AI优化",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》更多的酒水MOD-CornerStore+HoodsEnergyDrinks沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》物品堆叠-True Items沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》背包容量扩展-BetterBackpacks沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》腰包小容器-WTT-PackNStrap沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》难度：中等-主家：森林山间仓库",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》难度：困难-主家：海关17号仓库",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》难度：容易-主家：中心区Nakatani地下室楼梯",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《生活在诺文斯克》难度：生存-重生地：中心区-主家：立交桥安全屋",
+     "server": [],
+     "client": []
+    }
+   ],
+   "modlist_lines": 196
+  },
+  {
+   "id": "exclusive-tarkov",
+   "root": "D:/EFT_Offline/Exclusive_Tarkov",
+   "mods": [
+    {
+     "dir": "[10]UI大修-UIFixes",
+     "server": [
+      {
+       "name": "uifixes",
+       "version": "4.2.3",
+       "path": "mods/[10]UI大修-UIFixes/user/mods/tyfon-uifixes"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[10]从武器架装备武器-EquipFromWeaponRack",
+     "server": [],
+     "client": [
+      "mods/[10]从武器架装备武器-EquipFromWeaponRack/BepInEx/plugins/DrakiaXYZ-EquipFromWeaponRack.dll"
+     ]
+    },
+    {
+     "dir": "[10]仓库搜索框-StashSearch",
+     "server": [],
+     "client": [
+      "mods/[10]仓库搜索框-StashSearch/BepInEx/plugins/StashSearch/StashSearch.dll"
+     ]
+    },
+    {
+     "dir": "[10]小火山的仓库搜索框修复和扩展-SearchBarExtended",
+     "server": [],
+     "client": [
+      "mods/[10]小火山的仓库搜索框修复和扩展-SearchBarExtended/BepInEx/plugins/SearchBarExtended.dll"
+     ]
+    },
+    {
+     "dir": "[10]拾取时快速放入容器-ContainerQuickLoot - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[10]拾取时快速放入容器-ContainerQuickLoot - 已AI优化/BepInEx/plugins/CactusPie.ContainerQuickLoot.dll"
+     ]
+    },
+    {
+     "dir": "[10]显示价格-showmethemoney",
+     "server": [
+      {
+       "name": "ShowMeTheMoney",
+       "version": "1.7.0",
+       "path": "mods/[10]显示价格-showmethemoney/user/mods/swiftxp-showmethemoney"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）",
+     "server": [],
+     "client": [
+      "mods/[10]显示价格之快速出售-showmethemoney-quick-sell（Q+左Q+右）/BepInEx/plugins/SwiftXP.SPT.ShowMeTheMoney.QuickSell.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品容器间快速移动-QuickMoveToContainer",
+     "server": [],
+     "client": [
+      "mods/[10]物品容器间快速移动-QuickMoveToContainer/BepInEx/plugins/DrakiaXYZ-QuickMoveToContainer.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品自动分类功能-INVENTORY ORGANIZING FEATURES",
+     "server": [],
+     "client": [
+      "mods/[10]物品自动分类功能-INVENTORY ORGANIZING FEATURES/BepInEx/plugins/Seion.Iof.dll"
+     ]
+    },
+    {
+     "dir": "[10]物品高效整理（告别华容道）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[10]自动存放-AutoDeposit - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[10]自动存放-AutoDeposit - 已AI优化/BepInEx/plugins/Tyfon.AutoDeposit.dll"
+     ]
+    },
+    {
+     "dir": "[11]作弊MOD_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[11]我就是爹作弊工具-DadGamerMode",
+     "server": [],
+     "client": [
+      "mods/[11]我就是爹作弊工具-DadGamerMode/Bepinex/plugins/dvize.DadGamerMode.dll"
+     ]
+    },
+    {
+     "dir": "[11]扫敌雷达-RadarStandalone",
+     "server": [],
+     "client": [
+      "mods/[11]扫敌雷达-RadarStandalone/BepInEx/plugins/Tyrian-Radar.dll"
+     ]
+    },
+    {
+     "dir": "[11]物品感应-AmandsSense",
+     "server": [],
+     "client": [
+      "mods/[11]物品感应-AmandsSense/BepInEx/plugins/AmandsSense.dll"
+     ]
+    },
+    {
+     "dir": "[12]任务列表修复-TaskListFixes",
+     "server": [],
+     "client": [
+      "mods/[12]任务列表修复-TaskListFixes/BepInEx/plugins/DrakiaXYZ-TaskListFixes.dll"
+     ]
+    },
+    {
+     "dir": "[12]修复、优化_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[12]内存清理-RamCleanerInterval",
+     "server": [],
+     "client": [
+      "mods/[12]内存清理-RamCleanerInterval/BepInEx/plugins/CactusPie.RamCleanerInterval.dll"
+     ]
+    },
+    {
+     "dir": "[12]商人列表滚动-TraderScrolling",
+     "server": [],
+     "client": [
+      "mods/[12]商人列表滚动-TraderScrolling/BepInEx/plugins/Kaeno-TraderScrolling.dll"
+     ]
+    },
+    {
+     "dir": "[12]尸体可删除-SPTCorpseCleaner",
+     "server": [],
+     "client": [
+      "mods/[12]尸体可删除-SPTCorpseCleaner/BepInEx/plugins/SPTCorpseCleaner/SPTCorpseCleaner.dll"
+     ]
+    },
+    {
+     "dir": "[12]白色方块bug修复-WhiteBoxFix",
+     "server": [],
+     "client": [
+      "mods/[12]白色方块bug修复-WhiteBoxFix/BepInEx/plugins/MarsyApp-WhiteBoxFix.dll"
+     ]
+    },
+    {
+     "dir": "[12]防卡手-HandsAreNotBusy",
+     "server": [],
+     "client": [
+      "mods/[12]防卡手-HandsAreNotBusy/BepInEx/plugins/HandsAreNotBusy.dll"
+     ]
+    },
+    {
+     "dir": "[12]骑士面具修复-FacetheKnight-MaskFix",
+     "server": [
+      {
+       "name": "Face the Knight - Mask Fix",
+       "version": "1.0.0",
+       "path": "mods/[12]骑士面具修复-FacetheKnight-MaskFix/user/mods/UmbigoPreto-Face the Knight - Mask Fix"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[13]MOD工具_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[13]存档编辑器-SPT-AKI Profile Editor",
+     "server": [
+      {
+       "name": "ProfileEditorHelper",
+       "version": "0.0.6",
+       "path": "mods/[13]存档编辑器-SPT-AKI Profile Editor/SPT-AKI Profile Editor/ModHelper"
+      },
+      {
+       "name": "ProfileEditorHelper",
+       "version": "0.0.6",
+       "path": "mods/[13]存档编辑器-SPT-AKI Profile Editor/user/mods/ProfileEditorHelper"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[14]客户端ModF12通用翻译器及菜单汉化文本",
+     "server": [],
+     "client": [
+      "mods/[14]客户端ModF12通用翻译器及菜单汉化文本/BepInEx/plugins/spt/ConfigurationManager.dll"
+     ]
+    },
+    {
+     "dir": "[14]汉化模组_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[15]《现实化诺文斯克》数值、沉浸感再平衡_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-《独享的塔科夫》修改本体及MOD排序文件和整合包说明文档",
+     "server": [],
+     "client": [
+      "mods/[1]前置-《独享的塔科夫》修改本体及MOD排序文件和整合包说明文档/EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-《独享的塔科夫》好奇猫自用游戏设置及按键",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置MOD（不要关）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置框架-KmyTarkovApi",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/Crc32.NET.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/HtmlAgilityPack.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovApi.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovConfiguration.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovReflection.dll",
+      "mods/[1]前置框架-KmyTarkovApi/BepInEx/plugins/kmyuhkyuk-KmyTarkovApi/KmyTarkovUtils.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义交互-CustomInteractions",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-自定义交互-CustomInteractions/BepInEx/patchers/IcyClawz.CustomInteractions.Prepatch.dll",
+      "mods/[1]前置框架-自定义交互-CustomInteractions/BepInEx/plugins/IcyClawz.CustomInteractions.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader客户端文件",
+     "server": [],
+     "client": [
+      "mods/[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader客户端文件/BepInEx/plugins/VCQLQuestZones.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader服务器文件",
+     "server": [
+      {
+       "name": "Virtuals Custom Quest Loader",
+       "version": "2.0.4",
+       "path": "mods/[1]前置框架-自定义任务加载器-Virtual's Custom Quest Loader服务器文件/user/mods/Virtual's Custom Quest Loader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新内容_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-地图容器-SecureMapbookMod",
+     "server": [
+      {
+       "name": "MrVibesRSA-SecureMapbookMod",
+       "version": "1.0.0",
+       "path": "mods/[2]新物品-地图容器-SecureMapbookMod/user/mods/MrVibesRSA-SecureMapbookMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-竞技场赛季奖励-SPT Battlepass",
+     "server": [
+      {
+       "name": "Pluto! - SPT Battlepass",
+       "version": "1.0.1",
+       "path": "mods/[2]新物品-竞技场赛季奖励-SPT Battlepass/user/mods/Pluto! - SPT Battlepass"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新物品-藏身处猫咪-hideoutcat",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-藏身处猫咪-hideoutcat/BepInEx/plugins/tarkin/AssetBundleLoader.dll",
+      "mods/[2]新物品-藏身处猫咪-hideoutcat/BepInEx/plugins/tarkin/hideoutcat.dll"
+     ]
+    },
+    {
+     "dir": "[2]新物品-镀金钥匙容器-GildedKeyStorage客户端文件",
+     "server": [],
+     "client": [
+      "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage客户端文件/BepInEx/plugins/DrakiaXYZ-GildedKeyStorage.dll"
+     ]
+    },
+    {
+     "dir": "[2]新物品-镀金钥匙容器-GildedKeyStorage服务器文件",
+     "server": [
+      {
+       "name": "Gilded Key Storage",
+       "version": "1.6.2",
+       "path": "mods/[2]新物品-镀金钥匙容器-GildedKeyStorage服务器文件/user/mods/Jehree-GildedKeyStorage"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新装备、衣服-TacticalGearComponent",
+     "server": [
+      {
+       "name": "Tactical Gear Component (TGC)",
+       "version": "1.2.5",
+       "path": "mods/[2]新装备、衣服-TacticalGearComponent/user/mods/MoxoPixel-TacticalGearComponent"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新酒水-HoodsEnergyDrinks",
+     "server": [
+      {
+       "name": "Hoods Energy Drinks",
+       "version": "1.0.4",
+       "path": "mods/[2]新酒水-HoodsEnergyDrinks/user/mods/HoodsEnergyDrinks"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]新酒水-WTT - CornerStore",
+     "server": [
+      {
+       "name": "WTT-Corner Store",
+       "version": "0.1.0-beta.3",
+       "path": "mods/[2]新酒水-WTT - CornerStore/User/Mods/WTT-CornerStore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[2]腰包-WTT-PackNStrap客户端文件",
+     "server": [],
+     "client": [
+      "mods/[2]腰包-WTT-PackNStrap客户端文件/BepInEx/plugins/WTT-PackNStrap/WTT-PackNStrap.dll"
+     ]
+    },
+    {
+     "dir": "[2]腰包-WTT-PackNStrap服务器端文件",
+     "server": [
+      {
+       "name": "WTT-PackNStrap",
+       "version": "1.1.13",
+       "path": "mods/[2]腰包-WTT-PackNStrap服务器端文件/user/mods/WTT-PackNStrap"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3.1]新配件_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[3].50BMG重制-Epics 50 BMG Remaster-Expansion",
+     "server": [
+      {
+       "name": "50 BMG Remaster/Expansion",
+       "version": "1.0.0",
+       "path": "mods/[3].50BMG重制-Epics 50 BMG Remaster-Expansion/user/mods/fEpic-50 BMG Remaster-Expansion"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-AK50",
+     "server": [
+      {
+       "name": "AK50",
+       "version": "1.0.5",
+       "path": "mods/[3]新武器-AK50/user/mods/Eukyre-AK50"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-AKResonant",
+     "server": [
+      {
+       "name": "AKResonant",
+       "version": "1.1.2",
+       "path": "mods/[3]新武器-AKResonant/user/mods/MDZZWOC-AKResonant"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-SIG_MCX_VIRTUS",
+     "server": [
+      {
+       "name": "sig_mcx_virtus",
+       "version": "1.5.0",
+       "path": "mods/[3]新武器-SIG_MCX_VIRTUS/User/Mods/SIG_MCX_VIRTUS"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-WTT武器库-WTT - Armory客户端",
+     "server": [],
+     "client": [
+      "mods/[3]新武器-WTT武器库-WTT - Armory客户端/BepInEx/plugins/WTT-Armory.dll"
+     ]
+    },
+    {
+     "dir": "[3]新武器-WTT武器库-WTT - Armory服务器",
+     "server": [
+      {
+       "name": "WTT-Armory",
+       "version": "1.2.1",
+       "path": "mods/[3]新武器-WTT武器库-WTT - Armory服务器/user/mods/WTT-Armory"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器-国产武器-1SD-QBZ191",
+     "server": [
+      {
+       "name": "1SD-QBZ191",
+       "version": "1.0.0",
+       "path": "mods/[3]新武器-国产武器-1SD-QBZ191/User/Mods/1SD-QBZ191"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst客户端文件",
+     "server": [],
+     "client": [
+      "mods/[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst客户端文件/BepInEx/plugins/WttHyperburstWrapper/WttHyperburstWrapper.dll"
+     ]
+    },
+    {
+     "dir": "[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst服务器文件",
+     "server": [
+      {
+       "name": "Ak-105-Hyperburst",
+       "version": "1.0.0",
+       "path": "mods/[3]新武器功能-其他武器可使用超速射 - BabaYaga x Hyperburst服务器文件/user/mods/babayaga-ak105"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-BlackCore",
+     "server": [
+      {
+       "name": "Black Core",
+       "version": "1.1.8",
+       "path": "mods/[3]新配件-BlackCore/user/mods/MoxoPixel-BlackCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-ConsortiumOfThings",
+     "server": [
+      {
+       "name": "ConsortiumOfThings",
+       "version": "1.1.0",
+       "path": "mods/[3]新配件-ConsortiumOfThings/user/mods/Eukyre-Consortium"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-Echoes.of.Tarkov.-.Requisitions",
+     "server": [
+      {
+       "name": "Echoes of Tarkov - Requisitions",
+       "version": "1.0.4",
+       "path": "mods/[3]新配件-Echoes.of.Tarkov.-.Requisitions/user/mods/Echoes-of-Tarkov---Requisitions"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-Eco-Attachment Emporium",
+     "server": [
+      {
+       "name": "Eco-Attachment-Emporium",
+       "version": "3.1.1",
+       "path": "mods/[3]新配件-Eco-Attachment Emporium/User/Mods/Eco-Attachment Emporium"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-EpicRangeTime-Weapons",
+     "server": [
+      {
+       "name": "Weapons",
+       "version": "3.1.4",
+       "path": "mods/[3]新配件-EpicRangeTime-Weapons/user/mods/EpicRangeTime-Weapons"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[3]新配件-MagTape",
+     "server": [
+      {
+       "name": "Mag Tape",
+       "version": "1.0.8",
+       "path": "mods/[3]新配件-MagTape/user/mods/MoxoPixel-MagTape"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新任务线-迎新礼物任务-EFCL-WelcomeGifts",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-AES",
+     "server": [
+      {
+       "name": "AES",
+       "version": "0.6.0",
+       "path": "mods/[4]新商人-AES/user/mods/AES"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-Artem",
+     "server": [
+      {
+       "name": "Artem",
+       "version": "2.1.1",
+       "path": "mods/[4]新商人-Artem/user/mods/AAAArtem-WTT"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-Epakim1-1",
+     "server": [
+      {
+       "name": "EpaKim1",
+       "version": "1.0.2",
+       "path": "mods/[4]新商人-Epakim1-1/user/mods/EpaKim1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-VolkovTrader",
+     "server": [
+      {
+       "name": "VolkovTrader",
+       "version": "1.0.1",
+       "path": "mods/[4]新商人-VolkovTrader/User/Mods/VolkovTrader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-不明生还者-UnknownSurvivor",
+     "server": [
+      {
+       "name": "UnknownSurvivor",
+       "version": "1.1.0",
+       "path": "mods/[4]新商人-不明生还者-UnknownSurvivor/user/mods/UnknownSurvivor"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-可购买自己创建的预设枪械-Hephaestus",
+     "server": [
+      {
+       "name": "Hephaestus",
+       "version": "1.1.14",
+       "path": "mods/[4]新商人-可购买自己创建的预设枪械-Hephaestus/user/mods/Hephaestus"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-毒蝎-acidphantasm-scorpion",
+     "server": [
+      {
+       "name": "Scorpion",
+       "version": "0.13.1",
+       "path": "mods/[4]新商人-毒蝎-acidphantasm-scorpion/user/mods/acidphantasm-scorpion"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-油漆匠-Painter",
+     "server": [
+      {
+       "name": "Painter",
+       "version": "1.1.7",
+       "path": "mods/[4]新商人-油漆匠-Painter/user/mods/aMoxoPixel-Painter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-竞技场商人-ref-sptfriendly-quests",
+     "server": [
+      {
+       "name": "RefSPTFriendlyQuests",
+       "version": "1.3.0",
+       "path": "mods/[4]新商人-竞技场商人-ref-sptfriendly-quests/user/mods/acidphantasm-refsptfriendlyquests"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-荷官-Croupier (random loadouts + flea quicksell)",
+     "server": [
+      {
+       "name": "croupier",
+       "version": "1.2.7",
+       "path": "mods/[4]新商人-荷官-Croupier (random loadouts + flea quicksell)/user/mods/croupier"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]新商人-藏身处物资商人-acidphantasm-harryhideout",
+     "server": [
+      {
+       "name": "HarryHideout",
+       "version": "2.2.1",
+       "path": "mods/[4]新商人-藏身处物资商人-acidphantasm-harryhideout/user/mods/acidphantasm-harryhideout"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)",
+     "server": [
+      {
+       "name": "Adam's Boxes at Ref (BARF)",
+       "version": "0.3.2",
+       "path": "mods/[4]竞技场商人的箱子-Adam's Boxes at Ref (BARF)/user/mods/BARF"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[4]自定义商人、任务_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]《独享的塔科夫》5个开局角色-CustomProfiles",
+     "server": [
+      {
+       "name": "EFCL-CustomProfiles",
+       "version": "4.2.0",
+       "path": "mods/[5]《独享的塔科夫》5个开局角色-CustomProfiles/user/mods/EFCL-CustomProfiles"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[5]整合包核心MOD-基于原玩法的大修（开关此类需重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[6]AI增强-SAIN-Moew-v4.4.0增强版",
+     "server": [
+      {
+       "name": "SAIN",
+       "version": "4.4.0",
+       "path": "mods/[6]AI增强-SAIN-Moew-v4.4.0增强版/user/mods/zSolarint-SAIN-ServerMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]AI拟人MOD的前置框架-BigBrain - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI拟人MOD的前置框架-BigBrain - 已AI优化/BepInEx/plugins/DrakiaXYZ-BigBrain.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI自动搜索物品-LootingBots - 已AI优化",
+     "server": [
+      {
+       "name": "LootingBots-ServerMod",
+       "version": "1.6.2",
+       "path": "mods/[6]AI自动搜索物品-LootingBots - 已AI优化/user/mods/Skwizzy-LootingBots-ServerMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]AI行为_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[6]AI视线优化-thuynguyentrungdang版That.s.Lit - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI视线优化-thuynguyentrungdang版That.s.Lit - 已AI优化/BepInEx/plugins/ThatsLit/ThatsLit.Core.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI路径扩展-Waypoints - 已AI优化",
+     "server": [],
+     "client": [
+      "mods/[6]AI路径扩展-Waypoints - 已AI优化/BepInEx/plugins/DrakiaXYZ-Waypoints/DrakiaXYZ-Waypoints.dll"
+     ]
+    },
+    {
+     "dir": "[6]AI锁头重定向-Headshot Damage Redirection",
+     "server": [],
+     "client": [
+      "mods/[6]AI锁头重定向-Headshot Damage Redirection/BepInEx/plugins/somtam.HeadShotRedirect.dll"
+     ]
+    },
+    {
+     "dir": "[6]Acid的AI生成系统-botplacementsystem - 已AI优化",
+     "server": [
+      {
+       "name": "Acids Bot Placement System",
+       "version": "1.1.1",
+       "path": "mods/[6]Acid的AI生成系统-botplacementsystem - 已AI优化/user/mods/acidphantasm-botplacementsystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]Acid的AI装备管理系统-progressivebotsystem - 已AI优化",
+     "server": [
+      {
+       "name": "Acids Progressive Bot System",
+       "version": "1.9.4",
+       "path": "mods/[6]Acid的AI装备管理系统-progressivebotsystem - 已AI优化/user/mods/acidphantasm-progressivebotsystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[6]分离敌意-SeparateHostility",
+     "server": [],
+     "client": [
+      "mods/[6]分离敌意-SeparateHostility/BepInEx/plugins/dk.SeparateHostility.dll"
+     ]
+    },
+    {
+     "dir": "[7]MOD武器配件自动兼容框架-autocompatframework-已AI优化",
+     "server": [
+      {
+       "name": "AutoCompat Framework",
+       "version": "1.3.2",
+       "path": "mods/[7]MOD武器配件自动兼容框架-autocompatframework-已AI优化/user/mods/Ωutocompatframework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]反射镜视野重做-ReflexSightsRework客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]反射镜视野重做-ReflexSightsRework客户端文件/BepInEx/plugins/SamSWAT.ReflexSightsRework.dll"
+     ]
+    },
+    {
+     "dir": "[7]反射镜视野重做-ReflexSightsRework服务器文件",
+     "server": [
+      {
+       "name": "ReflexSightsRework",
+       "version": "1.0.0",
+       "path": "mods/[7]反射镜视野重做-ReflexSightsRework服务器文件/user/mods/samswat-reflexsightsrework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]平衡的夜视装备视效-BRNVG客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]平衡的夜视装备视效-BRNVG客户端文件/BepInEx/plugins/BorkelRNVG/BorkelRNVG.dll",
+      "mods/[7]平衡的夜视装备视效-BRNVG客户端文件/BepInEx/plugins/BorkelRNVG/WindowsInput.dll"
+     ]
+    },
+    {
+     "dir": "[7]平衡的夜视装备视效-BRNVG服务器文件",
+     "server": [
+      {
+       "name": "BRNVG - N-15 Adapter",
+       "version": "1.0.1",
+       "path": "mods/[7]平衡的夜视装备视效-BRNVG服务器文件/user/mods/BRNVG_N-15Adapter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]弹匣优化管理系统-MagazineManagementSystem",
+     "server": [
+      {
+       "name": "[MMS] Magazine Management System",
+       "version": "1.0.2",
+       "path": "mods/[7]弹匣优化管理系统-MagazineManagementSystem/user/mods/MagazineManagementSystem"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更亮的镭射线-brightlasers",
+     "server": [
+      {
+       "name": "BrightLasers",
+       "version": "1.3.0",
+       "path": "mods/[7]更亮的镭射线-brightlasers/user/mods/acidphantasm-brightlasers"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更好的机瞄-BetterRearSights",
+     "server": [
+      {
+       "name": "better-rear-sights",
+       "version": "1.6.2",
+       "path": "mods/[7]更好的机瞄-BetterRearSights/user/mods/BetterRearSights"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]更好的枪匠界面-Tradermodding客户端文件",
+     "server": [],
+     "client": [
+      "mods/[7]更好的枪匠界面-Tradermodding客户端文件/BepInEx/plugins/ChooChoo-TraderModding.dll"
+     ]
+    },
+    {
+     "dir": "[7]更好的枪匠界面-Tradermodding服务器文件",
+     "server": [
+      {
+       "name": "TraderModding",
+       "version": "1.10.0",
+       "path": "mods/[7]更好的枪匠界面-Tradermodding服务器文件/user/mods/ChooChoo-TraderModding"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]真实的热成像-realisticThermalScopes",
+     "server": [
+      {
+       "name": "realisticThermalScopes",
+       "version": "1.4.0",
+       "path": "mods/[7]真实的热成像-realisticThermalScopes/user/mods/FiveF-realisticThermalScopes"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[7]装备、物品功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[7]面具修复-mask-fix",
+     "server": [
+      {
+       "name": "mask-fix",
+       "version": "1.0.1",
+       "path": "mods/[7]面具修复-mask-fix/User/Mods/mask-fix"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]Boss身上有lega徽章-bosseshavelegamedals",
+     "server": [
+      {
+       "name": "Bosses Have Lega Medals",
+       "version": "1.3.0",
+       "path": "mods/[8]Boss身上有lega徽章-bosseshavelegamedals/user/mods/acidphantasm-bosseshavelegamedals"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[8]boss刷新通知-BossNotifier",
+     "server": [],
+     "client": [
+      "mods/[8]boss刷新通知-BossNotifier/BepInEx/plugins/BossNotifier.dll"
+     ]
+    },
+    {
+     "dir": "[8]任务跟踪显示-QuestTracker",
+     "server": [],
+     "client": [
+      "mods/[8]任务跟踪显示-QuestTracker/BepInEx/Plugins/DrakiaXYZ-QuestTracker/DrakiaXYZ-QuestTracker.dll"
+     ]
+    },
+    {
+     "dir": "[8]可拾取穿墙物品-ReachExtender",
+     "server": [],
+     "client": [
+      "mods/[8]可拾取穿墙物品-ReachExtender/BepInEx/plugins/ReachExtender.dll"
+     ]
+    },
+    {
+     "dir": "[8]增加拾取距离-LootRadius",
+     "server": [],
+     "client": [
+      "mods/[8]增加拾取距离-LootRadius/BepInEx/plugins/DrakiaXYZ-LootRadius.dll"
+     ]
+    },
+    {
+     "dir": "[8]声音可视化-accessibilityindicators",
+     "server": [],
+     "client": [
+      "mods/[8]声音可视化-accessibilityindicators/BepInEx/plugins/acidphantasm-accessibilityindicators/acidphantasm-accessibilityindicators.dll"
+     ]
+    },
+    {
+     "dir": "[8]好莱坞投掷武器视觉辅助-VisualAssist",
+     "server": [],
+     "client": [
+      "mods/[8]好莱坞投掷武器视觉辅助-VisualAssist/BepInEx/plugins/VisualAssist/VisualAssist.dll"
+     ]
+    },
+    {
+     "dir": "[8]战局内功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[8]更多界面信息-GamePanelHUD",
+     "server": [],
+     "client": [
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDCompass.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDGrenade.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDHealth.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDHit.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDKill.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDWeapon.dll",
+      "mods/[8]更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/core/GamePanelHUDCore.dll"
+     ]
+    },
+    {
+     "dir": "[8]火山家的实时字幕-Volcano-subtitle",
+     "server": [],
+     "client": [
+      "mods/[8]火山家的实时字幕-Volcano-subtitle/BepInEx/plugins/subtitle/Subtitle.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接使用未捡物品-UseLooseLoot",
+     "server": [],
+     "client": [
+      "mods/[8]直接使用未捡物品-UseLooseLoot/BepInEx/plugins/Gaylatea-UseLooseLoot.dll"
+     ]
+    },
+    {
+     "dir": "[8]直接搜索已打开容器-SearchOpenContainers",
+     "server": [],
+     "client": [
+      "mods/[8]直接搜索已打开容器-SearchOpenContainers/BepInEx/plugins/DrakiaXYZ-SearchOpenContainers.dll"
+     ]
+    },
+    {
+     "dir": "[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere",
+     "server": [],
+     "client": [
+      "mods/[8]身上任何物品均可绑定快捷键-UseItemsFromAnywhere/BepInEx/plugins/UseItemsFromAnywhere.dll"
+     ]
+    },
+    {
+     "dir": "[9]全局功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[9]内置动态地图-DynamicMaps",
+     "server": [
+      {
+       "name": "SPT-DynamicMaps",
+       "version": "0.5.7",
+       "path": "mods/[9]内置动态地图-DynamicMaps/user/mods/SPTDynamicMaps"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]动态物品重量-DynamicItemWeights",
+     "server": [],
+     "client": [
+      "mods/[9]动态物品重量-DynamicItemWeights/BepInEx/plugins/Tosox.DynamicItemWeights.dll"
+     ]
+    },
+    {
+     "dir": "[9]小火山的全界面中文字体切换",
+     "server": [],
+     "client": [
+      "mods/[9]小火山的全界面中文字体切换/BepInEx/plugins/FontReplace/FontReplace.dll"
+     ]
+    },
+    {
+     "dir": "[9]工具提示中显示售价-LootValue",
+     "server": [
+      {
+       "name": "LootValueBackend",
+       "version": "5.0.0",
+       "path": "mods/[9]工具提示中显示售价-LootValue/user/mods/IhanaMies-LootValueBackend"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]物品打勾标记提供更多信息-MoreCheckmarks",
+     "server": [
+      {
+       "name": "MoreCheckmarksBackend",
+       "version": "1.5.16",
+       "path": "mods/[9]物品打勾标记提供更多信息-MoreCheckmarks/user/mods/MoreCheckmarksBackend"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]腰带槽-BeltSlot",
+     "server": [],
+     "client": [
+      "mods/[9]腰带槽-BeltSlot/BepInEx/plugins/BeltSlot/BeltSlot.dll"
+     ]
+    },
+    {
+     "dir": "[9]藏身处不用打勾-nofirhideout",
+     "server": [
+      {
+       "name": "no-fir-hideout",
+       "version": "1.0.0",
+       "path": "mods/[9]藏身处不用打勾-nofirhideout/user/mods/schkuromi-nofirhideout"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[9]项目上下文菜单扩展-ItemContextMenuExt",
+     "server": [],
+     "client": [
+      "mods/[9]项目上下文菜单扩展-ItemContextMenuExt/BepInEx/plugins/IcyClawz.ItemContextMenuExt.dll"
+     ]
+    },
+    {
+     "dir": "《独享的塔科夫》AI生成-botplacementsystem沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《独享的塔科夫》SAIN增强版预设-Live in Norvinsk AI preset",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《独享的塔科夫》Samuel's Tweaks",
+     "server": [
+      {
+       "name": "Samuel's Tweaks",
+       "version": "1.0.0",
+       "path": "mods/《独享的塔科夫》Samuel's Tweaks/user/mods/Samuel'sAIO"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "《独享的塔科夫》客户端MOD-F12设置cfg所在",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《独享的塔科夫》更多的酒水MOD-CornerStore+HoodsEnergyDrinks沉浸感增强设置",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "《独享的塔科夫》腰包小容器-WTT-PackNStrap沉浸感增强设置",
+     "server": [],
+     "client": []
+    }
+   ]
+  },
+  {
+   "id": "inescapable-tarkov",
+   "root": "D:/EFT_Offline/Inescapable Tarkov",
+   "mods": [
+    {
+     "dir": "[1]前置-《无法逃离塔科夫》修改本体及MOD排序文件和整合包说明文档",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-《无法逃离塔科夫》好奇猫自用游戏设置及按键",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[5]核心-Inescapable-Tarkovs-Softcore-0.1.0",
+     "server": [],
+     "client": [
+      "mods/[5]核心-Inescapable-Tarkovs-Softcore-0.1.0/BepInEx/plugins/com.sammeow.inescapable-softcore.client/InescapableTarkovsSoftcore.Client.dll",
+      "mods/[5]核心-Inescapable-Tarkovs-Softcore-0.1.0/SPT_Runtime/user/mods/com.sammeow.inescapable-softcore/InescapableTarkovsSoftcore.dll"
+     ]
+    },
+    {
+     "dir": "[5]核心-《无法逃离塔科夫》QoL-BettersNorvinskQoL-0.1.0",
+     "server": [],
+     "client": [
+      "mods/[5]核心-《无法逃离塔科夫》QoL-BettersNorvinskQoL-0.1.0/BepInEx/plugins/com.sammeow.betters-norvinsk-qol/BettersNorvinskQoL.Client.dll"
+     ]
+    },
+    {
+     "dir": "[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Core-0.1.0",
+     "server": [],
+     "client": [
+      "mods/[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Core-0.1.0/BepInEx/plugins/ITBS/ITBS.Contracts.dll",
+      "mods/[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Core-0.1.0/BepInEx/plugins/ITBS/ITBS.Core.dll"
+     ]
+    },
+    {
+     "dir": "[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Perception-0.1.0",
+     "server": [],
+     "client": [
+      "mods/[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Perception-0.1.0/BepInEx/plugins/ITBS/ITBS.Perception.dll"
+     ]
+    },
+    {
+     "dir": "[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Spawn-0.1.0",
+     "server": [],
+     "client": [
+      "mods/[5]核心-《无法逃离塔科夫》机器人系统-ITBS.Spawn-0.1.0/BepInEx/plugins/ITBS/ITBS.Spawn.Client.dll"
+     ]
+    },
+    {
+     "dir": "工具-MCP活跃探针-0.1.0",
+     "server": [],
+     "client": [
+      "mods/工具-MCP活跃探针-0.1.0/SPT_Runtime/user/mods/TarkovActiveProbe/TarkovActiveProbe.dll"
+     ]
+    },
+    {
+     "dir": "工具-SamMeow.DebugToolkit-0.1.0",
+     "server": [],
+     "client": [
+      "mods/工具-SamMeow.DebugToolkit-0.1.0/BepInEx/plugins/SamMeow.DebugToolkit.dll"
+     ]
+    },
+    {
+     "dir": "工具-tarkov-runtime-client-bridge-0.1.0",
+     "server": [],
+     "client": [
+      "mods/工具-tarkov-runtime-client-bridge-0.1.0/BepInEx/plugins/TarkovRuntimeBridge.dll"
+     ]
+    },
+    {
+     "dir": "界面-AccurateCircularRadar-1.3.4-spt5.1",
+     "server": [],
+     "client": [
+      "mods/界面-AccurateCircularRadar-1.3.4-spt5.1/BepInEx/plugins/Tyrian-Radar.dll"
+     ]
+    },
+    {
+     "dir": "界面-TrueRealTimeMap-0.1.0",
+     "server": [],
+     "client": [
+      "mods/界面-TrueRealTimeMap-0.1.0/BepInEx/plugins/TrueRealTimeMap.Client/TrueRealTimeMap.Client.dll",
+      "mods/界面-TrueRealTimeMap-0.1.0/BepInEx/plugins/TrueRealTimeMap.Client/TrueRealTimeMap.Core.dll"
+     ]
+    }
+   ],
+   "modlist_lines": 13
+  },
+  {
+   "id": "norvinsk-stalker",
+   "root": "D:/EFT_Offline/Norvinsk_Stalker",
+   "mods": [
+    {
+     "dir": "AI不能透视树木-dvize.BushNoESP",
+     "server": [],
+     "client": [
+      "mods/AI不能透视树木-dvize.BushNoESP/BepInEx/plugins/dvize.BushNoESP.dll"
+     ]
+    },
+    {
+     "dir": "AI任务系统-DanW-SPTQuestingBots",
+     "server": [
+      {
+       "name": "SPTQuestingBots",
+       "version": "0.4.2",
+       "path": "mods/AI任务系统-DanW-SPTQuestingBots/user/mods/DanW-SPTQuestingBots"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "AI动态生成点-SWAG-Donuts",
+     "server": [
+      {
+       "name": "SWAG + DONUTS",
+       "version": "3.2.5",
+       "path": "mods/AI动态生成点-SWAG-Donuts/user/mods/SWAG"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "AI增强-SAIN",
+     "server": [
+      {
+       "name": "SAIN",
+       "version": "2.1.9",
+       "path": "mods/AI增强-SAIN/user/mods/zSolarint-SAIN-ServerMod"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "AI增强-SAIN预设-PMC.Terminators",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "AI自动搜索物品-Skwizzy-LootingBots",
+     "server": [
+      {
+       "name": "NoDiscardLimit",
+       "version": "1.3.0",
+       "path": "mods/AI自动搜索物品-Skwizzy-LootingBots/user/mods/Skwizzy-NoDiscardLimit"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "AI视野真实化-That's Lit",
+     "server": [],
+     "client": [
+      "mods/AI视野真实化-That's Lit/BepInEx/plugins/ThatsLit-Release.dll"
+     ]
+    },
+    {
+     "dir": "AI路径扩展-DrakiaXYZ-Waypoints",
+     "server": [
+      {
+       "name": "DrakiaXYZ-Waypoints",
+       "version": "1.3.4",
+       "path": "mods/AI路径扩展-DrakiaXYZ-Waypoints/user/mods/zzDrakiaXYZ-Waypoints"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "BigBrain系AI扩展（开关此类需要重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "Clientmods-左上角AI距离显示",
+     "server": [],
+     "client": [
+      "mods/Clientmods-左上角AI距离显示/ClientMods/AiDistance.dll"
+     ]
+    },
+    {
+     "dir": "Kobrakon的调整工具-zz_kobra-AIO",
+     "server": [
+      {
+       "name": "Kobra's AIO",
+       "version": "1.0.0",
+       "path": "mods/Kobrakon的调整工具-zz_kobra-AIO/user/mods/zz_kobra-AIO"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "MOD工具-AI刷新和行为检修-DrakiaXYZ-BotDebug",
+     "server": [],
+     "client": [
+      "mods/MOD工具-AI刷新和行为检修-DrakiaXYZ-BotDebug/BepInEx/plugins/DrakiaXYZ-BotDebug.dll"
+     ]
+    },
+    {
+     "dir": "MOD工具-高级任务加载器-MusicManiac-MusicManiacsAdvancedQuestLoader",
+     "server": [
+      {
+       "name": "MusicManiac-ParentIdsFixer",
+       "version": "1.0.3",
+       "path": "mods/MOD工具-高级任务加载器-MusicManiac-MusicManiacsAdvancedQuestLoader/User/Mods/aaMusicManiacPartIdsFixer"
+      },
+      {
+       "name": "MusicManiacs Advanced Quest Loader",
+       "version": "1.4.0",
+       "path": "mods/MOD工具-高级任务加载器-MusicManiac-MusicManiacsAdvancedQuestLoader/User/Mods/MusicManiac-MusicManiacsAdvancedQuestLoader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "MOD工具_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[14]客户端MOD文本通用翻译器及已翻译文本",
+     "server": [],
+     "client": [
+      "mods/[14]客户端MOD文本通用翻译器及已翻译文本/BepInEx/plugins/spt/ConfigurationManager.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-BigBrain系AI扩展的前置-DrakiaXYZ-BigBrain",
+     "server": [],
+     "client": [
+      "mods/[1]前置-BigBrain系AI扩展的前置-DrakiaXYZ-BigBrain/BepInEx/plugins/DrakiaXYZ-BigBrain.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi",
+     "server": [],
+     "client": [
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/Crc32.NET.dll",
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/EFTApi.dll",
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/EFTConfiguration.dll",
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/EFTReflection.dll",
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/EFTUtils.dll",
+      "mods/[1]前置-Gamepanel前置-kmyuhkyuk-EFTApi/BepInEx/plugins/kmyuhkyuk-EFTApi/HtmlAgilityPack.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-《现实化诺文斯克》好奇猫自用游戏设置及按键",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-存档编辑器v2.8.6-SPT-AKI Profile Editor",
+     "server": [
+      {
+       "name": "ProfileEditorHelper",
+       "version": "0.0.4",
+       "path": "mods/[1]前置-存档编辑器v2.8.6-SPT-AKI Profile Editor/SPT-AKI Profile Editor/ModHelper"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "[1]前置-客户端mod加载器+实时地图",
+     "server": [],
+     "client": [
+      "mods/[1]前置-客户端mod加载器+实时地图/BepInEx/plugins/whF.ClientModLoader.dll",
+      "mods/[1]前置-客户端mod加载器+实时地图/ClientMods/战局地图_M键.dll"
+     ]
+    },
+    {
+     "dir": "[1]前置-游戏本体覆盖文件(120)",
+     "server": [],
+     "client": [
+      "mods/[1]前置-游戏本体覆盖文件(120)/ClientMods/热成像可用瞄具.dll"
+     ]
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版AntigravArmbands自定义",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版EasySkillOptions自定义",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版SWAG-Donuts自定义(hotfix1",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版True Items自定义",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版客户端MOD-F12设置cfg所在",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.8版现实主义MOD装备兼容补丁",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.9版中等难度",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.9版困难难度",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.9版容易难度",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.9版浪人模式",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.1.9版生存难度",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】1.18版自定义项目（此分类必须在最后）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "【诺文斯克潜行者】专属系列任务",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "万能菜单-ervph‘s Tarky Menu",
+     "server": [],
+     "client": [
+      "mods/万能菜单-ervph‘s Tarky Menu/BepInEx/plugins/Tarky-Menu.dll"
+     ]
+    },
+    {
+     "dir": "人物技能扩展-SkillsExtended",
+     "server": [
+      {
+       "name": "Skills Extended",
+       "version": "0.3.6",
+       "path": "mods/人物技能扩展-SkillsExtended/user/mods/SkillsExtended"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "任务列表修复-DrakiaXYZ-TaskListFixes",
+     "server": [],
+     "client": [
+      "mods/任务列表修复-DrakiaXYZ-TaskListFixes/BepInEx/plugins/DrakiaXYZ-TaskListFixes.dll"
+     ]
+    },
+    {
+     "dir": "作弊MOD_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "修复、优化_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "全技能等级设置-Dirtbikercj-EasySkillOptions",
+     "server": [
+      {
+       "name": "Easy Skill Options",
+       "version": "1.2.0",
+       "path": "mods/全技能等级设置-Dirtbikercj-EasySkillOptions/user/mods/Dirtbikercj-EasySkillOptions"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "前置MOD（不要关）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "反射镜视野重做-SamSWAT.ReflexSightsRework",
+     "server": [],
+     "client": [
+      "mods/反射镜视野重做-SamSWAT.ReflexSightsRework/BepInEx/plugins/SamSWAT.ReflexSightsRework/SamSWAT.ReflexSightsRework.dll"
+     ]
+    },
+    {
+     "dir": "反重力臂章-Kiki-AntigravArmbands",
+     "server": [
+      {
+       "name": "antigravarmbands",
+       "version": "2.2.6",
+       "path": "mods/反重力臂章-Kiki-AntigravArmbands/user/mods/Kiki-AntigravArmbands"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "商人列表滚动-Kaeno-TraderScrolling",
+     "server": [],
+     "client": [
+      "mods/商人列表滚动-Kaeno-TraderScrolling/BepInEx/plugins/Kaeno-TraderScrolling.dll"
+     ]
+    },
+    {
+     "dir": "坠机点-SamSWAT.HeliCrash.TyrianReboot",
+     "server": [],
+     "client": [
+      "mods/坠机点-SamSWAT.HeliCrash.TyrianReboot/bepinex/plugins/SamSWAT.HeliCrash.TyrianReboot/SamSWAT.HeliCrash.TyrianReboot.dll"
+     ]
+    },
+    {
+     "dir": "声音、画面、UI等_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "平衡的夜视装备视效-BORKEL'S REALISTIC NIGHT VISION GOGGLES",
+     "server": [
+      {
+       "name": "BRNVG - N-15 Adapter",
+       "version": "1.0.0",
+       "path": "mods/平衡的夜视装备视效-BORKEL'S REALISTIC NIGHT VISION GOGGLES/user/mods/BRNVG_N-15Adapter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "惯性修正-dvize.FUInertia",
+     "server": [],
+     "client": [
+      "mods/惯性修正-dvize.FUInertia/BepInEx/plugins/dvize.FUInertia.dll"
+     ]
+    },
+    {
+     "dir": "战局内改枪-Fontaine-Modding-QOL",
+     "server": [],
+     "client": [
+      "mods/战局内改枪-Fontaine-Modding-QOL/BepInEx/plugins/ModdingQOL.dll"
+     ]
+    },
+    {
+     "dir": "战局大修-RaidOverhaul",
+     "server": [
+      {
+       "name": "Raid Overhaul",
+       "version": "1.5.0",
+       "path": "mods/战局大修-RaidOverhaul/user/mods/zzRaidOverhaul"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "战斗功能大修_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "打勾标记提供更多信息-MoreCheckmarks",
+     "server": [
+      {
+       "name": "MoreCheckmarksBackend",
+       "version": "1.5.9",
+       "path": "mods/打勾标记提供更多信息-MoreCheckmarks/user/mods/MoreCheckmarksBackend"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "扫敌雷达-Tyr-RadarStandalone",
+     "server": [],
+     "client": [
+      "mods/扫敌雷达-Tyr-RadarStandalone/BepInEx/plugins/Tyrian-Radar.dll"
+     ]
+    },
+    {
+     "dir": "整合包核心MOD（开关此类需要重开档）_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "新BOSS-惩罚者-PunisherBossMod",
+     "server": [
+      {
+       "name": "Punisher Boss Mod",
+       "version": "1.0.0",
+       "path": "mods/新BOSS-惩罚者-PunisherBossMod/user/mods/PunisherBoss"
+      },
+      {
+       "name": "PunisherGear",
+       "version": "1.0.0",
+       "path": "mods/新BOSS-惩罚者-PunisherBossMod/user/mods/PunisherGear"
+      },
+      {
+       "name": "jonbernthal",
+       "version": "1.0.0",
+       "path": "mods/新BOSS-惩罚者-PunisherBossMod/user/mods/PunisherHead"
+      },
+      {
+       "name": "Punisher Voice",
+       "version": "1.0.0",
+       "path": "mods/新BOSS-惩罚者-PunisherBossMod/user/mods/zzPunisherVoice"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新人物脸型-Yojenkz-Big Boss",
+     "server": [
+      {
+       "name": "the_man_who_sold_the_world",
+       "version": "1.0.0",
+       "path": "mods/新人物脸型-Yojenkz-Big Boss/user/mods/Yojenkz-themanwhosoldtheworld-1.0.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新人物脸型-Yojenkz-Geralt",
+     "server": [
+      {
+       "name": "winds_howling",
+       "version": "1.0.0",
+       "path": "mods/新人物脸型-Yojenkz-Geralt/user/mods/Yojenkz-windshowling-1.0.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新人物脸型-Yojenkz-Kaz Miller",
+     "server": [
+      {
+       "name": "why_are_we_still_here_just_to_suffer",
+       "version": "1.0.0",
+       "path": "mods/新人物脸型-Yojenkz-Kaz Miller/user/mods/Yojenkz-whyarewestillherejusttosuffer-1.0.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新人物脸型-Yojenkz-Sam",
+     "server": [
+      {
+       "name": "norman_reedus",
+       "version": "1.0.0",
+       "path": "mods/新人物脸型-Yojenkz-Sam/user/mods/Yojenkz-normanreedus-1.0.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新内容(所有新装备均已加入现实主义兼容)_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "新商人-ArtemTrader",
+     "server": [
+      {
+       "name": "Artem Trader",
+       "version": "1.0.8",
+       "path": "mods/新商人-ArtemTrader/user/mods/AAAArtemTrader"
+      },
+      {
+       "name": "ArtemQuestZoneAPI",
+       "version": "1.1.1",
+       "path": "mods/新商人-ArtemTrader/user/mods/Artem-BoopsQuestAPI"
+      },
+      {
+       "name": "Artem Equipment",
+       "version": "1.0.0",
+       "path": "mods/新商人-ArtemTrader/user/mods/ArtemEquipment"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新商人-Nightingale-brokertrader",
+     "server": [
+      {
+       "name": "broker_trader",
+       "version": "1.3.2",
+       "path": "mods/新商人-Nightingale-brokertrader/user/mods/nightingale-broker_trader-1.3.2"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新商人-出售枪匠任务枪",
+     "server": [
+      {
+       "name": "gunsmith",
+       "version": "2.0.6",
+       "path": "mods/新商人-出售枪匠任务枪/user/mods/gunsmith"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新商人-哥布林王-GoblinKing",
+     "server": [
+      {
+       "name": "QuestZoneAPI",
+       "version": "1.1.0",
+       "path": "mods/新商人-哥布林王-GoblinKing/user/mods/aaaQuestAPI"
+      },
+      {
+       "name": "TheGoblinKing",
+       "version": "1.1.1",
+       "path": "mods/新商人-哥布林王-GoblinKing/user/mods/GoblinKing"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新商人-油漆匠-CivicPainter",
+     "server": [
+      {
+       "name": "Painter - Trader",
+       "version": "1.0.2",
+       "path": "mods/新商人-油漆匠-CivicPainter/User/Mods/aCivicPainter"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新容器-可放在特殊槽位的小容器-SmallCases",
+     "server": [
+      {
+       "name": "Groovey_Fannypack",
+       "version": "1.0.1",
+       "path": "mods/新容器-可放在特殊槽位的小容器-SmallCases/user/mods/aFannyPack"
+      },
+      {
+       "name": "Small Cases",
+       "version": "1.0.1",
+       "path": "mods/新容器-可放在特殊槽位的小容器-SmallCases/user/mods/aSmallCases"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新护甲-外骨骼-SamSWAT-DolgExoS2",
+     "server": [
+      {
+       "name": "S.T.A.L.K.E.R 2 (2011) Duty Exoskeleton",
+       "version": "4.2.0",
+       "path": "mods/新护甲-外骨骼-SamSWAT-DolgExoS2/user/mods/SamSWAT-DolgExoS2"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新服饰-SamSWAT-CoDMW_CTSFO1",
+     "server": [
+      {
+       "name": "Call of Duty: Warzone - CTSFO I",
+       "version": "4.2.0",
+       "path": "mods/新服饰-SamSWAT-CoDMW_CTSFO1/user/mods/SamSWAT-CoDMW_CTSFO1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新服饰-SamSWAT-CoDMW_JWGROM",
+     "server": [
+      {
+       "name": "Call of Duty: Warzone - Mil-Sim JW GROM",
+       "version": "1.0.0",
+       "path": "mods/新服饰-SamSWAT-CoDMW_JWGROM/user/mods/SamSWAT-CoDMW_JWGROM"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新服饰-SamSWAT-CoDMW_Pararescue",
+     "server": [
+      {
+       "name": "Call of Duty: Warzone - Pararescue",
+       "version": "1.0.0",
+       "path": "mods/新服饰-SamSWAT-CoDMW_Pararescue/user/mods/SamSWAT-CoDMW_Pararescue"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新服饰-SamSWAT-MWAirFrame",
+     "server": [
+      {
+       "name": "Call of Duty: Warzone - AirFrame",
+       "version": "1.0.0",
+       "path": "mods/新服饰-SamSWAT-MWAirFrame/user/mods/SamSWAT-MWAirFrame"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新服饰-TacticalGearComponent",
+     "server": [
+      {
+       "name": "Tactical Gear Component (TGC)",
+       "version": "1.0.5",
+       "path": "mods/新服饰-TacticalGearComponent/User/Mods/TacticalGearComponent"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-AK-15",
+     "server": [
+      {
+       "name": "AK15",
+       "version": "1.0.4",
+       "path": "mods/新武器-AK-15/user/mods/AK15"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-HK417D",
+     "server": [
+      {
+       "name": "HK417D",
+       "version": "1.0.2",
+       "path": "mods/新武器-HK417D/user/mods/HK417D"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-Mass_V308",
+     "server": [
+      {
+       "name": "Mass_V308",
+       "version": "1.0.0",
+       "path": "mods/新武器-Mass_V308/user/mods/Mass_V308"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-QBZ191-201",
+     "server": [
+      {
+       "name": "AT&萱苏-QBU201",
+       "version": "1.0.0",
+       "path": "mods/新武器-QBZ191-201/user/mods/AT&萱苏-QBU201"
+      },
+      {
+       "name": "QBZ192",
+       "version": "1.0.0",
+       "path": "mods/新武器-QBZ191-201/user/mods/AT&萱苏-QBZ192"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-choccy-striker",
+     "server": [
+      {
+       "name": "Striker",
+       "version": "1.0.1",
+       "path": "mods/新武器-choccy-striker/User/Mods/choccy-striker-1.0.1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新武器-渡鸦之咬-Release",
+     "server": [
+      {
+       "name": "Raven",
+       "version": "1.0.0",
+       "path": "mods/新武器-渡鸦之咬-Release/User/Mods/Raven"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新的针剂-Bulld0z3r-SLUTS-1.3.0",
+     "server": [
+      {
+       "name": "S.L.U.TS",
+       "version": "1.3.0",
+       "path": "mods/新的针剂-Bulld0z3r-SLUTS-1.3.0/user/mods/Bulld0z3r-SLUTS-1.3.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新装备-B.E. MEYERS MAWL-DA 战术镭射",
+     "server": [
+      {
+       "name": "MAWLDA Laser",
+       "version": "1.0.5",
+       "path": "mods/新装备-B.E. MEYERS MAWL-DA 战术镭射/user/mods/zMAWLDA"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新装备-TheLittleDrummerBoy",
+     "server": [
+      {
+       "name": "TheLittleDrummerBoy-Fixed",
+       "version": "1.0.0",
+       "path": "mods/新装备-TheLittleDrummerBoy/User/Mods/TheLittleDrummerBoy-Fixed"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-AUG_AttachmentPack",
+     "server": [
+      {
+       "name": "AUG Attachment Pack",
+       "version": "1.0.0",
+       "path": "mods/新配件-AUG_AttachmentPack/user/mods/AUG_AttachmentPack"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicBlackCore",
+     "server": [
+      {
+       "name": "Black Core",
+       "version": "1.0.6",
+       "path": "mods/新配件-CivicBlackCore/User/Mods/CivicBlackCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicGreenCore",
+     "server": [
+      {
+       "name": "Green Core",
+       "version": "1.0.6",
+       "path": "mods/新配件-CivicGreenCore/User/Mods/CivicGreenCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicMagTape",
+     "server": [
+      {
+       "name": "Mag Tape",
+       "version": "1.0.3",
+       "path": "mods/新配件-CivicMagTape/User/Mods/CivicMagTape"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicRedCore",
+     "server": [
+      {
+       "name": "Red Core",
+       "version": "1.0.2",
+       "path": "mods/新配件-CivicRedCore/User/Mods/CivicRedCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicSandCore",
+     "server": [
+      {
+       "name": "SandCore",
+       "version": "1.0.2",
+       "path": "mods/新配件-CivicSandCore/User/Mods/CivicSandCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-CivicWhiteCore",
+     "server": [
+      {
+       "name": "White Core",
+       "version": "1.0.4",
+       "path": "mods/新配件-CivicWhiteCore/User/Mods/CivicWhiteCore"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-Lyconox-HK416HeavyBarrel",
+     "server": [
+      {
+       "name": "HK416 Heavy Barrel",
+       "version": "1.0.1",
+       "path": "mods/新配件-Lyconox-HK416HeavyBarrel/User/Mods/Lyconox-HK416HeavyBarrel-1.0.1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-Lyconox-g36ex",
+     "server": [
+      {
+       "name": "g36ex",
+       "version": "1.6.1",
+       "path": "mods/新配件-Lyconox-g36ex/User/Mods/Lyconox-g36ex-1.6.1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-SamSWAT-VALMOD3",
+     "server": [
+      {
+       "name": "Contract Wars VAL MOD3",
+       "version": "1.0.0",
+       "path": "mods/新配件-SamSWAT-VALMOD3/User/Mods/SamSWAT-VALMOD3"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-andre1337-expansion-pack",
+     "server": [
+      {
+       "name": "andre1337-val-expansion-pack",
+       "version": "1.0.0",
+       "path": "mods/新配件-andre1337-expansion-pack/User/Mods/andre1337-expansion-pack"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "新配件-lyconox-shak12system",
+     "server": [
+      {
+       "name": "ShAK-12System",
+       "version": "1.3.1",
+       "path": "mods/新配件-lyconox-shak12system/user/mods/Lyconox-ShAK12system-1.3.1"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "无次数限制钥匙-unbreakable-keys",
+     "server": [
+      {
+       "name": "unbreakable-keys",
+       "version": "1.1.0",
+       "path": "mods/无次数限制钥匙-unbreakable-keys/user/mods/unbreakable-keys"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "时间天气修改器-SamSWAT.TimeWeatherChanger",
+     "server": [],
+     "client": [
+      "mods/时间天气修改器-SamSWAT.TimeWeatherChanger/BepInEx/plugins/SamSWAT.TimeWeatherChanger.dll"
+     ]
+    },
+    {
+     "dir": "更多功能_separator",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "更多界面信息-GamePanelHUD",
+     "server": [],
+     "client": [
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDCompass.dll",
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDGrenade.dll",
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDHit.dll",
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDLife.dll",
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/GamePanelHUDMag.dll",
+      "mods/更多界面信息-GamePanelHUD/BepInEx/plugins/kmyuhkyuk-GamePanelHUD/core/GamePanelHUDCore.dll"
+     ]
+    },
+    {
+     "dir": "武器破门-dvize.BackdoorBandit",
+     "server": [
+      {
+       "name": "DoorBreacher",
+       "version": "1.1.2",
+       "path": "mods/武器破门-dvize.BackdoorBandit/User/Mods/DoorBreacher"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "游戏画质改善-阿曼达的图形-Amanda's Graphics",
+     "server": [],
+     "client": [
+      "mods/游戏画质改善-阿曼达的图形-Amanda's Graphics/BepInEx/plugins/AmandsGraphics.dll"
+     ]
+    },
+    {
+     "dir": "潜行者式半开放地图-Jehree-Traveler",
+     "server": [
+      {
+       "name": "Traveler",
+       "version": "1.1.1",
+       "path": "mods/潜行者式半开放地图-Jehree-Traveler/user/mods/Traveler"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "潜行者式半开放地图-Jehree-Traveler_backup",
+     "server": [
+      {
+       "name": "Traveler",
+       "version": "1.1.1",
+       "path": "mods/潜行者式半开放地图-Jehree-Traveler_backup/user/mods/Traveler"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "物品信息-odt-iteminfo",
+     "server": [
+      {
+       "name": "ItemInfo",
+       "version": "3.4.0",
+       "path": "mods/物品信息-odt-iteminfo/user/mods/odt-iteminfo-3.4.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "物品售价-ItemSellPrice-1.2.1",
+     "server": [],
+     "client": [
+      "mods/物品售价-ItemSellPrice-1.2.1/BepInEx/plugins/IcyClawz.ItemSellPrice.dll"
+     ]
+    },
+    {
+     "dir": "物品感应-AmandsSense",
+     "server": [],
+     "client": [
+      "mods/物品感应-AmandsSense/BepInEx/plugins/AmandsSense.dll"
+     ]
+    },
+    {
+     "dir": "现实主义大修-Fontaine-Realism-Mod",
+     "server": [
+      {
+       "name": "SPT Realism Mod",
+       "version": "0.14.12",
+       "path": "mods/现实主义大修-Fontaine-Realism-Mod/user/mods/SPT-Realism"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "直接使用未捡物品-Gaylatea-UseLooseLoot",
+     "server": [],
+     "client": [
+      "mods/直接使用未捡物品-Gaylatea-UseLooseLoot/BepInEx/Plugins/Gaylatea-UseLooseLoot.dll"
+     ]
+    },
+    {
+     "dir": "直接搜索已打开容器-DrakiaXYZ-SearchOpenContainers",
+     "server": [],
+     "client": [
+      "mods/直接搜索已打开容器-DrakiaXYZ-SearchOpenContainers/BepInEx/plugins/DrakiaXYZ-SearchOpenContainers.dll"
+     ]
+    },
+    {
+     "dir": "真实物品堆叠-True Items",
+     "server": [
+      {
+       "name": "True Items",
+       "version": "1.0.3",
+       "path": "mods/真实物品堆叠-True Items/user/mods/True Items"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "瞄准视野大修-Fontaine-FOV-Fix",
+     "server": [
+      {
+       "name": "Fontaine FOV Fix",
+       "version": "1.8.0",
+       "path": "mods/瞄准视野大修-Fontaine-FOV-Fix/user/mods/Fontaine-FOV-Fix"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "瞄准镜视野大修-EFT SCOPE AND RED DOT SIGHT OVERHAUL",
+     "server": [
+      {
+       "name": "OpticRework",
+       "version": "1.2.2",
+       "path": "mods/瞄准镜视野大修-EFT SCOPE AND RED DOT SIGHT OVERHAUL/user/mods/ACOG4Life-OpticRework"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "禁用Scav模式-DisableScavMode",
+     "server": [],
+     "client": [
+      "mods/禁用Scav模式-DisableScavMode/BepInEx/plugins/DisableScavMode.dll"
+     ]
+    },
+    {
+     "dir": "空中支援-SamSWAT-FireSupport",
+     "server": [],
+     "client": [
+      "mods/空中支援-SamSWAT-FireSupport/bepinex/plugins/SamSWAT.FireSupport.ArysReloaded/SamSWAT.FireSupport.ArysReloaded.dll"
+     ]
+    },
+    {
+     "dir": "第三人称-SERVPH's Third Person SPT",
+     "server": [],
+     "client": [
+      "mods/第三人称-SERVPH's Third Person SPT/BepInEx/plugins/ThirdPerson.dll"
+     ]
+    },
+    {
+     "dir": "红点颜色修改-Fontaine-Red-Dot-Tweaker",
+     "server": [],
+     "client": [
+      "mods/红点颜色修改-Fontaine-Red-Dot-Tweaker/BepInEx/plugins/RedDotTweaker.dll"
+     ]
+    },
+    {
+     "dir": "经济与制造系统大修-ODT-Softcore-1.8",
+     "server": [
+      {
+       "name": "Softcore",
+       "version": "1.8.0",
+       "path": "mods/经济与制造系统大修-ODT-Softcore-1.8/user/mods/odt-softcore-1.8.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "自定义任务加载器-Virtual's Custom Quest Loader 1.4.3",
+     "server": [
+      {
+       "name": "Virtuals Custom Quest Loader",
+       "version": "1.4.3",
+       "path": "mods/自定义任务加载器-Virtual's Custom Quest Loader 1.4.3/user/mods/Virtual's Custom Quest Loader"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "自定义战局时长-refringe-customraidtimes",
+     "server": [
+      {
+       "name": "custom-raid-times",
+       "version": "1.5.0",
+       "path": "mods/自定义战局时长-refringe-customraidtimes/user/mods/refringe-customraidtimes-1.5.0"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "血量随等级提升-HealthPerLevel",
+     "server": [
+      {
+       "name": "HealthPerLevel",
+       "version": "1.1.0",
+       "path": "mods/血量随等级提升-HealthPerLevel/user/mods/HealthPerLevel-main"
+      }
+     ],
+     "client": []
+    },
+    {
+     "dir": "装备自动维修-dvize.ARSE SCRATCHING SERVICE (ASS)",
+     "server": [],
+     "client": [
+      "mods/装备自动维修-dvize.ARSE SCRATCHING SERVICE (ASS)/BepInEx/plugins/dvize.ASS.dll"
+     ]
+    },
+    {
+     "dir": "身上任何物品均可绑定快捷键-UseItemsFromAnywhere",
+     "server": [],
+     "client": [
+      "mods/身上任何物品均可绑定快捷键-UseItemsFromAnywhere/BepinEx/plugins/UseItemsFromAnywhere.dll"
+     ]
+    },
+    {
+     "dir": "迎新礼物-ShadowXtrex-WelcomeGifts2",
+     "server": [],
+     "client": []
+    },
+    {
+     "dir": "门的状态随机化-DrakiaXYZ-DoorRandomizer",
+     "server": [],
+     "client": [
+      "mods/门的状态随机化-DrakiaXYZ-DoorRandomizer/BepInEx/plugins/DrakiaXYZ-DoorRandomizer.dll"
+     ]
+    },
+    {
+     "dir": "除草-CWX-GrassCutter",
+     "server": [],
+     "client": [
+      "mods/除草-CWX-GrassCutter/BepInEx/plugins/CWX/CWX-GrassCutter.dll"
+     ]
+    }
+   ],
+   "modlist_lines": 123
+  }
+ ]
+}
