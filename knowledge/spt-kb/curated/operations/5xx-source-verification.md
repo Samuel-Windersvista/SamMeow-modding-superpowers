@@ -83,6 +83,52 @@ source: curated
 - **内容主题**：围绕 EFT 1.0 的新系统做服务端本地化——战斗通行证/赛季、tarcoin 商店、多结局（门票）、主线剧情任务链与任务变量、扩展包/版本升级、教程、新地图（破冰船/终端等）与新派系 bot（Black Division/Wedge）。
 - **兼容性影响（待专项评估）**：`compatibleTarkovVersion` 跳变意味着客户端 mod（Assembly-CSharp 类名）与 server mod（EFT 模型表结构）都可能需要新一轮迁移；4.1 时代的 mod API 是否沿用尚未核实。
 
+## 2026-12-08 上游复核
+
+复核方式：两个 fork 各执行一次**只 fetch** 的命令（`git -c http.proxy=http://127.0.0.1:7890 -C <repo> fetch --all --tags`，均 exit=0），未 checkout / merge / reset；下列 hash 全部摘自 `git for-each-ref` / `git tag -l` / `git rev-list` 的实际输出，原始输出存档见 `E:\云文件\GitHub\home\.dsh\artifacts\source-verify\`。
+
+**4.1 fork —— `E:\云文件\GitHub\SamMeow_SP-Tushonka_source_code`**
+
+| 引用 | 复核后 tip | 提交日期 | 2026-11-25 时 |
+|------|-----------|---------|--------------|
+| `upstream/4.1x-dev` | `96fe5cfc3097b4923d8be63dba048ca508383250`（Stop packing the server assets） | 2026-12-06 | `137b29eb` |
+| `upstream/5.0x-dev` | `c8853294ab9e10d014e13cdadb0e8d7373ec990c`（Extend the season when it nears its end） | 2026-12-07 | `54a626ae` |
+| `upstream/legacy/4.0` | `a675d34dd0e1b6b08d742a3eb067eef1cc771d3a` | 2026-11-06 | 未变 |
+
+- 增量：`137b29eb..96fe5cfc` = 17 commits；`54a626ae..c8853294` = 57 commits。
+- 仍是快进关系：`96fe5cfc` 是 `upstream/5.0x-dev` 的祖先（5.0x-dev 持续 merge 4.1x-dev）。
+- `5.0.0-BEM-*` 标签共 **12 个**：20260909(09-09)、20260910(09-10)、20260914(09-14)、20261008(10-08)、20261009(10-09)、20261010(10-10)、20261106(11-06)、20261107(11-06 建标签)、20261128(11-28)、20261129(11-29)、20261201(12-01)、**20261203（最新，peeled commit `0208cf7f`，2026-12-03）**。
+- 仍**没有** `5.0.0` 正式 tag：`git tag -l "5.0*"` 只返回上述 12 个 BEM 标签，`git tag -l "v5*"` 为空。
+
+**5xx fork —— `E:\云文件\GitHub\SamMeow_SP-Tushonka_5xx_source_code`**
+
+| 引用 | commit | 日期 | 说明 |
+|------|--------|------|------|
+| `origin/5.0x-dev` | `c8853294ab9e10d014e13cdadb0e8d7373ec990c` | 2026-12-07 | 与 4.1 fork 的 `upstream/5.0x-dev` 同一 commit；fetch 前为 `a756c53e8`（2026-09-14） |
+| `origin/4.1x-dev` | `96fe5cfc3097b4923d8be63dba048ca508383250` | 2026-12-06 | 与 4.1 fork 的 `upstream/4.1x-dev` 同一 commit |
+| 本地 `5.0x-dev` | `248156811532effbcbf2c044cdf36c421be2092c` | 2026-11-26 | "chore: untrack build artifacts after cleanup (home-repo P3)" |
+
+- `git rev-list --left-right --count 5.0x-dev...origin/5.0x-dev` = **`1 167`**：本地领先 1（上面那条 chore），落后 **167**。
+- `git merge-base` = `ff0bf328152e1f34fe1df1f6406a5c98e1be2872`（2026-09-12，"Add BP exchanging"，即本文克隆时的 HEAD）。本地 `5.0x-dev` 的历史停在 2026-09-12 加 1 个本地 chore commit；11-26 只是那条 chore 的提交时间，**不代表源码是 11 月的**。
+- 167 个 commit = 25 个 merge + 142 个普通提交，主题归类（完整列表见 `E:\云文件\GitHub\home\.dsh\artifacts\source-verify\evidence-2026-12-08.txt`）：
+  - 数据重生成：`Update database from 12-05 dumps`、`Regenerate bots and loot from new dumps`、`Regenerate bot spare magazines and loose ammo`、`Update profiles` / `Update templates` / `Update globals` / `Update quest data`
+  - 赛季与事件：`Extend the season when it nears its end`、`Generate event roles that have no base role mapping (#170)`、`Hide event quests after their event ends`、`Keep battle pass progress through prestige`
+  - 任务与内容：`Roll the Terminal rail station boss`、`Spawn the Unheard documents in A.P.'s apartment (#166)`、`Add Ragman's Sudak daily`、`Pay the Kruglov case in small euro stacks`、`Add Ticket armored case rewards`
+  - 经济与跳蚤：`Count armor inserts in flea prices with handbook pricing (#161)`、`Fix ammo pack flea prices with handbook pricing (#162)`、`Replace flea base prices instead of adding to them (#135)`、`Charge flea extensions like the client's renew window (#139)`、`Return expired player flea offers every update (#139)`
+  - 弹药与弹匣：`Fill magazines only with cartridges they accept`、`Learn loose ammo stacks for bots`、`Count every compatible spare magazine in the bot generator`、`Fix gaps in magazine cartridge positions`
+  - 工程：`Pin C# 14`、`Use new C# language features`、`Fix compiler issue where compiler took 5x longer`、`Stop packing the server assets`、`Cut more server allocations`
+  - 入口与网络：`Add launcher eft-version route`、`Send hideLauncherProfiles to the launcher`、`Page the mail dialog list (#158)`、`Move Shop images to LFS`
+
+**结论**
+
+- 本地 5xx 源码停在 2026-09-12（`ff0bf3281`）+1 chore，落后 `origin/5.0x-dev` **167 个 commit**（约三个月）；4.1 fork 侧 tracking ref 已到 12-06/12-07，且可快进，无分叉。
+- **不改变**本文的定性结论：5.x 是真 SPT 5.0 开发线；目录仍是 `Libraries/` 六件套；`net10.0` 未变；`SptVersion` 仍是 `5.0.0`（`git show c8853294:Build.props` 复核）。
+- **需要按新值读的三处数字**（正文历史段落是 09-12 / 09-14 时点记录，保留不改）：
+  1. `5.0.0-BEM-*` 标签从 3 个变成 **12 个**（到 20261203）；第一节那三个标签只对 09-14 时点成立。
+  2. 目标客户端从 `1.1.5.0.47242` 变成 **`1.3.5.1.48982`**（`git show c8853294:Libraries/SPTushonka.Server.Assets/SPT_Data/configs/core.json`）。
+  3. "5.0x-dev 领先 4.1x-dev 53 个 commit"是 09-12 口径；现在 5.0x-dev 已**包含** 4.1x-dev 全部提交（合并关系），不再是单纯领先。
+- 对 mod 迁移判断的影响：`compatibleTarkovVersion` 三个月内从 EFT 1.1.5 走到 1.3.5，5.0 线仍在追客户端版本；用本地 09-12 源码做 5.0 兼容性测试会与现行服务端差一截，取样前应先 fetch 再重取代码。
+
 ## 五、注意事项
 
 - **目标版本策略需复核**：`VERSIONS.md` 原定「最终目标 SPT 4.1，永久停更」。SPT 5.x 出现后该策略待 Overseer 决策（是否迁移/观望），本记录不擅自改策略。（2026-09-14 已复核：见 ADR-0006——4.1.5 稳定开发基线 + 5.0 已发布新主线双轨，「永久停更」表述作废。）

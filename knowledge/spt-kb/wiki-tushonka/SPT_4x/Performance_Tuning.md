@@ -2,7 +2,7 @@
 title: Performance Tuning
 description: Tips for improving FPS and stability.
 published: true
-date: 2026-09-09T21:52:35.692Z
+date: 2026-10-30T18:24:58.777Z
 tags: guide, performance
 editor: markdown
 dateCreated: 2026-08-08T11:23:21.704Z
@@ -21,19 +21,20 @@ CPUs with powerful single-threaded performance will improve your in-game FPS the
 - Use [Waypoints](https://sp-mod.com/mod/827/waypoints-expanded-navmesh) to optimise AI pathfinding.
 - Use [VRAM Cleaner](https://sp-mod.com/mod/2173/vram-cleaner) to free up VRAM usage of your GPU.
 - If using [Dynamic Maps](https://sp-mod.com/mod/1431/dynamic-maps) disable the minimap.
-- Use [PIP Disabler](https://sp-mod.com/mod/2667/picture-in-picture-disabler)^4.0^.
-	- [DERP](https://sp-mod.com/mod/2200/dynamic-external-resolution-patch-derp)^4.0^ is another mod that help the same issue, but [see here](/SPT_40/Known_Mod_Issues_40#screen-flickers-black-when-using-derp) before using it.
+- Use [PIP Disabler](https://sp-mod.com/mod/2667/picture-in-picture-disabler).
+	- [DERP](https://sp-mod.com/mod/2200/dynamic-external-resolution-patch-derp) is another mod that helps with the same issue, but [see here](/SPT_40/Known_Mod_Issues_40#screen-flickers-black-when-using-derp) before using it.
 - Set vaulting from `Auto` to `Press` in the in-game settings.
 - Disable `Nvidia Reflex` and `V-Sync` in the graphics settings.
 - Set your texture quality to `Low` or `Medium`.
 - Use `Low texture mode for Streets` to further minimise GPU memory usage.
+- Install [Lawnmower](<https://sp-mod.com/mod/3231/lawnmower>) to reduce the amount of in-game foliage.
 - If you're using Vulkan on Linux or DXVK on Windows, do not use the `Unheard` menu background.
 - Remove mods that add new functions to AI.
   - As bots are the main cause of performance issues, mods that add new functions to them will impact performance.
-- Use [AI Limit](https://sp-mod.com/mod/1945/ai-limit)^4.0^.
+- Use [AI Limit](https://sp-mod.com/mod/1945/ai-limit).
   - AI Limit works by disabling distant AIs. This will have an impact on gameplay, but will improve performance.
   - Some mods are incompatible with AI Limit.
-  - [Questing Bots](https://sp-mod.com/mod/1109/questing-bots)^4.0^ already includes an AI limiter. Use it instead if you have it installed.
+  - [Questing Bots](https://sp-mod.com/mod/1109/questing-bots) already includes an AI limiter. Use it instead if you have it installed.
 - Tweak your bot spawning mod to spawn less bots.
   - Less bots mean less demand on your system, but it will make raid feel "less alive" if lowered too much.
 
@@ -57,7 +58,6 @@ It's also possible to use it to the raid on the same computer as the one you're 
 
 ## Further tweaks
 - You will see minor improvements by changing your graphic settings. Follow any graphics guide for the game.
-- In the case you're severely GPU limited, [CWX's MegaMod](https://sp-mod.com/mod/1454/cwx-megamod)'s `GrassCutter` and `EnvironmentEnjoyer` features might help your performance.
 - Enabling Nvidia's `Smooth motion` (for 40 and 50 series GPUs), or AMD's `Fluid Motion Frames` for the game will let your GPU interpolate extra frames, using the unused part of your GPU.
   - If neither are available to you, use [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling)'s Frame Generation.
   - Any form of frame generation will result in some increase in latency.

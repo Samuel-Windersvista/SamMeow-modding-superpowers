@@ -14,6 +14,12 @@ summary: 用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。最�
 > 口径：「窗口内更新」= `updated_at` 落在窗口里；「新 mod」= `created_at` 也在窗口里；「真版本变化」= 窗口内有新版本发布（`versions[].published_at` 落在窗口内），不以 `updated_at` 或快照版本号判定。
 > 判读提醒：① 描述、链接或兼容标注被编辑也会进窗口，但文件没换——**版本号不等于新鲜度**；② 同一 mod 会同时给 4.1 与 4.0 发双包，按发布时间取「最新」会落到旧线的回填包上——**判断某条 SPT 线的最新版必须按约束过滤**（见 11-08 窗口的「回填指针」）。
 
+> **状态注记（2026-12-08）**：本页的增量窗口链止于 2026-11-08——`archive/forge/api/updates/` 下只有 `2026-10-18-baseline`、`2026-11-01`、`2026-11-08` 三份，之后没有新窗口。
+> 逐 mod 版本检查最后一次记录在 `archive/forge/updates-state.json`（868 条，`checkedAt` 最晚 2026-12-02 08:41；出现过的检查日：08-08/09/11、10-27/28、11-03/09/21/30、12-02），这类检查只刷新状态，不产出窗口。
+> 原计划任务 `ForgeUpdateCheck` 在本机已不存在（`schtasks /Query /TN "ForgeUpdateCheck"` 报「系统找不到指定的文件」）；`archive/forge/tools/check-forge-updates.ps1`（2026-10-18）仍在，但只按 `hot-index.json` 里的 id 比对版本，不生成增量窗口——机制已退化为手跑。
+> 恢复新窗口：`node scripts/spt-kb/fetch-mods.mjs --since 2026-11-08 --until <YYYY-MM-DD> --out-dir <输出目录>`，再在本页顶部按「## 窗口 YYYY-MM-DD → YYYY-MM-DD」追加一节（口径与结构复用 11-08 窗口）。
+> 引用提醒：2026-11-08 之后 Forge 上发生了什么，本页尚未覆盖；引用本页结论时以 11-08 为截止。
+
 ## 窗口 2026-11-01 → 2026-11-08
 
 > 抓取时间 2026-11-08 14:00（+08:00）；`updated_at` 实际覆盖 `2026-11-01T00:42Z` → `2026-11-08T05:27Z`，无重叠、无缺口。

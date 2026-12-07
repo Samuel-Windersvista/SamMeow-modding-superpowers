@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-31",
+  "generated": "2026-12-08",
   "schema_version": 2,
   "entries": [
     {
@@ -1002,16 +1002,6 @@
       "source": "curated"
     },
     {
-      "path": "archive/3114-sources/MANIFEST.md",
-      "title": "3114 整合包 Mod 源码归档 MANIFEST（51 个 mod）",
-      "version": [
-        "3.11"
-      ],
-      "domain": "both",
-      "topic": "archive-index",
-      "source": "curated"
-    },
-    {
       "path": "curated/operations/destructive-operation-guardrails.md",
       "title": "破坏性操作护栏（Forge release 误删教训）",
       "version": [
@@ -1123,27 +1113,6 @@
       ],
       "summary": "4.0→4.1 SPTarkov C# 服务端迁移全知识：AbstractModMetadata断链、表模型注入、TS→C#重写模板（AKResonant实战4轮修复）、Router生命周期、WTT依赖区间、IModMetadata接口。2026-08-11新增第8章TS→C#迁移",
       "source": "curated"
-    },
-    {
-      "title": "C 桶 Forge 下载归档 MANIFEST（旧版本 mod 留档）",
-      "topic": "archive-index",
-      "domain": "both",
-      "version": [
-        "3.11",
-        "4.0",
-        "4.1"
-      ],
-      "path": "archive/forge/c-bucket/MANIFEST.md",
-      "keywords": [
-        "C桶",
-        "c-bucket",
-        "归档",
-        "Forge下载",
-        "黑盒DLL",
-        "SPTarkov版本"
-      ],
-      "summary": "C 桶 12 个 mod 的 Forge 下载留档：版本/SPTarkov 编译目标（4.0.3/4.0.4）/zip 归档状态/部署状态。旧版本 mod 黑盒 DLL 无源码，DLL 引用版本可判断 4.1 兼容性",
-      "source": "archive"
     },
     {
       "title": "EFT 世界观与背景知识分区（lore README）",
@@ -1532,44 +1501,6 @@
         "重命名"
       ],
       "summary": "官方 sp-tarkov 2026-08-11 归档全部仓库（4.1.2 为最后官方版）；SP-Tushonka fork 2026-08-20 发布 4.1.3。47 commits/2059 文件中约 2025 个是重命名噪声；程序集名/命名空间/IModMetadata/客户端版本要求全部不变 → mod 二进制兼容。冲击在源码仓库层面不在运行时层面。08-22 补充：客户端源码家=modules 仓库（已同步 4.1.3）、4.1 无性能补丁目录、PrePatch/patcher 预补丁路径、SP-Tushonka 组织 14 仓全景",
-      "source": "curated"
-    },
-    {
-      "path": "archive/tarkov-dev/README.md",
-      "title": "tarkov.dev 数据源归档 README（live 参考快照）[live-ref]",
-      "version": [
-        "live-ref"
-      ],
-      "domain": "both",
-      "topic": "archive-index",
-      "keywords": [
-        "tarkov.dev",
-        "live",
-        "json.tarkov.dev",
-        "快照",
-        "provenance"
-      ],
-      "summary": "tarkov.dev live 数据快照归档说明：抓取时间/源端点/live 版本 1.1.0.1.46911 对应/许可/已知缺口（#474 GraphQL 故障、#481 商人报价缺失）/排除项（prices/status/pve 模式）",
-      "source": "curated"
-    },
-    {
-      "path": "archive/tarkov-dev/snapshot-2026-09-02/IMAGE-REPORT.md",
-      "title": "tarkov.dev 数据画像与 SPT 对照报告（2026-09-02）[live-ref]",
-      "version": [
-        "live-ref"
-      ],
-      "domain": "both",
-      "topic": "reference-data",
-      "keywords": [
-        "画像",
-        "对照",
-        "弹药",
-        "一致率",
-        "items",
-        "tasks",
-        "maps"
-      ],
-      "summary": "批次 0 数据画像：items 5312/tasks 517/barters 789/maps 17 计数与类型分布、properties 覆盖 78.4%、_zh 字典映射验证、SPT 弹药抽样对照 100 字段 100% 一致、live 212 vs SPT 208 弹药差异、SPT 特有地图（develop/privatearea/suburbs/town）",
       "source": "curated"
     },
     {
@@ -2401,16 +2332,6 @@
       "source": "wiki"
     },
     {
-      "path": "wiki-tushonka/SPT_4x/Manual-Installation-Instructions_4x.md",
-      "title": "Maunal Installation Instructions for SPT",
-      "version": [
-        "通用"
-      ],
-      "domain": "both",
-      "topic": "installation",
-      "source": "wiki"
-    },
-    {
       "path": "wiki-tushonka/SPT_4x/Mod_Types.md",
       "title": "Mod Types",
       "version": [
@@ -3120,6 +3041,16 @@
         "包档案"
       ],
       "summary": "四个整合包的索引与关系页：Inescapable（SPT 5.0 自建线）、Norvinsk_Forever（4.1.6 主线，以 Life 3.11.4 为蓝本重建）、Life_in_Norvinsk（3.11.4 主力）、Exclusive_Tarkov（3.11.4 入门，Life 的子集版）；三包共有 41 组组件，Life 与 Exclusive 名称交集 95 组，NF 与 Life 交集 59 组。"
+    },
+    {
+      "path": "wiki-tushonka/Archived_Pending_Deletion/Manual-Installation-Instructions_4x.md",
+      "title": "Maunal Installation Instructions for SPT",
+      "version": [
+        "通用"
+      ],
+      "domain": "both",
+      "topic": "installation",
+      "source": "wiki"
     }
   ],
   "tarkov_dev": {

@@ -11,15 +11,15 @@ source: wiki
 - 上游仓库：https://github.com/sp-tarkov/wiki
 - 线上渲染版：https://wiki.sp-tarkov.com/（Wiki.js，内容即本仓库）
 - 锁定 commit：`ba82cdff8b2690885a4f240fc0c479e4997b506c`
-- 锁定日期：2026-08-02
+- 锁定日期：2026-08-02（`ba82cdff` 的 git 提交日期同为 2026-08-02；此日期为 fetch/入档日）
 - 抓取方式：`git clone` 后 robocopy（剔除 .git）
-- 原始归档位置：`E:\云文件\GitHub\G-网站与维基/wiki\`（含完整 git 历史）
+- 原始归档位置：`E:\云文件\GitHub\SPT-archive\07-网站与维基\wiki\`（含完整 git 历史）
 
 ## 更新方法
 
 ```powershell
-git -C "E:\云文件\GitHub\G-网站与维基/wiki" pull
-robocopy "E:\云文件\GitHub\G-网站与维基/wiki" "本目录" /E /XD .git
+git -C "E:\云文件\GitHub\SPT-archive\07-网站与维基\wiki" pull
+robocopy "E:\云文件\GitHub\SPT-archive\07-网站与维基\wiki" "本目录" /E /XD .git
 # 然后更新本文件的 commit hash 与日期
 ```
 

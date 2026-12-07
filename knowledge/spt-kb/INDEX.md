@@ -1,6 +1,6 @@
 # SPT 知识库全局索引
 
-按「我想做什么」检索。最后更新：2026-11-01
+按「我想做什么」检索。最后更新：2026-12-08
 > Agent 机读索引：`index.json`（按 version/domain/topic 过滤）
 
 ## 写服务端 mod (Server Mod)
@@ -17,7 +17,7 @@
 | 4.1.5 源码审查报告（bug/优化） | `curated/operations/415-source-review-report.md` | [4.1] |
 | 3.11 服务端实现对照 | `E:\云文件\GitHub\SamMeow_SPT3114_source_code`（SPT-AKI 3.11.5-Live-In-Norvinsk-Edition，基线 3.11.x） | [3.11] |
 | 3.11 服务端 API 笔记（源码提炼） | `curated/api-notes-3.11/`（DI/路由/mod 加载/config/数据库/存档） | [3.11] |
-| 5.0 服务端源码（开发线） | `E:\云文件\GitHub\SamMeow_SP-Tushonka_5xx_source_code`（`5.0x-dev`，SptVersion 5.0.0，目标 EFT 1.1.5.0.47242） | [5.0] |
+| 5.0 服务端源码（开发线） | `E:\云文件\GitHub\SamMeow_SP-Tushonka_5xx_source_code`（`5.0x-dev`，SptVersion 5.0.0；上游目标客户端已从 1.1.5.0.47242 滚动到 **1.3.5.1.48982**，本地克隆仍是 09-12 快照、落后 167 commits——详见 `curated/operations/5xx-source-verification.md` 的 2026-12-08 复核节） | [5.0] |
 | 5.x 源码核实与进展 | `curated/operations/5xx-source-verification.md`（真伪判定/与 4.1 差异/克隆记录/进展） | [5.0] |
 | 5.0 服务端 API 笔记（源码提炼） | `curated/api-notes-5.0/`（DI/路由/mod 加载/能力面 API/config/数据库/存档；**含 UNSTABLE 标记**） | [5.0] |
 
@@ -87,7 +87,7 @@ LLM 接入 mod 经验（商人聊天项目复盘）：`curated/operations/llm-mo
 |--------|------|
 | 4.1.x 兼容 mod 总索引（元数据+源码+版本） | `archive/forge/hot-index.json` |
 | 近期更新增量（窗口日志 + 数据快照） | `curated/operations/forge-update-log.md`（快照 `archive/forge/api/updates/<日期>/`） |
-| 全站 2001 个 mod 目录 | `archive/forge/api/mods-catalog.json` |
+| 全站 2117 个 mod 目录（2026-11-08 刷新） | `archive/forge/api/mods-catalog.json` |
 | 某 mod 详情/全版本历史 | `archive/forge/api/hot-mods/<id>.json`、`<id>.versions.json` |
 | 源码 clone | `archive/forge/mods/<id>_source/` |
 | 抓取/续跑脚本 | `archive/forge/tools/` |
@@ -95,3 +95,5 @@ LLM 接入 mod 经验（商人聊天项目复盘）：`curated/operations/llm-mo
 > 2026-09-02：`mods/<id>_release/` 成品 zip 已清理（94 目录约 398MB）——release 版对知识参照价值低且占空间，源码 clone 保留；hot-index 中 `best_link` 为 Forge 站外 URL 记录不受影响。
 >
 > 2026-10-18：`hot-index.json` 重建为全部 SPT 4.1.x 兼容 mod（636 条，`scripts/spt-kb/build-hot-index.mjs`）；`MODS-INDEX.md` 重建为归档 ID 对照表（546 个 ID / 631 个源码目录，`scripts/spt-kb/build-mods-index.mjs`）；每日检查器 `archive/forge/tools/check-forge-updates.ps1` 已切换到 `sp-mod.com` + 代理，并修复状态键 bug。
+>
+> 2026-12-08 复核：计划任务 `ForgeUpdateCheck` 在本机已不存在，检查器退化为手跑；增量窗口链止于 2026-11-08，逐 mod 版本状态最后刷新 2026-12-02。详见 `curated/operations/forge-update-log.md` 顶部的状态注记。
