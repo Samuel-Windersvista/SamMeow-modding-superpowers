@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
+  "versionNote": "2026-12-01 小垃圾把 8 库 root 迁到其本机 D: 盘；2026-12-08 合并回本机时按本机布局改回 E:（两机盘符不同，root 以所在机器为准；有 envKey 时优先用环境变量）。",
   "_README": [
     "知识库注册表 —— 单一真相源。加新库 = 这里加一条 + 跑一次 builder（scripts/kb/build-index.mjs），",
     "不在任何提示词/skill 里写死路径，也不要给新库加新 MCP 工具（统一走 spt_kb_list / spt_kb_query）。",
@@ -23,8 +24,15 @@
       "envKey": "SPT_KB_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["wiki", "wiki-tushonka", "curated"],
-        "exclude": ["archive/", "node_modules/"]
+        "dirs": [
+          "wiki",
+          "wiki-tushonka",
+          "curated"
+        ],
+        "exclude": [
+          "archive/",
+          "node_modules/"
+        ]
       },
       "builder": "scripts/spt-kb/sync-index.mjs",
       "indexPolicy": "preserve"
@@ -64,21 +72,44 @@
         ]
       },
       "sections": [
-        { "dir": "{0}ModPack Download", "topic": "download" },
-        { "dir": "①整合包更新计划", "topic": "changelog" },
-        { "dir": "②安装和技术指南", "topic": "install" },
-        { "dir": "③游戏指南", "topic": "gameplay" },
-        { "dir": "④塔科夫故事背景", "topic": "lore" },
-        { "dir": "⑤整合包和MOD运维", "topic": "mods-ops" }
+        {
+          "dir": "{0}ModPack Download",
+          "topic": "download"
+        },
+        {
+          "dir": "①整合包更新计划",
+          "topic": "changelog"
+        },
+        {
+          "dir": "②安装和技术指南",
+          "topic": "install"
+        },
+        {
+          "dir": "③游戏指南",
+          "topic": "gameplay"
+        },
+        {
+          "dir": "④塔科夫故事背景",
+          "topic": "lore"
+        },
+        {
+          "dir": "⑤整合包和MOD运维",
+          "topic": "mods-ops"
+        }
       ],
-      "versionDefaults": ["3.11"],
+      "versionDefaults": [
+        "3.11"
+      ],
       "versionPatterns": [
         "\\bv(\\d+\\.\\d+(?:\\.\\d+)?)\\b",
         "(?<![\\d.])3\\.\\d+(?:\\.\\d+)?\\b"
       ],
       "domainDefault": "both",
       "extract": {
-        "keywords": ["h2", "dirs"],
+        "keywords": [
+          "h2",
+          "dirs"
+        ],
         "keywordsMax": 12,
         "summary": "firstParagraph",
         "summaryMaxChars": 220
@@ -95,20 +126,55 @@
       "envKey": "KB_NORVINSK_FOREVER_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["docs"],
+        "dirs": [
+          "docs"
+        ],
         "exclude": []
       },
       "sections": [
-        { "dir": "docs/README.md", "topic": "pack-profile", "source": "package" },
-        { "dir": "docs/dev-log.md", "topic": "dev-log", "source": "package" },
-        { "dir": "docs/对照表-v0.1.0.md", "topic": "ledger", "source": "package" },
-        { "dir": "docs/pending-mods-v0.1.0.md", "topic": "pending", "source": "package" },
-        { "dir": "docs/porting-assessment.md", "topic": "assessment", "source": "package" },
-        { "dir": "docs", "topic": "build", "source": "package" }
+        {
+          "dir": "docs/README.md",
+          "topic": "pack-profile",
+          "source": "package"
+        },
+        {
+          "dir": "docs/dev-log.md",
+          "topic": "dev-log",
+          "source": "package"
+        },
+        {
+          "dir": "docs/对照表-v0.1.0.md",
+          "topic": "ledger",
+          "source": "package"
+        },
+        {
+          "dir": "docs/pending-mods-v0.1.0.md",
+          "topic": "pending",
+          "source": "package"
+        },
+        {
+          "dir": "docs/porting-assessment.md",
+          "topic": "assessment",
+          "source": "package"
+        },
+        {
+          "dir": "docs",
+          "topic": "build",
+          "source": "package"
+        }
       ],
-      "versionDefaults": ["4.1"],
+      "versionDefaults": [
+        "4.1"
+      ],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     },
@@ -121,17 +187,40 @@
       "envKey": "KB_LIFE_IN_NORVINSK_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["docs"],
+        "dirs": [
+          "docs"
+        ],
         "exclude": []
       },
       "sections": [
-        { "dir": "docs/README.md", "topic": "pack-profile", "source": "package" },
-        { "dir": "docs/bot修复补丁-v1.0-安装说明.md", "topic": "patch", "source": "package" },
-        { "dir": "docs", "topic": "build", "source": "package" }
+        {
+          "dir": "docs/README.md",
+          "topic": "pack-profile",
+          "source": "package"
+        },
+        {
+          "dir": "docs/bot修复补丁-v1.0-安装说明.md",
+          "topic": "patch",
+          "source": "package"
+        },
+        {
+          "dir": "docs",
+          "topic": "build",
+          "source": "package"
+        }
       ],
-      "versionDefaults": ["3.11"],
+      "versionDefaults": [
+        "3.11"
+      ],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     },
@@ -144,16 +233,35 @@
       "envKey": "KB_EXCLUSIVE_TARKOV_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["docs"],
+        "dirs": [
+          "docs"
+        ],
         "exclude": []
       },
       "sections": [
-        { "dir": "docs/README.md", "topic": "pack-profile", "source": "package" },
-        { "dir": "docs", "topic": "build", "source": "package" }
+        {
+          "dir": "docs/README.md",
+          "topic": "pack-profile",
+          "source": "package"
+        },
+        {
+          "dir": "docs",
+          "topic": "build",
+          "source": "package"
+        }
       ],
-      "versionDefaults": ["3.11"],
+      "versionDefaults": [
+        "3.11"
+      ],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     },
@@ -166,16 +274,35 @@
       "envKey": "KB_INESCAPABLE_TARKOV_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["docs"],
+        "dirs": [
+          "docs"
+        ],
         "exclude": []
       },
       "sections": [
-        { "dir": "docs/README.md", "topic": "pack-profile", "source": "package" },
-        { "dir": "docs", "topic": "build", "source": "package" }
+        {
+          "dir": "docs/README.md",
+          "topic": "pack-profile",
+          "source": "package"
+        },
+        {
+          "dir": "docs",
+          "topic": "build",
+          "source": "package"
+        }
       ],
-      "versionDefaults": ["5.0"],
+      "versionDefaults": [
+        "5.0"
+      ],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     },
@@ -188,16 +315,35 @@
       "envKey": "KB_NORVINSK_STALKER_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["docs"],
+        "dirs": [
+          "docs"
+        ],
         "exclude": []
       },
       "sections": [
-        { "dir": "docs/README.md", "topic": "pack-profile", "source": "package" },
-        { "dir": "docs", "topic": "build", "source": "package" }
+        {
+          "dir": "docs/README.md",
+          "topic": "pack-profile",
+          "source": "package"
+        },
+        {
+          "dir": "docs",
+          "topic": "build",
+          "source": "package"
+        }
       ],
-      "versionDefaults": ["3.7"],
+      "versionDefaults": [
+        "3.7"
+      ],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     },
@@ -210,16 +356,43 @@
       "envKey": "KB_BOOKS_ROOT",
       "enabled": true,
       "scan": {
-        "dirs": ["中文精读摘要", "体系"],
-        "exclude": ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.webp", "**/*.gif", "**/*.pdf", "**/*.epub", "**/*.zip", "**/.obsidian/**"]
+        "dirs": [
+          "中文精读摘要",
+          "体系"
+        ],
+        "exclude": [
+          "**/*.png",
+          "**/*.jpg",
+          "**/*.jpeg",
+          "**/*.webp",
+          "**/*.gif",
+          "**/*.pdf",
+          "**/*.epub",
+          "**/*.zip",
+          "**/.obsidian/**"
+        ]
       },
       "sections": [
-        { "dir": "中文精读摘要", "topic": "digest" },
-        { "dir": "体系", "topic": "system" }
+        {
+          "dir": "中文精读摘要",
+          "topic": "digest"
+        },
+        {
+          "dir": "体系",
+          "topic": "system"
+        }
       ],
       "versionDefaults": [],
       "domainDefault": "both",
-      "extract": { "keywords": ["h2", "dirs"], "keywordsMax": 12, "summary": "firstParagraph", "summaryMaxChars": 220 },
+      "extract": {
+        "keywords": [
+          "h2",
+          "dirs"
+        ],
+        "keywordsMax": 12,
+        "summary": "firstParagraph",
+        "summaryMaxChars": 220
+      },
       "builder": "scripts/kb/build-index.mjs",
       "indexPolicy": "preserve"
     }

@@ -3050,6 +3050,16 @@
       "domain": "both",
       "topic": "installation",
       "source": "wiki"
+    },
+    {
+      "path": "curated/api-notes-5.0/unity6-migration.md",
+      "title": "Unity 6 迁移状态：工具链底座先行，客户端仍在 2022.3 [5.0]",
+      "version": [
+        "5.0"
+      ],
+      "domain": "client",
+      "topic": "engine",
+      "source": "curated"
     }
   ],
   "tarkov_dev": {

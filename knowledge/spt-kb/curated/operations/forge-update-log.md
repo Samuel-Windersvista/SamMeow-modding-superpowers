@@ -14,7 +14,7 @@ summary: 用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。最�
 > 口径：「窗口内更新」= `updated_at` 落在窗口里；「新 mod」= `created_at` 也在窗口里；「真版本变化」= 窗口内有新版本发布（`versions[].published_at` 落在窗口内），不以 `updated_at` 或快照版本号判定。
 > 判读提醒：① 描述、链接或兼容标注被编辑也会进窗口，但文件没换——**版本号不等于新鲜度**；② 同一 mod 会同时给 4.1 与 4.0 发双包，按发布时间取「最新」会落到旧线的回填包上——**判断某条 SPT 线的最新版必须按约束过滤**（见 11-08 窗口的「回填指针」）。
 
-> **状态注记（2026-12-08）**：本页的增量窗口链现在到 2026-12-08——`archive/forge/api/updates/` 下有 `2026-10-18-baseline`、`2026-11-01`、`2026-11-08`、`2026-12-08`（各自带刷新前基线）。
+> **状态注记（2026-12-08）**：本机 `archive/forge/api/updates/` 现有 `2026-10-18-baseline`、`2026-11-01`、`2026-11-08`、`2026-12-08`，其中 12-08 另带 `2026-12-08-baseline/`（刷新前 catalog / compat / hot-index）。11-17 / 11-24 / 11-28 / 12-03 四个窗口是另一台机器补记的（见下方「补记」与 11-28→12-03 节），其 `rows.json` 数据目录不在本机。
 > 原计划任务 `ForgeUpdateCheck` 在本机仍不存在（`schtasks /Query /TN "ForgeUpdateCheck"` 报「系统找不到指定的文件」）；`archive/forge/tools/check-forge-updates.ps1`（2026-10-18）只按 `hot-index.json` 里的 id 比对版本，不生成增量窗口。**本窗口是手跑，不是计划任务产出。**
 > 逐 mod 版本检查最后一次记录在 `archive/forge/updates-state.json`（868 条，`checkedAt` 最晚 2026-12-02 08:41；出现过的检查日：08-08/09/11、10-27/28、11-03/09/21/30、12-02），这类检查只刷新状态，不产出窗口。
 > 恢复/续跑命令不变：`node scripts/spt-kb/forge-delta.mjs --since 2026-12-08 --until <YYYY-MM-DD>`（抓取 + 分类，产出 `rows.json`；只重算已有窗口可加 `--analyze-only --out-dir <窗口目录>`），再在本页顶部按「## 窗口 YYYY-MM-DD → YYYY-MM-DD」追加一节（口径与结构复用 12-08 窗口）。
@@ -157,6 +157,181 @@ NF 的 93 个 Forge 编号里，本窗口被上游动过 **69 条**，其中 **2
 - 窗口原始与派生：`archive/forge/api/updates/2026-12-08/{mods-p1..p19.json, window-meta.json, rows.json, nf-crossref.json}`（19 页分页；`rows.json` 910 条，含 `newMods` / `updatedMods` / `all` 三个数组）。
 - 全量快照已刷新：`api/mods-catalog.json` 2117 → **2306**、`api/compat-4.1x.json` 786 → **1004**、`hot-index.json` **1004** 条。
 - 刷新前基线：`api/updates/2026-12-08-baseline/{mods-catalog, compat-4.1x, hot-index}.json`（2117 / 786 / 786）。
+
+## 补记：2026-11-09 → 2026-11-28 三个窗口（此前只落盘未入日志）
+
+> 这三个窗口的 rows.json 当时已生成，只是没写进本日志。数字直接取自各自窗口目录，口径与正式窗口一致。
+> 三窗回填指针合计 2 例、版本回退 2 例，都出现在「已有大 mod」里，装包时按 best41 取。
+
+### 窗口 2026-11-17（2026-11-09 → 2026-11-17，2026-12-02 补记）
+
+| 指标 | 数值 |
+|------|------|
+| 窗口内更新 mod | 162 |
+| 新发布 mod | 51 |
+| 已有 mod 更新 | 111 |
+| 窗口内版本数 | 212 |
+| 真版本变化 / 仅元数据 | 127 / 35 |
+| 标注 Fika | 75 |
+| best41 标 4.1.6 | 87 |
+| 回填指针 / 版本回退 | 0 / 1 |
+
+| 新 mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| The Bot Loading Freeze Fix | 3370 | 1.1.0 | 4.1.6 | 1,947 |
+| Total Optimization | 3372 | 1.8.0 | 4.1.6 | 1,749 |
+| Shinni's 1.0 QuestsBackport | 3340 | 0.3.2 | ~4.1.0 | 1,573 |
+| Sage's Advanced Movement [SAM] | 3348 | 1.0.1 | 4.1.* | 1,135 |
+| Manimal's Halloween 2026 Backport | 3369 | 1.0.0 | ~4.1.6 | 1,024 |
+| Real Sound Simulation (BETA) | 3367 | 0.9.3 | 4.1.6 | 953 |
+
+窗口内发 ≥3 版：TSD Technologies 7 版、Hideout Last Stand 6 版、Escape From Borderlands 6 版、Gravity 5 版、Anarchy Flea 5 版、TCF Mod Manager 5 版、Zero Menu Time 4 版、Real Sound Simulation (BETA) 4 版、UH60 - Fast Rope Insertion 4 版、Shinni's 1.0 QuestsBackport 4 版、US Army Ranks 4 版、T∗∗∗∗∗ Override [SP CHEAT] 3 版、World Mail Alerts - History & Money Graph -> Add 16 Translations 3 版、Sound Engine Backport 3 版、Dr K's SPZombies 3 版、Fika Hub 3 版、K9 Companion 3 版。
+
+| Mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Looting Bots | 812 | 1.8.0 → **1.8.1** | ~4.1.3 | 761k |
+| WTT - Content Backport | 2512 | 2.0.7 → **2.0.6** | ~4.1.6 | 620k |
+| WTT - CommonLib | 2310 | 3.0.7 → **3.0.8** | 4.1.3 | 483k |
+| MANIMAL'S ICEBREAKER BACKPORT | 2866 | 1.1.3 → **1.2.4** | ~4.1.6 | 87.7k |
+| ORBIT 3.0 | 2706 | 3.1.0 → **3.1.1** | ~4.1.6 | 76.4k |
+| All Quests Checkmarks | 2025 | 1.4.0 → **1.4.1** | ~4.1 | 70.3k |
+| Camo And Stickers | 2658 | 1.20.0 → **1.21.0** | 4.1.* | 57.2k |
+| Manimal's 1.0 Interchange Expansion Backport  | 3025 | 1.0.9 → **1.0.10** | ~4.1.6 | 53.1k |
+
+### 窗口 2026-11-24（2026-11-16 → 2026-11-24，2026-12-02 补记）
+
+| 指标 | 数值 |
+|------|------|
+| 窗口内更新 mod | 171 |
+| 新发布 mod | 55 |
+| 已有 mod 更新 | 116 |
+| 窗口内版本数 | 203 |
+| 真版本变化 / 仅元数据 | 139 / 32 |
+| 标注 Fika | 100 |
+| best41 标 4.1.6 | 84 |
+| 回填指针 / 版本回退 | 1 / 1 |
+
+| 新 mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Scope Handjob | 3427 | 1.0.3 | 4.1.6 | 1,255 |
+| StripperClips | 3409 | 1.1.0 | ~4.1.6 | 1,039 |
+| WHERES MY BODY? | 3426 | 1.0.1 | ~4.1 | 1,034 |
+| Devil - Cultist Operator | 3408 | 1.1.0 | 4.1.6 | 1,023 |
+| Winter Outbreak | 3392 | 1.0.1 | ~4.1.6 | 999 |
+| Better Expanded Arena & Quality Overhaul | 3406 | 1.0.0 | ~4.1 | 987 |
+
+窗口内发 ≥3 版：Zero Menu Time 10 版、Gravity 5 版、Scope Handjob 4 版、Fums' 1.3 Customs Backport 4 版、ECOTI - Enhanced Clip-On Thermal Imager 4 版、TCF Mod Manager 4 版、Aftermath (BETA) 3 版、ORBIT 3.0 3 版、One Click Sell Nested Loot 3 版、Satellite 3 版。
+
+| Mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Dynamic Maps | 1431 | 1.2.1 → **1.3.0** | ~4.1.0 | 849k |
+| Fontaine's FOV Fix | 701 | 5.0.0 → **5.0.1** | 4.1.x | 367k |
+| Painter | 1025 | 2.0.0 → **3.0.1** | ~4.1.0 | 321k |
+| ORBIT 3.0 | 2706 | 3.2.1 → **3.3.0** | ~4.1.6 | 81.6k |
+| Raid Review | 1479 | 1.10.0 → **1.11.0** | ~4.1.6 | 61.3k |
+| Camo And Stickers | 2658 | 1.20.0 → **1.21.0** | 4.1.* | 59.2k |
+| Manimal's CS Gas | 2864 | 2.0.1 → **2.1.0** | ~4.1.6 | 56.0k |
+| Gambler Trader | 1456 | 2.0.0 → **2.0.1** | ~4.1.0 | 50.8k |
+
+### 窗口 2026-11-28（2026-11-24 → 2026-11-28，2026-12-02 补记）
+
+| 指标 | 数值 |
+|------|------|
+| 窗口内更新 mod | 55 |
+| 新发布 mod | 17 |
+| 已有 mod 更新 | 38 |
+| 窗口内版本数 | 71 |
+| 真版本变化 / 仅元数据 | 45 / 10 |
+| 标注 Fika | 33 |
+| best41 标 4.1.6 | 34 |
+| 回填指针 / 版本回退 | 1 / 0 |
+
+| 新 mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Hawks's Ballistic Shields | 3459 | 0.5.0 | 4.1.6 | 841 |
+| Better tactical devices handling | 3464 | 1.1.0 | ~4.1.6 | 800 |
+| Tushonka: Most Wanted | 3455 | 1.0.0 | 4.1.6 | 707 |
+| BetterFlashbang | 3463 | 1.0.0 | 4.1.6 | 555 |
+| Welcome Gifts | 3461 | 4.3.3 | 4.1.6 | 551 |
+| L115 | 3469 | 0.0.3 | 4.1.6 | 500 |
+
+窗口内发 ≥3 版：Convoy 4 版、Phoenix DRX 4 版、Shinni's 1.0 QuestsBackport 4 版、Welcome Gifts 3 版、Skeleton Key  3 版、Escape With Pulchra 3 版。
+
+| Mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Epic's All in One | 1263 | 5.0.3 → **5.0.4** | ~4.1.6 | 298k |
+| Late to the Party | 814 | 3.1.1 → **3.1.2** | ~4.1.0 | 48.6k |
+| Skill Distribution | 2144 | 1.3.0 → **1.4.0** | ~4.1 | 45.3k |
+
+## 窗口 2026-11-28 → 2026-12-03
+
+> 抓取时间 2026-12-02（+08:00）；窗口开区间。SPT 4.1.6 已发布，新 mod 多数直接标 4.1.6。
+> 数据：archive/forge/api/updates/2026-12-02/（mods-p1..p3 + window-meta + rows）。
+
+### 概况
+
+| 指标 | 数值 |
+|------|------|
+| 窗口内更新 mod | **108** |
+| 其中新发布 mod | **29** |
+| 已有 mod 更新 | **79** |
+| 窗口内发布的版本总数 | **112** |
+| 真版本变化 / 仅元数据 | **85 / 23** |
+| 标注 Fika 兼容 | **62 / 108** |
+| best41 标 4.1.6 | **54** |
+| 回填指针 / 版本回退 | **0 / 1** |
+
+分类分布：Other 20、Overhauls 17、Weapons 15、Bots 8、UI 7、Tools 7、Traders 5、Hideout 5、Scripting 4、Items 4、Equipment 4、Quests 4、Audio 2、Locations 2、null 1、Retextures 1、Models 1、Clothing 1。
+
+### 新 mod（按下载）
+
+| 新 mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Textures How I Want | 3480 | 2.0.0-alpha.1 | 4.1.6 | 799 |
+| Hawks's Alexandre Arms .50 Beowulf | 3486 | 0.1.0 | 4.1.6 | 752 |
+| DSR-Precision DSR-1 (.338 Lapua Magnum) | 3498 | 1.0.0 | ~4.1.0 | 652 |
+| Awesome Case Resizer | 3481 | 1.0.0 | 4.1.6 | 512 |
+| Sankese Arms | 3499 | 1.0.0 | ~4.1 | 431 |
+| Vini's M1873 'Trapdoor' | 3487 | 1.0.0 | ~4.1.6 | 428 |
+| Move My Pockets | 3482 | 1.0.0 | 4.1.6 | 428 |
+| Steyr TMP & SPP | 3493 | 1.0.0 | 4.1.6 | 414 |
+| Force restock trader | 3485 | 1.0.0 | 4.1.6 | 303 |
+| Tauken's Recoil Tweaker | 3491 | 2.0.1 | ~4.1 | 234 |
+
+窗口内发 ≥3 版：Professional 5 版、Escape From Tushonka — Live-style Launcher 5 版、Shmees Survival Mod 4 版、FleshEater - Devour Corpses to Survive [SPT 4.1.x] 3 版、Hawks's Ballistic Shields 3 版、Scope Handjob 3 版、Gravity 3 版、Tauken's Recoil Tweaker 3 版。
+
+### 值得跟进的已有 mod 更新（下载 ≥5k）
+
+| Mod | ID | 版本 | SPT | 下载 |
+|---|---|---|---|---|
+| Dynamic Maps | 1431 | 1.3.0 → **1.3.1** | ~4.1 | 859k |
+| ORBIT 3.0 | 2706 | 3.3.0 → **3.4.0** | ~4.1.6 | 88.7k |
+| Audio Accessibility Indicators | 1760 | 2.1.0 → **2.2.0** | ~4.1 | 62.0k |
+| Camo And Stickers | 2658 | 1.21.0 → **1.22.0+preview.4** | 4.1.* | 61.1k |
+| Make Shotguns Great Again! | 1453 | 1.20.0 → **1.21.0** | ~4.1.6 | 61.0k |
+| Softcore (Proper Singleplayer Experience for SPT) | 742 | 3.2.1 → **4.0.0-beta.1** | 4.1.6 | 52.5k |
+| Geko's Better Progression | 2088 | 2.0.1 → **2.2.0** | ~4.1.0 | 22.5k |
+| Bring Back Concussion | 2550 | 1.2.2 → **1.3.0** | ~4.1 | 16.8k |
+| Unlock All Hideout Customization | 2053 | 1.1.1 → **2.1.0** | ~4.1 | 14.2k |
+| TCF Mod Manager | 2945 | 1.32.0-beta → **1.33.0-beta** | >=4.0.13 | 14.1k |
+| BackpackGunSlot | 3141 | 1.1.3 → **1.1.4** | 4.1.6 | 13.6k |
+| Temporary Fixes | 1525 | 4.0.1 → **4.1.0** | ~4.1 | 11.7k |
+| Better BepInEx | 3207 | 1.0.5 → **1.0.6** | ~4.1.0 | 11.0k |
+| Ombarella | 2315 | 0.5.1 → **3.0.1** | ~4.1 | 8.8k |
+| Little Addons | 1197 | 2.0.0 → **3.0.0** | ~4.1.6 | 8.0k |
+| Better Flea | 3177 | 2.6.2 → **2.7.0** | ~4.1 | 7.7k |
+| Underbarrels Buffed | 2654 | 1.0.0 → **1.0.1** | 4.1.6 | 6.3k |
+| Shinni's 1.0 QuestsBackport | 3340 | 0.4.5 → **0.4.6** | ~4.1.0 | 6.2k |
+| K9 Companion | 3256 | 1.5.1 → **1.5.2** | ~4.1.0 | 5.8k |
+| Factory Classic | 3041 | 1.3.2 → **1.3.3** | ~4.1.3 | 5.1k |
+
+### 判读
+
+- **4.1.6 落地**：best41 标 4.1.6 的有 54 条；新 mod 的兼容标注基本全部指向 4.1.6。整包要升 4.1.6 的话，这轮是最安全的一批。
+- **回填指针本轮为 0**：没有出现「最新指针落在旧 SPT 线包上」的情况。
+- **版本回退 1 例**：Tactical Selector（3511）1.2.1 → 1.2.0，装包按回退后的 1.2.0 取。
+- **Softcore 跳到 4.0.0-beta.1**（742，52.5k 下载）：beta 不进整合包，等正式版。
+- 新 mod 集中在武器、贴图与 UI 工具，加装前先看是否新增资产/框架依赖。
 
 ## 窗口 2026-11-01 → 2026-11-08
 
