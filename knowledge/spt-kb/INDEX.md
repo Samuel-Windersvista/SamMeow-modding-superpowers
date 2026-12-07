@@ -87,7 +87,7 @@ LLM 接入 mod 经验（商人聊天项目复盘）：`curated/operations/llm-mo
 |--------|------|
 | 4.1.x 兼容 mod 总索引（元数据+源码+版本） | `archive/forge/hot-index.json` |
 | 近期更新增量（窗口日志 + 数据快照） | `curated/operations/forge-update-log.md`（快照 `archive/forge/api/updates/<日期>/`） |
-| 全站 2117 个 mod 目录（2026-11-08 刷新） | `archive/forge/api/mods-catalog.json` |
+| 全站 2306 个 mod 目录（2026-12-08 刷新） | `archive/forge/api/mods-catalog.json` |
 | 某 mod 详情/全版本历史 | `archive/forge/api/hot-mods/<id>.json`、`<id>.versions.json` |
 | 源码 clone | `archive/forge/mods/<id>_source/` |
 | 抓取/续跑脚本 | `archive/forge/tools/` |
@@ -96,4 +96,4 @@ LLM 接入 mod 经验（商人聊天项目复盘）：`curated/operations/llm-mo
 >
 > 2026-10-18：`hot-index.json` 重建为全部 SPT 4.1.x 兼容 mod（636 条，`scripts/spt-kb/build-hot-index.mjs`）；`MODS-INDEX.md` 重建为归档 ID 对照表（546 个 ID / 631 个源码目录，`scripts/spt-kb/build-mods-index.mjs`）；每日检查器 `archive/forge/tools/check-forge-updates.ps1` 已切换到 `sp-mod.com` + 代理，并修复状态键 bug。
 >
-> 2026-12-08 复核：计划任务 `ForgeUpdateCheck` 在本机已不存在，检查器退化为手跑；增量窗口链止于 2026-11-08，逐 mod 版本状态最后刷新 2026-12-02。详见 `curated/operations/forge-update-log.md` 顶部的状态注记。
+> 2026-12-08 刷新：手跑 `forge-delta.mjs` 补窗口 2026-11-08→12-08（910 条，204 新 / 366 真发版 / 544 仅元数据）；全量快照 catalog 2117→**2306**、compat 786→**1004**、hot-index **1004**。计划任务 `ForgeUpdateCheck` 在本机仍不存在，检查器维持手跑；逐 mod 版本状态最后刷新 2026-12-02。详见 `curated/operations/forge-update-log.md`。

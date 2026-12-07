@@ -4,8 +4,8 @@ domain: both
 topic: operations
 source: curated
 title: Forge 更新日志 — sp-mod.com 增量追踪（4.1 线）
-keywords: [forge, sp-mod, 更新日志, mod 增量, 4.1.6, 回填, fika, hot-index, 版本回退]
-summary: 用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。最新窗口 2026-11-01→11-08 共 166 条（69 新 / 97 更新、200 个版本、48 条仅元数据）；全站 2044→2117、4.1 兼容集 702→786；三条回填指针落在 4.0 包上，说明「最新」≠「4.1 最新」。上一窗口 10-18→11-01 共 187 条。
+keywords: [forge, sp-mod, 更新日志, mod 增量, 4.1.6, 回填, fika, hot-index, 版本回退, 2026-12-08]
+summary: 用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。最新窗口 2026-11-08→12-08（30 天）共 910 条（204 新 / 706 更新、765 个版本、544 条仅元数据）；全站 2117→2306、4.1 兼容集 786→1004；NF 的 93 个 Forge 编号里 69 个被上游动过（其中 20 条真发版）。16 条「最新」指针落在 4.0/3.11 包上、19 条版本号看着像回退（真回退只有 2 条），说明「最新」≠「4.1 最新」。上一窗口 11-01→11-08 共 166 条。
 ---
 # Forge 更新日志 — sp-mod.com 增量追踪（4.1 线）
 
@@ -14,11 +14,149 @@ summary: 用 sp-mod.com API 的 updated_between 窗口追踪 Forge 增量。最�
 > 口径：「窗口内更新」= `updated_at` 落在窗口里；「新 mod」= `created_at` 也在窗口里；「真版本变化」= 窗口内有新版本发布（`versions[].published_at` 落在窗口内），不以 `updated_at` 或快照版本号判定。
 > 判读提醒：① 描述、链接或兼容标注被编辑也会进窗口，但文件没换——**版本号不等于新鲜度**；② 同一 mod 会同时给 4.1 与 4.0 发双包，按发布时间取「最新」会落到旧线的回填包上——**判断某条 SPT 线的最新版必须按约束过滤**（见 11-08 窗口的「回填指针」）。
 
-> **状态注记（2026-12-08）**：本页的增量窗口链止于 2026-11-08——`archive/forge/api/updates/` 下只有 `2026-10-18-baseline`、`2026-11-01`、`2026-11-08` 三份，之后没有新窗口。
+> **状态注记（2026-12-08）**：本页的增量窗口链现在到 2026-12-08——`archive/forge/api/updates/` 下有 `2026-10-18-baseline`、`2026-11-01`、`2026-11-08`、`2026-12-08`（各自带刷新前基线）。
+> 原计划任务 `ForgeUpdateCheck` 在本机仍不存在（`schtasks /Query /TN "ForgeUpdateCheck"` 报「系统找不到指定的文件」）；`archive/forge/tools/check-forge-updates.ps1`（2026-10-18）只按 `hot-index.json` 里的 id 比对版本，不生成增量窗口。**本窗口是手跑，不是计划任务产出。**
 > 逐 mod 版本检查最后一次记录在 `archive/forge/updates-state.json`（868 条，`checkedAt` 最晚 2026-12-02 08:41；出现过的检查日：08-08/09/11、10-27/28、11-03/09/21/30、12-02），这类检查只刷新状态，不产出窗口。
-> 原计划任务 `ForgeUpdateCheck` 在本机已不存在（`schtasks /Query /TN "ForgeUpdateCheck"` 报「系统找不到指定的文件」）；`archive/forge/tools/check-forge-updates.ps1`（2026-10-18）仍在，但只按 `hot-index.json` 里的 id 比对版本，不生成增量窗口——机制已退化为手跑。
-> 恢复新窗口：`node scripts/spt-kb/fetch-mods.mjs --since 2026-11-08 --until <YYYY-MM-DD> --out-dir <输出目录>`，再在本页顶部按「## 窗口 YYYY-MM-DD → YYYY-MM-DD」追加一节（口径与结构复用 11-08 窗口）。
-> 引用提醒：2026-11-08 之后 Forge 上发生了什么，本页尚未覆盖；引用本页结论时以 11-08 为截止。
+> 恢复/续跑命令不变：`node scripts/spt-kb/forge-delta.mjs --since 2026-12-08 --until <YYYY-MM-DD>`（抓取 + 分类，产出 `rows.json`；只重算已有窗口可加 `--analyze-only --out-dir <窗口目录>`），再在本页顶部按「## 窗口 YYYY-MM-DD → YYYY-MM-DD」追加一节（口径与结构复用 12-08 窗口）。
+> 引用提醒：2026-12-08 之后 Forge 上发生了什么，本页尚未覆盖；引用本页结论时以 12-08 为截止。
+
+## 窗口 2026-11-08 → 2026-12-08
+
+> 抓取时间 2026-12-08 00:24–00:25（+08:00；`window-meta.capturedAt` = `2026-12-07T16:25:08Z`）。窗口用 `filter[updated_between]=2026-11-08,2026-12-09` 取，`until` 是开区间上界。
+> 数据：`archive/forge/api/updates/2026-12-08/`（`mods-p1..p19.json` + `window-meta.json` + `rows.json` + `nf-crossref.json`）；摘要 `digest.json` 在 `.artifacts/forge-2026-12-08/`。
+> 口径：**真版本变化** = `versions[].published_at` 落在窗口内；**仅元数据** = `updated_at` 在窗口内但所有版本都早于窗口（文件没换）；**best41** = 按 SPT 约束过滤后的 4.1 线最新版——直接取 `versions[0]` 会落到 4.0/3.11 回填包上（见「判读要点」②③）。这是 30 天窗口，日均与 11-08 那节的 7 天窗口不可直接比。
+
+### 概况
+
+| 指标 | 数值 |
+|------|------|
+| 窗口内更新 mod | **910**（30 天，日均 30.3；11-08 那节 7 天 166 条，日均 23.7） |
+| 其中新发布 mod | **204**（总下载 192,146，中位数 519） |
+| 已有 mod 更新 | **706** |
+| 窗口内发布的版本总数 | **765**（新 mod 471 + 已有 mod 294；**366** 个 mod 至少发了一版） |
+| 版本未变、仅描述/链接/兼容标注被编辑 | **544**（60%） |
+| 与上一窗口重复出现的 mod | **147** |
+| 标注 Fika 兼容 | **524 / 910**（58%；新 mod 82 / 204） |
+| 4.1.6 精确 / 4.1.x 通用 / 约束停在旧线 / 无 4.1 版 | 345 / 535 / 11 / **19** |
+| 窗口内发 ≥5 版的 mod | **28**（其中 8 个正好 10 版） |
+| 最新指针落在旧线（4.0 / 3.11） | **16** |
+| 版本号比上一发布回退（rollback） | **19**（真回退只有 **2** 条） |
+| 全站 mod 数 | **2117 → 2306**（+189） |
+| 4.1.x 兼容集 | **786 → 1004**（+218；hot-index 1004 条） |
+| NF 的 93 个 Forge 编号被上游动过 | **69**（真发版 20、仅元数据 49） |
+
+分类分布（窗口内，按条数）：Other 182、Overhauls 90、Items 79、Tools 76、Weapons 75、UI 66、Equipment 54、Scripting 50、Bots 47、Traders 40、Hideout 34、Quests 31、Audio 29、Locations 21、Clothing 11、Models 11、null 8、Locales 4、Retextures 2。
+
+### 判读要点
+
+**① 窗口里的「更新」有 87% 是平台批量戳的，不是那两天集体发版。** 910 条的 `updated_at` 有 **794 条**落在 12-02 / 12-03 两个 UTC 日（12-02 280 条、12-03 514 条；其余 116 条散在 11-12 → 12-07），其中 526 条只动元数据、268 条是本月真发过版的 mod 被一并重戳。按 `versions[].published_at` 数，全月每天稳定 **13–37 个版本**，12-02/03 没有尖峰；11-08 起的四天空档也是同一件事的反面——11-08..11-12 发过版的 **71 条**，`updated_at` 后来被重写到了 12-02/03。所以这两天是一次平台侧的批量元数据重写，别读成发布潮。这也是 544 条仅元数据占 60% 的主因。
+
+**② 19 条「回退」里只有 2 条是真回退。** 其余是旧线回填指针与版本串命名差异：
+
+| 类型 | 条数 | 例子 |
+|------|------|------|
+| 真回退（同线版本号倒退，且发布时间更晚） | 2 | **WTT - Content Backport 2512**：2.0.7（11-13 16:47Z）发布 1 分钟后被 **2.0.6**（16:48Z）覆盖，是作者撤回重发；**Tactical Selector 3511**：1.2.1（12-01 05:00Z）→ **1.2.0**（同日 19:25Z），首发日降号重发 |
+| 旧线回填指针（最新指针落到 4.0 / 3.11 包） | 13 | Realistic Insurance 0.2.3→**0.0.95（4.0.13）**、Cabinet Looter 1.0.4→**0.5.4（4.0）**、bluehead's AIO Trader 5.3.1→**5.2.4（4.0）**、Black Exfil Revision 1.1.0→**1.0.0+spt3.9（3.11）**、FIR Fence Purchases 1.1.0→**1.0.0+spt3.9（3.11）** |
+| 版本串命名差异（实际是同线前进） | 4 | Borkel's NVG `3.0.3+spt3.11`→3.0.4、PityLoot `1.0.0+4.0`→1.0.0、KeepLockedCases `1.0.1+spt4.0`→1.0.1、Miyako Carry Service `1.1.3+1`→1.1.4 |
+
+**③ 16 条 pointerOld：`versions[0]` 指向旧线，4.1 最新必须看 best41。** 13 条与上表回填指针重叠，另外 3 条只在 pointerOld 里：Batteries Recharged（latest 1.1.1+4.0 → best41 1.1.1）、Rediscovered Loot Fix（1.0.0+spt4.0 → 1.0.0）、ASBP（latest 1.0.1 `~4.0` → best41 1.0.0 `>=4.0.0 <4.2`）。最干净的例子是 One Click Raid Loot Sorting：4.1 包是 1.2.2（11-22 18:59Z），4.0 包 1.0.4 晚 1 分钟发布，指针就落到了 1.0.4 上。
+
+**④ 19 条窗口内条目根本没有 4.1 版本**（3.7 / 3.8 / 4.0 线，如 Bootlegger 2.0.4、Guiding Light 1.1.3、Insurance Plus 1.3.0）——进窗口只是元数据被动过，不该放进 4.1 视野。
+
+### 值得跟进的已有 mod 更新
+
+按下载量 × 对整合包的实际影响排序；要点按版本说明忠实摘录。
+
+| Mod | ID | 版本 | SPT | 下载 | 要点 |
+|-----|----|------|-----|------|------|
+| Dynamic Maps | 1431 | 1.3.0 → **1.3.1** | ~4.1 | 866k | 圆形小地图（默认仍方形）+ 描边；Ctrl+Shift+Z 拖动小地图位置（编辑时不能移动/射击，ADS 会保存并取消）；Freecam/Fika 观战相机标记随相机更新；新增容器标记（愿望单物品在容器还是散落）；掉落物/背包/容器改静态标记 |
+| Looting Bots | 812 | 1.8.0 → **1.8.1** | ~4.1.3 | 768k | bot 没空间时会用更好的战利品替换；允许 bot 嵌套背包与背心（可配置）；按技能与等级限制可拾取重量。修可用弹匣被估价、以物易物物品无条件被捡、狗牌识别、多口径弹匣识别、合并物品价值未计入、换直装武器后无用弹药不丢 |
+| WTT - Content Backport | 2512 | 2.0.7 → **2.0.6** | ~4.1.6 | 662k | 最新内容（新近战武器、物品/服装/自定义）、PvE prestige 内容（锁在 commando 码后）、物品过滤器大量重平衡、修几个导致服务端刷屏的背心。2.0.7 已被撤，见判读 ② |
+| WTT - CommonLib | 2310 | 3.0.7 → **3.0.8** | 4.1.3 | 510k | 只一件事：修 Fika 生成静态物（statics）的同步；Fika 用户只需从 3.0.7 升 |
+| Fontaine's FOV Fix | 701 | 5.0.0 → **5.0.1** | 4.1.x | 371k | **现在硬依赖 Realism Common Lib ≥0.1.0**；修手枪/步枪全局相机速度只在用瞄具时生效；修与 Stance Overhaul 同用时平滑不生效 |
+| Painter | 1025 | 2.0.0 → **3.0.1** | ~4.1.0 | 324k | 本窗口 changelog 只一条：修「Moscovium」任务把存档搞坏。3.0.0 的大版本改动不在本窗口记录里，升级前读 3.0.0 说明 |
+| Epic's All in One | 1263 | 5.0.3 → **5.0.4** | ~4.1.6 | 303k | 集成 project refresh（着色器替换），让自制 shader 物品与基础游戏的光照风格统一 |
+| Lots of Loot Redux | 1619 | 4.2.2 → **4.2.3** | ~4.1.2 | 272k | 修有 ref room / marked room 的地图在别的 mod 加保底战利品时开局失败；新增 `KeepFullScavRaidLoot`（阻止 SPT 削减中途加入的 scav 战局战利品）；把某物品概率设 0 现在真的不在散落容器/背包/marked room 生成；任务物品不再进散落容器与背包 |
+| MANIMAL'S ICEBREAKER BACKPORT | 2866 | 1.2.4 → **1.2.5** | ~4.1.6 | 104k | 新增 Ragman 的可选「sudak tudak」套件任务：进破冰船可以照旧付 50 万船票，也可以带 kit |
+| ORBIT 3.0 | 2706 | 3.4.0 → **3.5.0** | ~4.1.6 | 93k | 全清式搜刮（每个搜刮目标 20% 概率变全扫、不限时、过滤器仍生效）；开锁后进房搜（Voron 藏身处、Shoreline 小屋含独立保险箱）；最近尸体优先；识别非小队击杀的尸体。**从 3.1.X 升级且用 Fika，要先删 `Orbit.Fika.dll`** |
+| Keys In Loot (KIL) | 1248 | 2.1.0 → **2.2.0** | ~4.1.0 | 78k | 两个可选钥匙助手：进行中任务的坏运气保护（连续 3 局空手后每局 +0.5x，最高 5.0x）、游戏内愿望单钥匙聚焦；默认 `Balanced`（2x2 夹克），要 1.7.0 的 3x3 手感得设 `"preset": "Maniac"`；纯服务端、wipe 中途可加、仅 Fika 主机 |
+| ISB Aishi | 2478 | 2.0.6 → **2.0.7** | 4.1.6 | 76k | 重排外观变体生成：同一迷彩下的换色按「一个」算，避免 bot 生成概率被稀释；修 21 个 ComTac VII 迷彩变体克隆了 ComTac VI 属性 |
+| All Quests Checkmarks | 2025 | 1.4.1 → **1.4.2** | ~4.1 | 75k | 新增德语（社区贡献）；改进仓库物品计数性能（社区贡献） |
+| Manimal's 1.0 Interchange Expansion Backport | 3025 | 1.0.9 → **1.0.10** | ~4.1.6 | 64k | 修 1.0.9 导致服务端拒绝启动的问题，无代码改动 |
+| Audio Accessibility Indicators | 1760 | 2.1.0 → **2.2.0** | ~4.1 | 62k | 整个 mod 推倒重写；配置项大幅增加；拔雷/拉环/投掷/落地都有指示；每类指示带距离徽章、按 bot 共享以免刷屏；枪声/移动/语音指示重做；队友指示不再全有全无。作者注明 Fika 可能仍可用但未测，**别装 headless** |
+| Raid Review | 1479 | 1.10.0 → **1.11.0** | ~4.1.6 | 62k | 跟随 COMET 交火（谁守角、谁绕后、谁对队友死亡有反应，被放弃的机动也标出来）；追踪掉落的弹匣；在地图与参与者列表里识别 PBT 作弊者（含人格与作弊分配，导出时带走）；毒气死亡加爆炸图标；战局间自动重连、计划清理保护录制中的战局 |
+| Make Shotguns Great Again! | 1453 | 1.20.0 → **1.21.0** | ~4.1.6 | 62k | 五把 20ga 霰弹枪（Remington 870、Mossberg 590、MTs-255-20、Saiga-20K、MP-155）；新 Dracarys GEN-12 枪管、M-LOK 护木与 Shorty 配置；本 mod 弹药加 `ammoStackSizes`；修枪托与第二个枪托同时装 |
+| PIT Fireteam | 2676 | 1.1.3 → **1.1.4** | ~4.1.0 | 47k | PMC karma：更高的 karma 把招募友方 PMC 的概率最多提 20 个百分点（Tiered Pickup 或 Allegiance 模式）；修装 Interface11Backport 时队友档案控制项重叠；友方遭遇战里中立 AI 在被反击前最多对跟随者造成 10 点总伤害 |
+
+**仅元数据、文件没换的大牌**（别当成发布）：Server Value Modifier [SVM] 236（137.5 万，2.2.3）、SAIN 791（137.2 万，4.5.1）、UI Fixes 1342（49 万，6.0.4）、Questing Bots 1109（45.5 万，1.2.0）、Kaeno-TraderScrolling 1089、WTT- Artem 1023、WTT- Armory 2246、ACCURATE CIRCULAR RADAR 1100、Tactical Gear Component 1125、UnityToolkit 1426、Borkel's Realistic NVG 954、APBS 1594、WTT - Pack 'n' Strap 1278、MergeConsumables 1657。这类本窗口 **544 条，占 60%**。
+
+### 新 mod 精选
+
+下载 ≥1000 的共 65 条；下表 14 条按下载量与对整合包的影响取。
+
+| Mod | ID | 版本 | SPT | 类别 | 下载 | 一句话 |
+|-----|----|------|-----|------|------|--------|
+| Shinni's 1.0 QuestsBackport | 3340 | 0.4.6 | ~4.1.0 | Quests | 6831 | 把 SPT 4.1 的任务补到 1.0 PvE：32 个新任务、411 个更新；纯服务端，兼容 Fika 与 RefFriendlyQuests |
+| Total Optimization | 3372 | 1.8.0 | 4.1.6 | Other | 6225 | 说明只有一句「Get rid of lags!」，纯性能向 |
+| COMET | 3443 | 1.3.0 | ~4.1.6 | Bots | 6220 | 给 SAIN 的战斗 AI 层，让 PMC 打得像真人玩家 |
+| Scope Handjob | 3427 | 1.4.0 | 4.1.6 | Weapons | 5131 | 开镜/切换倍率时手真的在操作瞄具，不再是遥控镜 |
+| Gravity | 3360 | 1.2.0 | 4.1.6 | Bots | 5114 | 把刷新（spawns）与配装（loadouts）放进同一处 |
+| The Bot Loading Freeze Fix | 3370 | 1.1.0 | 4.1.6 | Bots | 4502 | 4.1.6 客户端/headless：修战局约两分钟时一次性生成备用 bot 档案造成的 ~1 秒卡死 |
+| GamePanelHUD | 3358 | 4.0.2 | 4.1.6 | UI | 3865 | 4.1.6 全能 HUD：罗盘（含撤离/空投/任务标记）、弹量、血条、受击方向、击杀提示、手雷计数；捆绑 KmyTarkovApi 2.0.0 |
+| Fums' 1.3 Customs Backport | 3434 | 1.0.7 | >=4.1.6 | Locations | 3798 | 把 1.3 的海关搬到 4.1，Reshala 的营房可以进去搜了 |
+| SOCOM Armory — Unofficial SPT 4.1.6 Port | 3375 | 3.0.5 | =4.1.6 | Traders | 3556 | MT_Militia 的 SOCOM Armory 非官方 4.1.6 移植：自定义商人、任务线、装备、武器预设 |
+| Juggernaut From TushonkaGroup | 3452 | 1.1.3 | 4.1.6 | Equipment | 3194 | 超重型动力外骨骼：全 6 级甲、带热成像描边的头盔、巨大力量、每 5 分钟换电池；Labs 有个穿同款的 boss 拿无限榴弹发射器 |
+| SPT Speedups | 3525 | 1.1.0 | ~4.1.0 | UI | 3176 | 战局后回菜单更快、进战局加载更快、交任务卡顿更少——纯性能向 |
+| Engine Fixes | 3544 | 0.21.4 | 4.1.6 | Other | 3079 | 兼容、安全、验证过的引擎性能优化与 Mip Streaming 改造：更高帧、更少卡顿、更低显存，无画质损失；本版加 FIKA 与 headless 支持 |
+| Hideout Interiors | 3326 | 1.2.0 | ~4.1.0 | Hideout | 2824 | 藏身处里一件一件摆：挑出、移动、旋转、隐藏、归类任意道具，还能复制藏身处已有的东西当装饰 |
+| Prestige Perks | 3332 | 0.1.11 | 4.1.6 | Overhauls | 2803 | 声望大修：降低要求 + 新 perk 系统 |
+
+### 其余新 mod
+
+剩 **190 条**（204 减上表 14）。长尾按类别铺开：UI 32、Weapons 32、Other 25、Overhauls 15、Equipment 13、Scripting 12、Tools 10、Hideout 9、Bots 8、Items 8、Audio 8、Traders 5、Clothing 5、Quests 3、Locations 2、Models 2、Retextures 1。204 条新 mod 里下载 ≥1000 的有 65 条、<100 的 16 条、<50 的 5 条——尾部很薄。有意思的几条：Satellite 3373（浏览器里的实时战局地图 + 战局回放，2751）、Real Sound Simulation (BETA) 3367（逐面墙/门/房间实时追踪 3D 声音，2217）、WHERES MY BODY? 3426（第一人称渲染全身，2140）、StripperClips 3409（莫辛/SKS/SVT-40/AVT-40 桥夹装填，1884）、Winter Outbreak 3392（体素雪、低温、结冰湖面、暴风雪，1709）。
+
+### 主题观察
+
+1. **新 mod 前五里三条是 AI 与手感层**：QuestsBackport 6831、Total Optimization 6225、COMET 6220、Scope Handjob 5131、Gravity 5114。COMET 给 SAIN 加战斗行为、Gravity 把刷新与配装收拢、Scope Handjob 让手去操作瞄具——4.1 上卖得动的是「AI 像人、操作有反馈、卡顿变少」，不是新装备。
+2. **1.x 内容回填从「整包」变成「逐块」**：本窗口同时有 QuestsBackport（32 新任务/411 更新）、Fums' 1.3 Customs、Interchange Expansion 1.0.10、Icebreaker 1.2.5（Ragman 可选任务换船票）、Manimal's Halloween 2026 Backport、Labs Office / Lighthouse Rework。没有官方 1.0/1.3 → 4.1 移植路径的迹象，社区在按地图和系统拆件搬。
+3. **优化/引擎修复成批出现，并且开始碰 headless**：Total Optimization 6.2k、The Bot Loading Freeze Fix 4.5k（战局约 2 分钟时一次性生成备用 bot 档案造成 ~1 秒卡死）、SPT Speedups 3.2k、Engine Fixes 3.1k。Engine Fixes 作者实测 headless 客户端内部快约 30%，但明说只测过 SAIN+ORBIT——这类 mod 直接决定 Fika 主机能扛多少人。
+4. **Fika 已是默认项，4.1.6 是默认目标**：524/910（58%）标注 Fika 兼容，新 mod 82/204（40%）；4.1.6 精确 345 条，无 4.1 版只剩 19 条。成熟 mod 也在追 4.1.6 的节奏：K9 Companion（上一窗口首发）本窗口又发 10 版，ORBIT 与 ECOTI 各 6 版。
+5. **迭代频率比上一窗口快一档，但六成「更新」是元数据**：28 个 mod 窗口内 ≥5 版，8 个正好 10 版（Zero Menu Time、TCF Mod Manager、K9 Companion、Phoenix DRX、Scope Handjob、Gravity、QuestsBackport、Escape From Borderlands）；上一窗口的天花板是 7 版。同期 544 条（60%）只改描述/兼容标注，SVM（137.5 万）、SAIN（137.2 万）、UI Fixes（49 万）、Questing Bots（45.5 万）全在这一类——按 `updated_at` 排序的日报会把它们顶到最前。
+
+### 对《永远的诺文斯克》的影响
+
+NF 的 93 个 Forge 编号里，本窗口被上游动过 **69 条**，其中 **20 条真有新版本**、49 条只是元数据。下表按下载量取 18 条，包内版本来自 `nf-crossref.json` 的 `packVersion`，4.1 线最新取 `best41`：
+
+| Mod | 包内 | 4.1 线最新 | 判断 |
+|-----|------|-----------|------|
+| Dynamic Maps | 1.2.1 | **1.3.1** | 低风险，建议跟：小地图可拖位置、容器标记 |
+| Looting Bots | 1.8.0.0 | **1.8.1** | 低风险：替换更好战利品、嵌套背包、按技能限重 |
+| WTT - Content Backport | 2.0.5.0 | **2.0.6** | 内容红利（新近战/服装/PvE prestige）；注意 2.0.7 已被作者撤回 |
+| WTT - CommonLib | 3.0.6 | **3.0.8** | Fika 静态物同步修复；只有 Fika 需要，且从 3.0.7 起才必要 |
+| Fontaine's FOV Fix | 4.1.0 | **5.0.1** | 硬依赖 Realism Common Lib ≥0.1.0；与 Stance Overhaul 三件同批 |
+| Painter | 3.0.0 | **3.0.1** | 只修「Moscovium」任务坏档；跨 3.0 大版本，升前读 3.0.0 说明 |
+| Epic's All in One | 5.0.1 | **5.0.4** | project refresh 着色器，视觉一致性；ECOT 2.0.2 现硬依赖它 |
+| ORBIT 3.0 | 2.1.1.0 | **3.5.0** | 大版本（跨 3.x，窗口内 6 版）；Fika 用户删 `Orbit.Fika.dll`，留回滚点 |
+| Audio Accessibility Indicators | 2.1.0 | **2.2.0** | 推倒重写、配置项大增；不能装 headless |
+| PIT Fireteam | 0.10.3 | **1.1.4** | 跨 1.0 正式版，改动面大；PMC karma 与友方误伤规则变了 |
+| ECOT - Eukyre's Consortium of Things | 2.0.1 | **2.0.2** | 硬依赖 Epic's AIO；.40 武器重平衡 |
+| CloudSix - Volumetric Clouds | 4.0.0 | **4.0.4** | 眼适应按直射光、云影更准；画质套装一起动才一致 |
+| Eco's Attachment Emporium | 3.0.0 | **3.1.0** | **升级要删旧目录**；新增 NOBUHIRO/AXON 压力垫与线缆 |
+| Russian Special Forces Pack | 2.0.1 | **2.0.2** | **升级要删旧目录**；新增 AK15(2021)、Zenitco AKM 无托套件、ORSIS 12.7 |
+| SPT Realism Common Lib | 0.0.2 | **0.1.0** | 修装备/玩家/武器状态事件时序与腰射精度；依赖方（FOV Fix / Stance）要一起升 |
+| SPT Stance Overhaul | 0.0.2 | **0.1.1** | 要求 Common Lib 0.1.0；修新局 NRE、状态切换导致的动画卡顿与耐力叠加 |
+| Tushonka Territories | d2026.10.13.0 | **3.0.0** | **必须完全卸载旧版再装**；阵营选择、魅力修正、回归模式 |
+| ReflectSix | 1.0.0 | **1.0.3** | 与基础天空/云、TraceSix 的反射联动修复 |
+
+> 升级顺序：先上独立低风险的 Dynamic Maps / Looting Bots / Painter；再上 **FOV Fix 5.0.1 + Realism Common Lib 0.1.0 + Stance Overhaul 0.1.1** 三件同批（FOV Fix 与 Stance 都要求 Common Lib 0.1.0）；ORBIT 3.5.0、PIT 1.1.4、WTT Content Backport 2.0.6 各自单独一批并留回滚点——ORBIT 跨大版本、PIT 跨 1.0、Content Backport 刚被作者撤回重发过。
+>
+> Eco's、Russian SF、Tushonka Territories 三个版本说明都写着「先删旧目录 / 完全卸载」，别覆盖安装。另外 49 条只是元数据（SAIN 4.5.1、UI Fixes 6.0.4、WTT Artem / Armory、Tactical Gear Component、UnityToolkit、APBS、Pack 'n' Strap……），不算本窗口的升级项；MoreBotsAPI 包内 2.1.1 对 best41 2.1.2 也还差一版，但 2.1.2 发布于 11-06、早于本窗口，记在上一窗口账上。
+
+### 数据产物
+
+- 窗口原始与派生：`archive/forge/api/updates/2026-12-08/{mods-p1..p19.json, window-meta.json, rows.json, nf-crossref.json}`（19 页分页；`rows.json` 910 条，含 `newMods` / `updatedMods` / `all` 三个数组）。
+- 全量快照已刷新：`api/mods-catalog.json` 2117 → **2306**、`api/compat-4.1x.json` 786 → **1004**、`hot-index.json` **1004** 条。
+- 刷新前基线：`api/updates/2026-12-08-baseline/{mods-catalog, compat-4.1x, hot-index}.json`（2117 / 786 / 786）。
 
 ## 窗口 2026-11-01 → 2026-11-08
 
