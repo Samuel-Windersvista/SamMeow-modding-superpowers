@@ -48,7 +48,7 @@ source: curated
 
 - **Level:** SHOULD
 - **Applies:** 5.0
-- **Evidence:** 机制：`curated/operations/5xx-source-verification.md`（`compatibleTarkovVersion` 由 `0.16.9.40743` 跳至 `1.1.5.0.47242`，客户端 `Assembly-CSharp` 类名与服务端 EFT 模型表结构都可能需新一轮迁移，原文标注「待专项评估」）；`curated/migration/client-mod-311-to-41.md`（类名映射是客户端迁移核心）；语料：无（**机制推断，无语料先例**，5.0 暂无 mod 语料）（EV-NOCORPUS）
+- **Evidence:** 机制：`curated/operations/5xx-source-verification.md`（`compatibleTarkovVersion` 由 `0.16.9.40743` 跳至 `1.1.5.0.47242`（2026-09 克隆时），2026-12-09 已到 **`1.3.5.1.48982`**；客户端 `Assembly-CSharp` 类名与服务端 EFT 模型表结构都可能需新一轮迁移，原文标注「待专项评估」）；`curated/migration/client-mod-311-to-41.md`（类名映射是客户端迁移核心）；现有 `eft-1.1.5` 类名清单只是 1.1.5 基线，需按 1.3.5 重做；语料：无（**机制推断，无语料先例**，5.0 暂无 mod 语料）（EV-NOCORPUS）
 - **Rule:** 面向 5.0 的 mod 不能假定 4.1 的客户端类名绑定与服务端 EFT 模型表沿用；按 `Class_Name_Mappings` 与 5.0 源码重新核对后再发布。
 
 > 深入：[operations/5xx-source-verification.md](../operations/5xx-source-verification.md)、[migration/client-mod-311-to-41.md](../migration/client-mod-311-to-41.md)

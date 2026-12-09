@@ -45,7 +45,7 @@ _Avoid_: dump、export
 ### 版本
 
 **Version Line（版本线）**:
-一个 SPT 大版本系列。当前两条活跃线：4.1.x（稳定开发基线，Modding Standard 的 Dev-Baseline）与 5.x（新主线，已发布）；3.11 为历史对照。tarkov-runtime-MCP 锚定 5.x 线（见 ADR-0002；5.0 发布后该范围决策不变）。
+一个 SPT 大版本系列。当前两条活跃线：4.1.x（稳定开发基线，Modding Standard 的 Dev-Baseline）与 5.x（新主线，发布前测试，预计 2026-12-20 前后正式发布）；3.11 为历史对照。tarkov-runtime-MCP 锚定 5.x 线（见 ADR-0002；5.0 发布后该范围决策不变）。
 _Avoid_: 版本（过于宽泛）、分支
 
 **Moving Target（移动靶）**:

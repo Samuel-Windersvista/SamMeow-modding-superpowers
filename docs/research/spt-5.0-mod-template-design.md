@@ -22,7 +22,7 @@ SPT 5.0 模板的构建条件已经齐备，且不需要从零设计：**client 
 | 事实 | 值 | 证据 |
 |---|---|---|
 | SPT 5.0 开发线 | `SP-Tushonka` 组织（`server-csharp` 5.0x-dev、`modules` 5.0x-dev 等 15 个公开仓库）；旧 `sp-tarkov/server-csharp` 已归档 | `[源码]` github.com/SP-Tushonka；github.com/sp-tarkov/server-csharp |
-| 发布状态 | **已发布**（2026-09-14 起，`SPT-BLEEDINGEDGEMODS` 包通道）；无传统 `v5.0.0` tag，版本以日期戳 + build 标识（如 `5.0.0-47242-ec15a40-20260914`） | `[实测]` `SPT_5xx\SPT-BLEEDINGEDGEMODS-5.0.0-47242-ec15a40-20260914.7z` · `[源码]` SP-Tushonka/server-csharp tags · `[词表]` `CONTEXT.md`（Version Line / Moving Target） |
+| 发布状态 | **发布前测试**（BE 通道；`SPT-BLEEDINGEDGEMODS` 包可用）。2026-12-09 修正：此前「2026-09-14 已发布」判断有误，正式发布预计 2026-12-20 前后；无传统 `v5.0.0` tag，版本以日期戳 + build 标识（如 `5.0.0-47242-ec15a40-20260914`） | `[实测]` `SPT_5xx\SPT-BLEEDINGEDGEMODS-5.0.0-47242-ec15a40-20260914.7z` · `[源码]` SP-Tushonka/server-csharp tags · `[词表]` `CONTEXT.md`（Version Line / Moving Target） |
 | 目标 EFT 版本 | 上游 `core.json`：`1.1.5.1.47510`；本机 SPT_5xx 实况：`1.1.5.0-47242`（快照差异，见 §H） | `[源码]` 上游 `core.json`（5.0x-dev）· `[实测]` `LogOutput.log:12` |
 | 运行时形态 | IL2CPP + BepInEx 6；本机实测 `BepInEx 6.0.0-be.788`、`Unity 2022.3.43f2`、`.NET 6.0.7` | `[实测]` `SPT_5xx\BepInEx\LogOutput.log:1,5-7` |
 | 客户端插件目标框架 | `net6.0` | `[文档]` BepInEx.Templates README · `[实测]` runtime-bridge / SPT5 mods csproj |

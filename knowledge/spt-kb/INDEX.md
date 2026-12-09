@@ -1,6 +1,6 @@
 # SPT 知识库全局索引
 
-按「我想做什么」检索。最后更新：2026-12-08
+按「我想做什么」检索。最后更新：2026-12-09
 > Agent 机读索引：`index.json`（按 version/domain/topic 过滤）
 
 ## 写服务端 mod (Server Mod)
@@ -17,7 +17,7 @@
 | 4.1.5 源码审查报告（bug/优化） | `curated/operations/415-source-review-report.md` | [4.1] |
 | 3.11 服务端实现对照 | `E:\云文件\GitHub\SamMeow_SPT3114_source_code`（SPT-AKI 3.11.5-Live-In-Norvinsk-Edition，基线 3.11.x） | [3.11] |
 | 3.11 服务端 API 笔记（源码提炼） | `curated/api-notes-3.11/`（DI/路由/mod 加载/config/数据库/存档） | [3.11] |
-| 5.0 服务端源码（开发线） | `E:\云文件\GitHub\SamMeow_SP-Tushonka_5xx_source_code`（`5.0x-dev`，SptVersion 5.0.0；上游目标客户端已从 1.1.5.0.47242 滚动到 **1.3.5.1.48982**，本地克隆仍是 09-12 快照、落后 167 commits——详见 `curated/operations/5xx-source-verification.md` 的 2026-12-08 复核节） | [5.0] |
+| 5.0 服务端源码（开发线） | `E:\云文件\GitHub\SamMeow_SP-Tushonka_5xx_source_code`（`5.0x-dev`，SptVersion 5.0.0；上游目标客户端锁定 **1.3.5.1.48982**，12-08/09 无新提交、仍无正式 tag，处于发布前测试期；本地克隆仍是 09-12 快照、落后 167 commits——详见 `curated/operations/5xx-source-verification.md` 的 2026-12-09 节） | [5.0] |
 | 5.x 源码核实与进展 | `curated/operations/5xx-source-verification.md`（真伪判定/与 4.1 差异/克隆记录/进展） | [5.0] |
 | 5.0 服务端 API 笔记（源码提炼） | `curated/api-notes-5.0/`（DI/路由/mod 加载/能力面 API/config/数据库/存档；**含 UNSTABLE 标记**） | [5.0] |
 

@@ -35,7 +35,7 @@ source: curated
 | 客户端插件入口 | `BaseUnityPlugin` + `Awake()` | `BepInEx.Unity.IL2CPP.BasePlugin` + `Load()` | STD-CLI-001 | [05-client.md](05-client.md)；`mods/SPT5-NoStaminaDrain/src/Plugin.cs:9-19` |
 | 客户端日志源 | `BaseUnityPlugin.Logger` | `BasePlugin.Log`（`ManualLogSource`） | STD-CLI-006、STD-LOG-003 | [05-client.md](05-client.md)、[07-logging.md](07-logging.md) |
 | 补丁撤销时机 | `Awake` 应用、`OnDestroy` 撤销 | `Load()` 应用、`Unload()`（`BasePlugin`）或 `Dispose()`（组件）撤销（`BasePlugin` 无 `IDisposable.Dispose()`） | STD-CLI-007 | [05-client.md](05-client.md)；`external/references/bepinex-mcp/plugins/BepInExMCP.IL2CPP/Plugin.cs:121-126`、`tools/tarkov-runtime-bridge/src/Plugin.cs`（`Unload()`，当前 99-130） |
-| 客户端补丁目标类型 | 4.1 反混淆后的真实类型名 | EFT 1.1.5 类名需重新核对 | STD-CLI-004、STD-VER-004 | [../migration/client-mod-311-to-41.md](../migration/client-mod-311-to-41.md)；`docs/eft-1.1.5-类名映射重建报告.md` |
+| 客户端补丁目标类型 | 4.1 反混淆后的真实类型名 | EFT 1.3.5 类名需重新核对（现有 `eft-1.1.5` 清单是 1.1.5 基线） | STD-CLI-004、STD-VER-004 | [../migration/client-mod-311-to-41.md](../migration/client-mod-311-to-41.md)；`docs/eft-1.1.5-类名映射重建报告.md` |
 | 安装路径属性名 | `SPTInstallPath`（`Condition` 可覆盖） | 可版本化自定义：`SPT5Path`、`SPT5Runtime`（仍须可覆盖） | STD-BUILD-006 | [03-build.md](03-build.md)；`mods/SPT5-NoStaminaDrain/SPT5NoStaminaDrain.csproj:19-20`、`tools/tarkov-active-probe/TarkovActiveProbe.csproj:17,19` |
 
 ## 2. 服务端框架与版本声明（BUILD / META / VER）
@@ -44,7 +44,7 @@ source: curated
 |----------|-----------|----------|------------------------|----------|
 | 服务端目标框架 | `net10.0` | `net10.0`（未变） | STD-BUILD-001 | [../operations/5xx-source-verification.md](../operations/5xx-source-verification.md)（`TargetFramework` 相同） |
 | SPT 版本号 | `SptVersion=4.1.5`；mod 用 `~4.1.x` 区间 | `SptVersion=5.0.0`；mod 须改 `~5.0.x`，否则 `Satisfies` 不满足被拒载 | STD-META-004、STD-VER-002 | [../api-notes-5.0/mod-loading.md](../api-notes-5.0/mod-loading.md)；[../operations/5xx-source-verification.md](../operations/5xx-source-verification.md) |
-| 目标客户端 EFT 版本 | `compatibleTarkovVersion=0.16.9.40743` | `1.1.5.0.47242`（跨大版本线） | STD-VER-004 | [../operations/5xx-source-verification.md](../operations/5xx-source-verification.md) |
+| 目标客户端 EFT 版本 | `compatibleTarkovVersion=0.16.9.40743` | `1.3.5.1.48982`（2026-12-09 复核；2026-09 克隆时为 `1.1.5.0.47242`，跨大版本线） | STD-VER-004 | [../operations/5xx-source-verification.md](../operations/5xx-source-verification.md) |
 | 服务端 mod 骨架 | `IModMetadata`（11 属性）、`[Injectable]`、`IOnLoad`、路由、配置注入 | 完全相同（`git diff` 对 `Models/Spt/Mod`、`Modding`、`DI` 无输出） | STD-VER-002（沿用 4.1 骨架） | [../api-notes-5.0/architecture-map.md](../api-notes-5.0/architecture-map.md)、[../api-notes-5.0/mod-loading.md](../api-notes-5.0/mod-loading.md) |
 | 服务端程序集引用校验 | 引用 `SPTarkov.Server.Core` 版本高于运行时 → 抛异常 | 逻辑一致（先于其它校验、不可隔离） | STD-BUILD-004 | [../api-notes-5.0/mod-loading.md](../api-notes-5.0/mod-loading.md) |
 | 命名空间前缀 | `SPTarkov.*`（如 `SPTarkov.Server.Core`、`SPTarkov.Common.Models.Logging`） | 服务端命名空间仍为 `SPTarkov.*`（如 `SPTarkov.Server.Core`、`SPTarkov.Common.Models.Logging`）；`SPTushonka.*` 为 NuGet 包名 / 源码目录名；客户端（modules 侧）命名空间才是 `SPTushonka.*` | STD-BUILD-004、STD-CFG-003、STD-LOG-001 | [06-config.md](06-config.md)、[07-logging.md](07-logging.md)；[../api-notes-5.0/di-container.md](../api-notes-5.0/di-container.md)；`docs/research/spt-5.0-mod-template-design.md` §C |

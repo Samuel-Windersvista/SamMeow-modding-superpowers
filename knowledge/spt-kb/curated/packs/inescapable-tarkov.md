@@ -17,7 +17,7 @@ summary: "《无法逃离塔科夫》Inescapable Tarkov（Alpha）· SPT 5.0 自
 | 项 | 值 | 证据 |
 |---|---|---|
 | 包名 | 《无法逃离塔科夫》Inescapable Tarkov（代号 `Inescapable Tarkov_Alpha`） | 包内 `docs/README.md` |
-| SPT 版本线 | 5.0（IL2CPP / BepInEx 6；EFT 1.1.5，启动日志 `1.1.5.0.47242`） | scan.json `mo2.gameName` + 包内 README |
+| SPT 版本线 | 5.0（IL2CPP / BepInEx 6；EFT 1.1.5，启动日志 `1.1.5.0.47242`；上游 5.0 目标已到 `1.3.5.1.48982`，本包未升级） | scan.json `mo2.gameName` + 包内 README |
 | 游戏根 gamePath | `E:\Game\EFT_Offline\SPT_5xx` | scan.json `mo2.gamePath` |
 | MO2 gameName | `SPT5` | scan.json `mo2.gameName` |
 | profile | `Default`（`profiles/Default/modlist.txt`，12 条）；scan 未记当前选中 profile（`selectedProfile: null`） | scan.json / 实包 modlist |

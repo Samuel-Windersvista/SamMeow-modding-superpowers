@@ -65,7 +65,7 @@ summary: "《永远的诺文斯克》4.1.6 未就绪清单静态评估沉淀出�
 - **BRNVG（954）**：服务端已是 4.1 世代（net10.0 + `SPTarkov.Server.Core 4.1.0` 包引用，Metadata SptVersion ~4.1.0），近乎重编译；对照表归其为「非 Forge（Hub 独占）」，需核对 Hub 版本与授权，可能零开发。
 - **Softcore-NG（`SamMeow-Inescapable-Tarkovs-Softcore`）**：5.0 线 C# 服务端整合 mod（52 文件 / 5260 LOC），一次覆盖 Softcore / True Items / noFIR / 反重力臂章 / 更大背包 5 个未就绪条目，最高性价比；重定向 4.1.6 需实测 API 漂移（半天级），可行即清 5 项，失败则归 5.0 线。该方向后续已实际执行并发布（反向移植实战：`curated/migration/pilot-experience-softcore-416-backport.md`；正向线开发经验：`pilot-experience-inescapable-softcore.md`）。
 - **重写型（高工作量）四项**：Realism（客户端 28.5K + 服务端 33K LOC）、PTT+IEAPI（5.1K + 7.8K）、RaidOverhaul（5.2K + 10.8K）、Softcore 直译（5.3K）；不建议以「顺手移植」排期，须专项先决策 4.1.6 / 5.0 目标线。
-- **战略前提**：SPT 5.0 已发布为前进线，且用户已在 5.0 线重写（Inescapable 系列）。数千行级重写型移植前应先定目标线，避免 4.1.6 资产短期废弃；低成本客户端/数据类可先行。
+- **战略前提**：SPT 5.0 即将发布（2026-12-09 仍为 BE 发布前测试，预计 12-20 前后正式发布）为前进线，且用户已在 5.0 线重写（Inescapable 系列）。数千行级重写型移植前应先定目标线，避免 4.1.6 资产短期废弃；低成本客户端/数据类可先行。
 
 ## 五、输出物形态（分档详述 + 性价比顺序表 + 待复核事项）
 

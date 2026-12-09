@@ -8,7 +8,7 @@
 
 ## 为什么存在
 
-SPT 生态在社区手中延续发展：官方 sp-tarkov 组织 2026-08 归档后，SP-Tushonka fork 成为事实主线并持续演进（4.1.x 稳定线，**5.0 已发布**）。而 mod 开发与整合包搭建始终是高度手工、知识分散的活儿——本仓库把这条流水线工具化：一组 skills + 本地 MCP 服务器 + 知识库 + Modding Standard，让 agent 与人类都能可复用地走完「评估 mod → 读懂作者说明 → 写 mod → 策展整合包 → 冲突审计 → 构建 → 验证」全周期。
+SPT 生态在社区手中延续发展：官方 sp-tarkov 组织 2026-08 归档后，SP-Tushonka fork 成为事实主线并持续演进（4.1.x 稳定线，**5.0 发布前测试、预计 2026-12-20 前后正式发布**）。而 mod 开发与整合包搭建始终是高度手工、知识分散的活儿——本仓库把这条流水线工具化：一组 skills + 本地 MCP 服务器 + 知识库 + Modding Standard，让 agent 与人类都能可复用地走完「评估 mod → 读懂作者说明 → 写 mod → 策展整合包 → 冲突审计 → 构建 → 验证」全周期。
 
 本仓库早期以「资料抢救」为使命（官方 wiki、Forge 模组站、源码仓库的本地归档）。该使命已完成：归档层作为长期参考资产与离线兜底保留维护，不再以"项目可能停止运作"为前提（姿态调整见 [`docs/adr/0006-posture-active-toolchain.md`](docs/adr/0006-posture-active-toolchain.md)）。
 
@@ -18,7 +18,7 @@ SPT 生态在社区手中延续发展：官方 sp-tarkov 组织 2026-08 归档�
 |------|------|------|
 | 历史基线 | SPT 3.11.x | 概念对照材料（大量社区 mod 与教程基于 3.11） |
 | 稳定开发基线 | **SPT 4.1.6** | 4.1 线最新补丁（2026-09-18）mod 开发目标（Modding Standard Dev-Baseline，C# 服务端 `IModMetadata`/DI/Table 注入体系） |
-| 新主线（已发布） | **SPT 5.0** | SP-Tushonka fork 正式发布；双轨适配中：差异与风险见 `version-matrix.md`，规则以 `Applies` 标注 4.1.5 / 5.0 / both |
+| 新主线（发布前测试） | **SPT 5.0** | SP-Tushonka fork 发布前测试（2026-12-09）；正式发布预计 2026-12-20 前后；双轨适配中：差异与风险见 `version-matrix.md`，规则以 `Applies` 标注 4.1.5 / 5.0 / both |
 
 开发规范由 **Modding Standard** 统一约束（见下文专节），3.11 资料仅作概念对照。
 
